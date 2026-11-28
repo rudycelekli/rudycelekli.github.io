@@ -4,10 +4,14 @@ Evidence timestamp: **2026-11-28 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,181**
+Records: **4,185**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#15: fix(store): reject a backup with an unsupported inner progress version](https://github.com/designfuchen/word-atlas/pull/15) | +34 / -0 across 2 files | 0 reviews · 0 comments |
+| 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#13: fix(store): retry a failed save instead of dropping it](https://github.com/designfuchen/word-atlas/pull/13) | +35 / -1 across 2 files | 0 reviews · 0 comments |
+| 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#12: fix(quiz): don't offer distractors that share a meaning with the answer](https://github.com/designfuchen/word-atlas/pull/12) | +41 / -5 across 2 files | 0 reviews · 0 comments |
+| 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#14: fix(practice): draw practice words from the whole pool, not the first 60](https://github.com/designfuchen/word-atlas/pull/14) | +21 / -4 across 3 files | 0 reviews · 0 comments |
 | 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1557: Keep page-mode network capture when one recorded tab refuses the hook](https://github.com/CopilotKit/OpenBot/pull/1557) | +43 / -3 across 3 files | 0 reviews · 0 comments |
 | 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1558: Find a typed value with an apostrophe in a form-encoded save body](https://github.com/CopilotKit/OpenBot/pull/1558) | +15 / -0 across 3 files | 0 reviews · 0 comments |
 | 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1564: Resolve a page's relative request against its base, as the browser does](https://github.com/CopilotKit/OpenBot/pull/1564) | +30 / -1 across 3 files | 0 reviews · 0 comments |
