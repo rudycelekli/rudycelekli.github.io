@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "additions": 43,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 0,
+      "commits": 6,
+      "created_at": "2026-11-13T09:19:12Z",
+      "deletions": 3,
+      "merged_at": "2026-11-28T22:51:22Z",
+      "number": 1557,
+      "repository": "CopilotKit/OpenBot",
+      "repository_url": "https://github.com/CopilotKit/OpenBot",
+      "reviews": 0,
+      "title": "Keep page-mode network capture when one recorded tab refuses the hook",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1557"
+    },
+    {
+      "additions": 15,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 0,
+      "commits": 6,
+      "created_at": "2026-11-13T09:19:15Z",
+      "deletions": 0,
+      "merged_at": "2026-11-28T22:50:40Z",
+      "number": 1558,
+      "repository": "CopilotKit/OpenBot",
+      "repository_url": "https://github.com/CopilotKit/OpenBot",
+      "reviews": 0,
+      "title": "Find a typed value with an apostrophe in a form-encoded save body",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1558"
+    },
+    {
+      "additions": 30,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 0,
+      "commits": 6,
+      "created_at": "2026-11-13T17:12:24Z",
+      "deletions": 1,
+      "merged_at": "2026-11-28T22:50:19Z",
+      "number": 1564,
+      "repository": "CopilotKit/OpenBot",
+      "repository_url": "https://github.com/CopilotKit/OpenBot",
+      "reviews": 0,
+      "title": "Resolve a page's relative request against its base, as the browser does",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1564"
+    },
+    {
       "additions": 38,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 5,
@@ -66880,7 +66928,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4178,
+  "record_count": 4181,
   "schema_version": 1,
   "updated_at_utc": "2026-11-28"
 }

@@ -4,10 +4,13 @@ Evidence timestamp: **2026-11-28 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,178**
+Records: **4,181**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1557: Keep page-mode network capture when one recorded tab refuses the hook](https://github.com/CopilotKit/OpenBot/pull/1557) | +43 / -3 across 3 files | 0 reviews · 0 comments |
+| 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1558: Find a typed value with an apostrophe in a form-encoded save body](https://github.com/CopilotKit/OpenBot/pull/1558) | +15 / -0 across 3 files | 0 reviews · 0 comments |
+| 2026-11-28 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [#1564: Resolve a page's relative request against its base, as the browser does](https://github.com/CopilotKit/OpenBot/pull/1564) | +30 / -1 across 3 files | 0 reviews · 0 comments |
 | 2026-11-28 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [#2780: fix(reading): preserve original extensions on long multilingual filenames](https://github.com/HKUDS/DeepTutor/pull/2780) | +38 / -3 across 5 files | 1 reviews · 0 comments |
 | 2026-11-27 | [fabiocaccamo/python-benedict](https://github.com/fabiocaccamo/python-benedict) | [#663: Allow nesting frozen records without changing the inputs](https://github.com/fabiocaccamo/python-benedict/pull/663) | +19 / -0 across 2 files | 1 reviews · 1 comments |
 | 2026-11-27 | [fabiocaccamo/python-benedict](https://github.com/fabiocaccamo/python-benedict) | [#664: Detach shallow copies from the original outer dictionary](https://github.com/fabiocaccamo/python-benedict/pull/664) | +12 / -0 across 2 files | 1 reviews · 1 comments |

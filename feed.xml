@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-11-28T12:26:37Z</updated>
+  <updated>2026-11-28T22:51:22Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>CopilotKit/OpenBot #1557: Keep page-mode network capture when one recorded tab refuses the hook</title>
+    <id>https://github.com/CopilotKit/OpenBot/pull/1557</id>
+    <link href="https://github.com/CopilotKit/OpenBot/pull/1557"/>
+    <updated>2026-11-28T22:51:22Z</updated>
+    <summary>Merged public contribution. +43 / -3 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>CopilotKit/OpenBot #1558: Find a typed value with an apostrophe in a form-encoded save body</title>
+    <id>https://github.com/CopilotKit/OpenBot/pull/1558</id>
+    <link href="https://github.com/CopilotKit/OpenBot/pull/1558"/>
+    <updated>2026-11-28T22:50:40Z</updated>
+    <summary>Merged public contribution. +15 / -0 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>CopilotKit/OpenBot #1564: Resolve a page's relative request against its base, as the browser does</title>
+    <id>https://github.com/CopilotKit/OpenBot/pull/1564</id>
+    <link href="https://github.com/CopilotKit/OpenBot/pull/1564"/>
+    <updated>2026-11-28T22:50:19Z</updated>
+    <summary>Merged public contribution. +30 / -1 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>HKUDS/DeepTutor #2780: fix(reading): preserve original extensions on long multilingual filenames</title>
     <id>https://github.com/HKUDS/DeepTutor/pull/2780</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/mjmirza/app-store-compliance/pull/2388"/>
     <updated>2026-11-24T20:37:06Z</updated>
     <summary>Merged public contribution. +46 / -15 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance #2387: fix(accessibility): bound source excerpts for SwiftUI findings</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2387</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2387"/>
-    <updated>2026-11-24T20:37:00Z</updated>
-    <summary>Merged public contribution. +33 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance #2385: fix(metadata): retain policy conflict checks above variant cap</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2385</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2385"/>
-    <updated>2026-11-24T20:36:55Z</updated>
-    <summary>Merged public contribution. +44 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance #2384: fix(manifest): report non-string privacy descriptions</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2384</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2384"/>
-    <updated>2026-11-24T20:36:50Z</updated>
-    <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
   </entry>
 </feed>
