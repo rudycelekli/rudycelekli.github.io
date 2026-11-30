@@ -4,10 +4,12 @@ Evidence timestamp: **2026-11-30 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,185**
+Records: **4,187**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-11-30 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [#9776: Preserve ByteProviderInputStream read and skip contracts](https://github.com/NationalSecurityAgency/ghidra/pull/9776) | +4 / -3 across 1 files | 2 reviews · 1 comments |
+| 2026-11-30 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [#9774: Clean up PyGhidra analysis listeners and preserve canceled state](https://github.com/NationalSecurityAgency/ghidra/pull/9774) | +14 / -6 across 1 files | 0 reviews · 1 comments |
 | 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#15: fix(store): reject a backup with an unsupported inner progress version](https://github.com/designfuchen/word-atlas/pull/15) | +34 / -0 across 2 files | 0 reviews · 0 comments |
 | 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#13: fix(store): retry a failed save instead of dropping it](https://github.com/designfuchen/word-atlas/pull/13) | +35 / -1 across 2 files | 0 reviews · 0 comments |
 | 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#12: fix(quiz): don't offer distractors that share a meaning with the answer](https://github.com/designfuchen/word-atlas/pull/12) | +41 / -5 across 2 files | 0 reviews · 0 comments |

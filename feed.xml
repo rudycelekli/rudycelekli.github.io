@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-11-28T23:23:34Z</updated>
+  <updated>2026-11-30T09:46:43Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>NationalSecurityAgency/ghidra #9776: Preserve ByteProviderInputStream read and skip contracts</title>
+    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9776</id>
+    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9776"/>
+    <updated>2026-11-30T09:46:43Z</updated>
+    <summary>Merged public contribution. +4 / -3 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>NationalSecurityAgency/ghidra #9774: Clean up PyGhidra analysis listeners and preserve canceled state</title>
+    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9774</id>
+    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9774"/>
+    <updated>2026-11-30T09:46:43Z</updated>
+    <summary>Merged public contribution. +14 / -6 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>designfuchen/word-atlas #15: fix(store): reject a backup with an unsupported inner progress version</title>
     <id>https://github.com/designfuchen/word-atlas/pull/15</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/mjmirza/app-store-compliance/pull/2393"/>
     <updated>2026-11-24T21:17:28Z</updated>
     <summary>Merged public contribution. +9 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance #2381: fix(metadata): propagate failed store pulls and clean up Play edits</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2381</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2381"/>
-    <updated>2026-11-24T21:09:57Z</updated>
-    <summary>Merged public contribution. +62 / -6 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mjmirza/app-store-compliance #2392: fix(installer): retain payload when hook removal fails</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2392</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2392"/>
-    <updated>2026-11-24T20:38:19Z</updated>
-    <summary>Merged public contribution. +48 / -15 across 4 changed files.</summary>
   </entry>
 </feed>
