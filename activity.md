@@ -4,10 +4,11 @@ Evidence timestamp: **2026-11-30 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,187**
+Records: **4,188**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-11-30 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [#2782: fix(calendar): preserve repeated-hour events in ICS exports](https://github.com/HKUDS/DeepTutor/pull/2782) | +23 / -4 across 2 files | 1 reviews · 0 comments |
 | 2026-11-30 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [#9776: Preserve ByteProviderInputStream read and skip contracts](https://github.com/NationalSecurityAgency/ghidra/pull/9776) | +4 / -3 across 1 files | 2 reviews · 1 comments |
 | 2026-11-30 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [#9774: Clean up PyGhidra analysis listeners and preserve canceled state](https://github.com/NationalSecurityAgency/ghidra/pull/9774) | +14 / -6 across 1 files | 0 reviews · 1 comments |
 | 2026-11-28 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#15: fix(store): reject a backup with an unsupported inner progress version](https://github.com/designfuchen/word-atlas/pull/15) | +34 / -0 across 2 files | 0 reviews · 0 comments |
@@ -238,7 +239,7 @@ Records: **4,187**
 | 2026-11-17 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#8: Replay the final HTTP response after informational headers](https://github.com/erkamyaman/rust-anything/pull/8) | +36 / -15 across 1 files | 0 reviews · 1 comments |
 | 2026-11-17 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#7: Reject interrupted and malformed HTTP response bodies](https://github.com/erkamyaman/rust-anything/pull/7) | +51 / -11 across 1 files | 1 reviews · 1 comments |
 | 2026-11-17 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#1982: fix(cmb-cross-inference): accept both byte orders of float64 artifacts](https://github.com/harbor-framework/terminal-bench-science/pull/1982) | +124 / -11 across 3 files | 3 reviews · 12 comments |
-| 2026-11-17 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#2827: [TASK FIX] amr-poisson-optimize: start every graded candidate run from fresh state](https://github.com/harbor-framework/terminal-bench-science/pull/2827) | +206 / -18 across 1 files | 3 reviews · 13 comments |
+| 2026-11-17 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#2827: [TASK FIX] amr-poisson-optimize: start every graded candidate run from fresh state](https://github.com/harbor-framework/terminal-bench-science/pull/2827) | +206 / -18 across 1 files | 3 reviews · 12 comments |
 | 2026-11-17 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#1976: [TASK FIX] rv-astrometry-fitting: consolidate posterior, compatibility and contract fixes](https://github.com/harbor-framework/terminal-bench-science/pull/1976) | +263 / -9 across 7 files | 2 reviews · 13 comments |
 | 2026-11-17 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#2784: [TASK FIX] hysteretic-aquifer-control: cap verifier threads before any numerical work](https://github.com/harbor-framework/terminal-bench-science/pull/2784) | +21 / -2 across 2 files | 2 reviews · 10 comments |
 | 2026-11-17 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | [#2810: fix(egress): match domain targets written with a trailing root dot](https://github.com/opensandbox-group/OpenSandbox/pull/2810) | +180 / -9 across 7 files | 6 reviews · 4 comments |
