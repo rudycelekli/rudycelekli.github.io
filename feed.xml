@@ -4,356 +4,356 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-11-30T16:25:39Z</updated>
+  <updated>2026-12-04T21:20:07Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
   <entry>
-    <title>HKUDS/DeepTutor #2782: fix(calendar): preserve repeated-hour events in ICS exports</title>
-    <id>https://github.com/HKUDS/DeepTutor/pull/2782</id>
-    <link href="https://github.com/HKUDS/DeepTutor/pull/2782"/>
-    <updated>2026-11-30T16:25:39Z</updated>
-    <summary>Merged public contribution. +23 / -4 across 2 changed files.</summary>
+    <title>doop-design/doop #797: fix(cli): explain how to recover from a missing asset upload subcommand</title>
+    <id>https://github.com/doop-design/doop/pull/797</id>
+    <link href="https://github.com/doop-design/doop/pull/797"/>
+    <updated>2026-12-04T21:20:07Z</updated>
+    <summary>Merged public contribution. +17 / -1 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>NationalSecurityAgency/ghidra #9776: Preserve ByteProviderInputStream read and skip contracts</title>
-    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9776</id>
-    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9776"/>
-    <updated>2026-11-30T09:46:43Z</updated>
-    <summary>Merged public contribution. +4 / -3 across 1 changed files.</summary>
+    <title>github-community-projects/safe-settings #1113: fix(teams): ignore teams that hold an All-repository organization role</title>
+    <id>https://github.com/github-community-projects/safe-settings/pull/1113</id>
+    <link href="https://github.com/github-community-projects/safe-settings/pull/1113"/>
+    <updated>2026-12-04T13:54:26Z</updated>
+    <summary>Merged public contribution. +97 / -19 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>NationalSecurityAgency/ghidra #9774: Clean up PyGhidra analysis listeners and preserve canceled state</title>
-    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9774</id>
-    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9774"/>
-    <updated>2026-11-30T09:46:43Z</updated>
-    <summary>Merged public contribution. +14 / -6 across 1 changed files.</summary>
+    <title>tigerless-labs/autoharness #243: fix(stage): enforce advertised string field types</title>
+    <id>https://github.com/tigerless-labs/autoharness/pull/243</id>
+    <link href="https://github.com/tigerless-labs/autoharness/pull/243"/>
+    <updated>2026-12-03T14:02:55Z</updated>
+    <summary>Merged public contribution. +37 / -0 across 1 changed files.</summary>
   </entry>
   <entry>
-    <title>designfuchen/word-atlas #15: fix(store): reject a backup with an unsupported inner progress version</title>
-    <id>https://github.com/designfuchen/word-atlas/pull/15</id>
-    <link href="https://github.com/designfuchen/word-atlas/pull/15"/>
-    <updated>2026-11-28T23:23:34Z</updated>
-    <summary>Merged public contribution. +34 / -0 across 2 changed files.</summary>
+    <title>addyosmani/agent-skills #722: fix(webperf): pass lighthouse_audit's required page id</title>
+    <id>https://github.com/addyosmani/agent-skills/pull/722</id>
+    <link href="https://github.com/addyosmani/agent-skills/pull/722"/>
+    <updated>2026-12-03T05:44:05Z</updated>
+    <summary>Merged public contribution. +7 / -7 across 4 changed files.</summary>
   </entry>
   <entry>
-    <title>designfuchen/word-atlas #13: fix(store): retry a failed save instead of dropping it</title>
-    <id>https://github.com/designfuchen/word-atlas/pull/13</id>
-    <link href="https://github.com/designfuchen/word-atlas/pull/13"/>
-    <updated>2026-11-28T23:23:29Z</updated>
-    <summary>Merged public contribution. +35 / -1 across 2 changed files.</summary>
+    <title>addyosmani/agent-skills #730: fix(shipping-and-launch): keep body-parser 4xx errors out of the 500 handler</title>
+    <id>https://github.com/addyosmani/agent-skills/pull/730</id>
+    <link href="https://github.com/addyosmani/agent-skills/pull/730"/>
+    <updated>2026-12-03T05:43:50Z</updated>
+    <summary>Merged public contribution. +3 / -1 across 1 changed files.</summary>
   </entry>
   <entry>
-    <title>designfuchen/word-atlas #12: fix(quiz): don't offer distractors that share a meaning with the answer</title>
-    <id>https://github.com/designfuchen/word-atlas/pull/12</id>
-    <link href="https://github.com/designfuchen/word-atlas/pull/12"/>
-    <updated>2026-11-28T23:23:25Z</updated>
-    <summary>Merged public contribution. +41 / -5 across 2 changed files.</summary>
+    <title>addyosmani/agent-skills #731: fix(git-workflow-and-versioning): create the worktree branch so the example runs</title>
+    <id>https://github.com/addyosmani/agent-skills/pull/731</id>
+    <link href="https://github.com/addyosmani/agent-skills/pull/731"/>
+    <updated>2026-12-03T05:43:37Z</updated>
+    <summary>Merged public contribution. +6 / -3 across 1 changed files.</summary>
   </entry>
   <entry>
-    <title>designfuchen/word-atlas #14: fix(practice): draw practice words from the whole pool, not the first 60</title>
-    <id>https://github.com/designfuchen/word-atlas/pull/14</id>
-    <link href="https://github.com/designfuchen/word-atlas/pull/14"/>
-    <updated>2026-11-28T23:13:09Z</updated>
-    <summary>Merged public contribution. +21 / -4 across 3 changed files.</summary>
+    <title>wici-ai/inferssd #509: scripts: honor the complete macOS package version minimum</title>
+    <id>https://github.com/wici-ai/inferssd/pull/509</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/509"/>
+    <updated>2026-12-03T05:43:03Z</updated>
+    <summary>Merged public contribution. +41 / -3 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>CopilotKit/OpenBot #1557: Keep page-mode network capture when one recorded tab refuses the hook</title>
-    <id>https://github.com/CopilotKit/OpenBot/pull/1557</id>
-    <link href="https://github.com/CopilotKit/OpenBot/pull/1557"/>
-    <updated>2026-11-28T22:51:22Z</updated>
-    <summary>Merged public contribution. +43 / -3 across 3 changed files.</summary>
+    <title>wici-ai/inferssd #508: framework: keep machine profile locks exclusive across threads</title>
+    <id>https://github.com/wici-ai/inferssd/pull/508</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/508"/>
+    <updated>2026-12-03T05:42:53Z</updated>
+    <summary>Merged public contribution. +22 / -3 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>CopilotKit/OpenBot #1558: Find a typed value with an apostrophe in a form-encoded save body</title>
-    <id>https://github.com/CopilotKit/OpenBot/pull/1558</id>
-    <link href="https://github.com/CopilotKit/OpenBot/pull/1558"/>
-    <updated>2026-11-28T22:50:40Z</updated>
-    <summary>Merged public contribution. +15 / -0 across 3 changed files.</summary>
+    <title>wici-ai/inferssd #507: framework: validate show requests before running the engine</title>
+    <id>https://github.com/wici-ai/inferssd/pull/507</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/507"/>
+    <updated>2026-12-03T05:42:41Z</updated>
+    <summary>Merged public contribution. +44 / -14 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>CopilotKit/OpenBot #1564: Resolve a page's relative request against its base, as the browser does</title>
-    <id>https://github.com/CopilotKit/OpenBot/pull/1564</id>
-    <link href="https://github.com/CopilotKit/OpenBot/pull/1564"/>
-    <updated>2026-11-28T22:50:19Z</updated>
-    <summary>Merged public contribution. +30 / -1 across 3 changed files.</summary>
+    <title>wici-ai/inferssd #504: bench: capture parsed native diagnostics in the C locale</title>
+    <id>https://github.com/wici-ai/inferssd/pull/504</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/504"/>
+    <updated>2026-12-03T05:42:30Z</updated>
+    <summary>Merged public contribution. +15 / -1 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>HKUDS/DeepTutor #2780: fix(reading): preserve original extensions on long multilingual filenames</title>
-    <id>https://github.com/HKUDS/DeepTutor/pull/2780</id>
-    <link href="https://github.com/HKUDS/DeepTutor/pull/2780"/>
-    <updated>2026-11-28T12:26:37Z</updated>
-    <summary>Merged public contribution. +38 / -3 across 5 changed files.</summary>
+    <title>wici-ai/inferssd #503: bench: reject ambiguous JSON in benchmark evidence</title>
+    <id>https://github.com/wici-ai/inferssd/pull/503</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/503"/>
+    <updated>2026-12-03T05:42:20Z</updated>
+    <summary>Merged public contribution. +31 / -1 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>fabiocaccamo/python-benedict #663: Allow nesting frozen records without changing the inputs</title>
-    <id>https://github.com/fabiocaccamo/python-benedict/pull/663</id>
-    <link href="https://github.com/fabiocaccamo/python-benedict/pull/663"/>
-    <updated>2026-11-27T21:39:59Z</updated>
-    <summary>Merged public contribution. +19 / -0 across 2 changed files.</summary>
+    <title>wici-ai/inferssd #502: bench: bind device gate reports to their input bytes</title>
+    <id>https://github.com/wici-ai/inferssd/pull/502</id>
+    <link href="https://github.com/wici-ai/inferssd/pull/502"/>
+    <updated>2026-12-03T05:42:11Z</updated>
+    <summary>Merged public contribution. +38 / -6 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>fabiocaccamo/python-benedict #664: Detach shallow copies from the original outer dictionary</title>
-    <id>https://github.com/fabiocaccamo/python-benedict/pull/664</id>
-    <link href="https://github.com/fabiocaccamo/python-benedict/pull/664"/>
-    <updated>2026-11-27T21:39:48Z</updated>
-    <summary>Merged public contribution. +12 / -0 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1706: fix(watchlist): validate saved queries before recording a run</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1706</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1706"/>
+    <updated>2026-12-02T21:30:14Z</updated>
+    <summary>Merged public contribution. +65 / -10 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2483: fix(eval): isolate MMLU prompt mode and greedy temperature</title>
-    <id>https://github.com/JustVugg/colibri/pull/2483</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2483"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +72 / -2 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1710: fix(cli): reject impossible research lookback windows</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1710</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1710"/>
+    <updated>2026-12-02T21:28:13Z</updated>
+    <summary>Merged public contribution. +39 / -6 across 4 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2482: fix(eval): reject impossible MMLU subset sample counts</title>
-    <id>https://github.com/JustVugg/colibri/pull/2482</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2482"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +57 / -0 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1776: fix(ranking): evaluate each candidate date independently</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1776</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1776"/>
+    <updated>2026-12-02T21:27:52Z</updated>
+    <summary>Merged public contribution. +33 / -24 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2480: fix(chat): assemble SSE data fields before decoding JSON</title>
-    <id>https://github.com/JustVugg/colibri/pull/2480</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2480"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +60 / -4 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1775: fix(planner): cap external plans after filtering unavailable sources</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1775</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1775"/>
+    <updated>2026-12-02T21:27:46Z</updated>
+    <summary>Merged public contribution. +17 / -3 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2478: fix(chat): retain answer text alongside reasoning deltas</title>
-    <id>https://github.com/JustVugg/colibri/pull/2478</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2478"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +49 / -4 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1785: fix(briefing): skip unreadable saved archives</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1785</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1785"/>
+    <updated>2026-12-02T21:27:23Z</updated>
+    <summary>Merged public contribution. +21 / -2 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2477: fix(api): validate compaction requests before inference admission</title>
-    <id>https://github.com/JustVugg/colibri/pull/2477</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2477"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +162 / -16 across 3 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1784: fix(html): keep comparison prose when removing invitations</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1784</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1784"/>
+    <updated>2026-12-02T21:27:16Z</updated>
+    <summary>Merged public contribution. +19 / -1 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2475: fix(cli): preserve Markdown across streamed prefix boundaries</title>
-    <id>https://github.com/JustVugg/colibri/pull/2475</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2475"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +40 / -0 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1780: fix(render): preserve explicit comparison column labels</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1780</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1780"/>
+    <updated>2026-12-02T21:27:09Z</updated>
+    <summary>Merged public contribution. +22 / -10 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2473: fix(chat): identify remote document destinations by literal address</title>
-    <id>https://github.com/JustVugg/colibri/pull/2473</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2473"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +36 / -1 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1777: fix(watchlist): retain failed subprocess runs without aborting the batch</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1777</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1777"/>
+    <updated>2026-12-02T21:27:02Z</updated>
+    <summary>Merged public contribution. +54 / -0 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2472: fix(mcp): reject malformed UTF-8 without ending the session</title>
-    <id>https://github.com/JustVugg/colibri/pull/2472</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2472"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +42 / -2 across 2 changed files.</summary>
+    <title>mvanhorn/last30days-skill #1769: fix(planner): keep duplicate labels from sharing ranking streams</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1769</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1769"/>
+    <updated>2026-12-02T21:26:55Z</updated>
+    <summary>Merged public contribution. +33 / -2 across 3 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2471: fix(mcp): measure wait deadlines with the monotonic clock</title>
-    <id>https://github.com/JustVugg/colibri/pull/2471</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2471"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +84 / -6 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2470: fix(mcp): refresh the configured source engine before start</title>
-    <id>https://github.com/JustVugg/colibri/pull/2470</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2470"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +104 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2469: fix(api): preserve GLM answer prose after streamed tool calls</title>
-    <id>https://github.com/JustVugg/colibri/pull/2469</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2469"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +79 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2468: fix(api): cache compaction summaries for exactly their replaced prefix</title>
-    <id>https://github.com/JustVugg/colibri/pull/2468</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2468"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +72 / -6 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2467: fix(convert): preserve Inkling source shards on output aliases</title>
-    <id>https://github.com/JustVugg/colibri/pull/2467</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2467"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +65 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2466: fix(convert): stop Inkling raw copies at unexpected EOF</title>
-    <id>https://github.com/JustVugg/colibri/pull/2466</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2466"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +54 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2465: fix(sft): remove stale files for empty prepared splits</title>
-    <id>https://github.com/JustVugg/colibri/pull/2465</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2465"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +61 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2464: fix(atlas): exclude held-out traces from every specialist set</title>
-    <id>https://github.com/JustVugg/colibri/pull/2464</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2464"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +69 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2452: test(setup): isolate fixture capacity from physical host disk space</title>
-    <id>https://github.com/JustVugg/colibri/pull/2452</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2452"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +25 / -0 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2451: test(score): pin float32 KV for the fixture reference</title>
-    <id>https://github.com/JustVugg/colibri/pull/2451</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2451"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +4 / -1 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2450: fix(mcp): serialize overlapping server lifecycle actions</title>
-    <id>https://github.com/JustVugg/colibri/pull/2450</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2450"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +105 / -9 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2449: fix(v41): preserve qualified tool names in API responses</title>
-    <id>https://github.com/JustVugg/colibri/pull/2449</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2449"/>
-    <updated>2026-11-26T12:20:33Z</updated>
+    <title>clipy-recorder/clipy #949: fix(desktop): keep the latest dictation in the paste popover</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/949</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/949"/>
+    <updated>2026-12-02T12:35:23Z</updated>
     <summary>Merged public contribution. +72 / -1 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2448: fix(setup): reject invalid explicit ports before setup work</title>
-    <id>https://github.com/JustVugg/colibri/pull/2448</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2448"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +19 / -0 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #948: test(transcribe): clean temporary audio fixtures after each suite</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/948</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/948"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +16 / -3 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>JustVugg/colibri #2446: fix(api): instruct Qwen3-Coder when tools are required</title>
-    <id>https://github.com/JustVugg/colibri/pull/2446</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2446"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +68 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2445: fix(json): reject invalid raw UTF-8 in checked documents</title>
-    <id>https://github.com/JustVugg/colibri/pull/2445</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2445"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +92 / -6 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2444: fix(download): preserve exact filenames in curl fallback URLs</title>
-    <id>https://github.com/JustVugg/colibri/pull/2444</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2444"/>
-    <updated>2026-11-26T12:20:33Z</updated>
-    <summary>Merged public contribution. +75 / -7 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2481: fix(mcp): reject non-JSON constants before dispatch</title>
-    <id>https://github.com/JustVugg/colibri/pull/2481</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2481"/>
-    <updated>2026-11-26T12:20:32Z</updated>
-    <summary>Merged public contribution. +61 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2479: fix(chat): report SSE failures and premature response closure</title>
-    <id>https://github.com/JustVugg/colibri/pull/2479</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2479"/>
-    <updated>2026-11-26T12:20:32Z</updated>
-    <summary>Merged public contribution. +59 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>JustVugg/colibri #2476: fix(api): report matched API stop before engine length cap</title>
-    <id>https://github.com/JustVugg/colibri/pull/2476</id>
-    <link href="https://github.com/JustVugg/colibri/pull/2476"/>
-    <updated>2026-11-26T12:20:32Z</updated>
+    <title>clipy-recorder/clipy #947: fix(desktop): wait for slow recording library refreshes</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/947</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/947"/>
+    <updated>2026-12-02T12:35:23Z</updated>
     <summary>Merged public contribution. +63 / -2 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>mvanhorn/last30days-skill #1619: fix: keep usable subqueries from malformed provider plans</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1619</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1619"/>
-    <updated>2026-11-25T17:52:39Z</updated>
-    <summary>Merged public contribution. +125 / -6 across 3 changed files.</summary>
+    <title>clipy-recorder/clipy #946: fix(desktop): preserve notes typed before the saved draft loads</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/946</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/946"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +70 / -5 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>mvanhorn/last30days-skill #1618: fix: bound the remote query planning step</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1618</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1618"/>
-    <updated>2026-11-25T17:51:45Z</updated>
-    <summary>Merged public contribution. +199 / -1 across 5 changed files.</summary>
+    <title>clipy-recorder/clipy #945: fix(moments): keep repeated plain key presses paired when sampling</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/945</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/945"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +31 / -0 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>mjmirza/app-store-compliance #2379: fix(guard): read quoted Xcode deployment target keys</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2379</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2379"/>
-    <updated>2026-11-25T17:47:53Z</updated>
-    <summary>Merged public contribution. +91 / -2 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #944: fix(desktop): group yesterday by local calendar boundaries</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/944</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/944"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +36 / -2 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>playcanvas/splat-transform #355: Keep one non-finite value from corrupting its compressed PLY chunk</title>
-    <id>https://github.com/playcanvas/splat-transform/pull/355</id>
-    <link href="https://github.com/playcanvas/splat-transform/pull/355"/>
-    <updated>2026-11-25T13:56:07Z</updated>
-    <summary>Merged public contribution. +102 / -23 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #943: fix(desktop): preserve input-method keys in clipboard search</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/943</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/943"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +56 / -0 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>Prism-Shadow/penguin-harness #1830: fix(ci): validate all packages for unknown lockfile formats</title>
-    <id>https://github.com/Prism-Shadow/penguin-harness/pull/1830</id>
-    <link href="https://github.com/Prism-Shadow/penguin-harness/pull/1830"/>
-    <updated>2026-11-25T10:22:25Z</updated>
-    <summary>Merged public contribution. +48 / -0 across 4 changed files.</summary>
+    <title>clipy-recorder/clipy #942: docs(transcribe): explain how to resume model downloads</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/942</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/942"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +3 / -1 across 1 changed files.</summary>
   </entry>
   <entry>
-    <title>Prism-Shadow/penguin-harness #1831: docs: explain how the dev server selects its CLI</title>
-    <id>https://github.com/Prism-Shadow/penguin-harness/pull/1831</id>
-    <link href="https://github.com/Prism-Shadow/penguin-harness/pull/1831"/>
-    <updated>2026-11-25T09:56:13Z</updated>
-    <summary>Merged public contribution. +40 / -12 across 4 changed files.</summary>
+    <title>clipy-recorder/clipy #941: fix(moments): count distinct frames toward the legacy quota</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/941</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/941"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +38 / -7 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>anmolkapil/plexo #184: fix: accept pasted local torrent and NZB paths with forward slashes or quotes</title>
-    <id>https://github.com/anmolkapil/plexo/pull/184</id>
-    <link href="https://github.com/anmolkapil/plexo/pull/184"/>
-    <updated>2026-11-25T09:03:21Z</updated>
-    <summary>Merged public contribution. +21 / -1 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #940: fix(config): honor explicit transcription opt-out</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/940</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/940"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +8 / -2 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>mjmirza/app-store-compliance #2386: fix(accessibility): report undersized Android dimensions alongside wrap_content</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2386</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2386"/>
-    <updated>2026-11-25T02:20:08Z</updated>
-    <summary>Merged public contribution. +381 / -12 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #939: fix(config): accept a speech provider key from the environment</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/939</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/939"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +28 / -10 across 5 changed files.</summary>
   </entry>
   <entry>
-    <title>mjmirza/app-store-compliance #2395: fix(installer): preserve user-owned OpenCode plugin files</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2395</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2395"/>
-    <updated>2026-11-24T23:03:29Z</updated>
-    <summary>Merged public contribution. +74 / -4 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #938: fix(moments): honor cancellation for rules-only plans</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/938</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/938"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +20 / -1 across 2 changed files.</summary>
   </entry>
   <entry>
-    <title>mjmirza/app-store-compliance #2394: fix(installer): validate Kimi managed block markers</title>
-    <id>https://github.com/mjmirza/app-store-compliance/pull/2394</id>
-    <link href="https://github.com/mjmirza/app-store-compliance/pull/2394"/>
-    <updated>2026-11-24T22:03:53Z</updated>
-    <summary>Merged public contribution. +78 / -16 across 2 changed files.</summary>
+    <title>clipy-recorder/clipy #937: fix(transcribe): reset worker retry budget when transcription progresses</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/937</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/937"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +23 / -4 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #936: fix(transcribe): honor cancellation when verifying a cached model part</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/936</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/936"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +20 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #935: fix(transcribe): verify that installed model artifacts are files</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/935</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/935"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +16 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #934: fix(transcribe): keep AssemblyAI text without word timestamps</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/934</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/934"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +15 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #932: fix(capture): reject infinite recording durations</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/932</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/932"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +10 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #931: fix(capture): fall back when ffprobe reports an invalid duration</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/931</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/931"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +8 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>clipy-recorder/clipy #930: fix(capture): ignore pointer presses that began while paused</title>
+    <id>https://github.com/clipy-recorder/clipy/pull/930</id>
+    <link href="https://github.com/clipy-recorder/clipy/pull/930"/>
+    <updated>2026-12-02T12:35:23Z</updated>
+    <summary>Merged public contribution. +23 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>HKUDS/DeepTutor #2781: fix(hints): reuse completed results after request cancellation</title>
+    <id>https://github.com/HKUDS/DeepTutor/pull/2781</id>
+    <link href="https://github.com/HKUDS/DeepTutor/pull/2781"/>
+    <updated>2026-12-02T08:28:23Z</updated>
+    <summary>Merged public contribution. +37 / -7 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #112: tools: verify dispatch label hashes after bundle relocation</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/112</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/112"/>
+    <updated>2026-12-01T17:25:48Z</updated>
+    <summary>Merged public contribution. +113 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #111: tools: validate native shader receipts across checkout paths</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/111</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/111"/>
+    <updated>2026-12-01T17:25:41Z</updated>
+    <summary>Merged public contribution. +113 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #110: tools: distinguish incomplete CUDA timeline evidence</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/110</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/110"/>
+    <updated>2026-12-01T17:25:32Z</updated>
+    <summary>Merged public contribution. +79 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #109: tools: keep the existing segment report when inputs fail</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/109</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/109"/>
+    <updated>2026-12-01T17:25:22Z</updated>
+    <summary>Merged public contribution. +70 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #108: build: list the current module and test targets in make help</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/108</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/108"/>
+    <updated>2026-12-01T17:25:14Z</updated>
+    <summary>Merged public contribution. +5 / -2 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #107: tools: bind native codegen evidence to the inspected object</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/107</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/107"/>
+    <updated>2026-12-01T17:25:05Z</updated>
+    <summary>Merged public contribution. +70 / -6 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #106: build: honor Cargo selected on PATH</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/106</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/106"/>
+    <updated>2026-12-01T17:24:57Z</updated>
+    <summary>Merged public contribution. +2 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #105: install: avoid false module absence under pipefail</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/105</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/105"/>
+    <updated>2026-12-01T17:24:49Z</updated>
+    <summary>Merged public contribution. +5 / -2 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>nvdriver/nvdriver #104: boot: bind sysfs files to file targets in the legacy cover</title>
+    <id>https://github.com/nvdriver/nvdriver/pull/104</id>
+    <link href="https://github.com/nvdriver/nvdriver/pull/104"/>
+    <updated>2026-12-01T17:24:42Z</updated>
+    <summary>Merged public contribution. +26 / -3 across 1 changed files.</summary>
   </entry>
 </feed>
