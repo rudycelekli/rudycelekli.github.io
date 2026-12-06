@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-05 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,296**
+Records: **4,297**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-05 | [doop-design/doop](https://github.com/doop-design/doop) | [#796: fix(canvas): show the open canvas in browser tab titles](https://github.com/doop-design/doop/pull/796) | +51 / -0 across 3 files | 1 reviews · 1 comments |
 | 2026-12-04 | [doop-design/doop](https://github.com/doop-design/doop) | [#797: fix(cli): explain how to recover from a missing asset upload subcommand](https://github.com/doop-design/doop/pull/797) | +17 / -1 across 2 files | 0 reviews · 2 comments |
 | 2026-12-04 | [github-community-projects/safe-settings](https://github.com/github-community-projects/safe-settings) | [#1113: fix(teams): ignore teams that hold an All-repository organization role](https://github.com/github-community-projects/safe-settings/pull/1113) | +97 / -19 across 2 files | 7 reviews · 0 comments |
 | 2026-12-03 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | [#243: fix(stage): enforce advertised string field types](https://github.com/tigerless-labs/autoharness/pull/243) | +37 / -0 across 1 files | 0 reviews · 4 comments |

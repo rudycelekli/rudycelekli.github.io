@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-04T21:20:07Z</updated>
+  <updated>2026-12-05T23:14:27Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>doop-design/doop #796: fix(canvas): show the open canvas in browser tab titles</title>
+    <id>https://github.com/doop-design/doop/pull/796</id>
+    <link href="https://github.com/doop-design/doop/pull/796"/>
+    <updated>2026-12-05T23:14:27Z</updated>
+    <summary>Merged public contribution. +51 / -0 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>doop-design/doop #797: fix(cli): explain how to recover from a missing asset upload subcommand</title>
     <id>https://github.com/doop-design/doop/pull/797</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/nvdriver/nvdriver/pull/105"/>
     <updated>2026-12-01T17:24:49Z</updated>
     <summary>Merged public contribution. +5 / -2 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>nvdriver/nvdriver #104: boot: bind sysfs files to file targets in the legacy cover</title>
-    <id>https://github.com/nvdriver/nvdriver/pull/104</id>
-    <link href="https://github.com/nvdriver/nvdriver/pull/104"/>
-    <updated>2026-12-01T17:24:42Z</updated>
-    <summary>Merged public contribution. +26 / -3 across 1 changed files.</summary>
   </entry>
 </feed>
