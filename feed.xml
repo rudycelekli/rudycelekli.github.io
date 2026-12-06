@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-05T23:14:27Z</updated>
+  <updated>2026-12-06T06:21:18Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>Luo-Yihang/Mundo #14: Check weight shard count before preparing a render</title>
+    <id>https://github.com/Luo-Yihang/Mundo/pull/14</id>
+    <link href="https://github.com/Luo-Yihang/Mundo/pull/14"/>
+    <updated>2026-12-06T06:21:18Z</updated>
+    <summary>Merged public contribution. +9 / -0 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Luo-Yihang/Mundo #13: Reject unsupported GPU shard counts before preparing weights</title>
+    <id>https://github.com/Luo-Yihang/Mundo/pull/13</id>
+    <link href="https://github.com/Luo-Yihang/Mundo/pull/13"/>
+    <updated>2026-12-06T06:19:22Z</updated>
+    <summary>Merged public contribution. +2 / -0 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>doop-design/doop #796: fix(canvas): show the open canvas in browser tab titles</title>
     <id>https://github.com/doop-design/doop/pull/796</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/nvdriver/nvdriver/pull/107"/>
     <updated>2026-12-01T17:25:05Z</updated>
     <summary>Merged public contribution. +70 / -6 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>nvdriver/nvdriver #106: build: honor Cargo selected on PATH</title>
-    <id>https://github.com/nvdriver/nvdriver/pull/106</id>
-    <link href="https://github.com/nvdriver/nvdriver/pull/106"/>
-    <updated>2026-12-01T17:24:57Z</updated>
-    <summary>Merged public contribution. +2 / -1 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>nvdriver/nvdriver #105: install: avoid false module absence under pipefail</title>
-    <id>https://github.com/nvdriver/nvdriver/pull/105</id>
-    <link href="https://github.com/nvdriver/nvdriver/pull/105"/>
-    <updated>2026-12-01T17:24:49Z</updated>
-    <summary>Merged public contribution. +5 / -2 across 1 changed files.</summary>
   </entry>
 </feed>

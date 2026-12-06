@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 9,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-12-01T20:37:13Z",
+      "deletions": 0,
+      "merged_at": "2026-12-06T06:21:18Z",
+      "number": 14,
+      "repository": "Luo-Yihang/Mundo",
+      "repository_url": "https://github.com/Luo-Yihang/Mundo",
+      "reviews": 1,
+      "title": "Check weight shard count before preparing a render",
+      "url": "https://github.com/Luo-Yihang/Mundo/pull/14"
+    },
+    {
+      "additions": 2,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-12-01T20:37:08Z",
+      "deletions": 0,
+      "merged_at": "2026-12-06T06:19:22Z",
+      "number": 13,
+      "repository": "Luo-Yihang/Mundo",
+      "repository_url": "https://github.com/Luo-Yihang/Mundo",
+      "reviews": 0,
+      "title": "Reject unsupported GPU shard counts before preparing weights",
+      "url": "https://github.com/Luo-Yihang/Mundo/pull/13"
+    },
+    {
       "additions": 51,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -68784,7 +68816,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4297,
+  "record_count": 4299,
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05"
+  "updated_at_utc": "2026-12-06"
 }
