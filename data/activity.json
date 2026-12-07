@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 99,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 4,
+      "commits": 3,
+      "created_at": "2026-12-04T04:38:08Z",
+      "deletions": 1,
+      "merged_at": "2026-12-07T09:58:50Z",
+      "number": 21321,
+      "repository": "unslothai/unsloth",
+      "repository_url": "https://github.com/unslothai/unsloth",
+      "reviews": 0,
+      "title": "DecisionTrainer: keep ordinal loss stable across microbatches",
+      "url": "https://github.com/unslothai/unsloth/pull/21321"
+    },
+    {
       "additions": 56,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -67872,7 +67888,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4240,
+  "record_count": 4241,
   "schema_version": 1,
   "updated_at_utc": "2026-12-07"
 }
