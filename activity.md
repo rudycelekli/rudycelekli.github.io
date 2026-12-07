@@ -4,10 +4,14 @@ Evidence timestamp: **2026-12-07 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,227**
+Records: **4,231**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#3093: fix(reports): label retained findings from stopped scans as partial](https://github.com/openai/codex-security/pull/3093) | +16 / -5 across 2 files | 1 reviews · 0 comments |
+| 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#3086: fix(ci): check Markdown in the security policy and examples index](https://github.com/openai/codex-security/pull/3086) | +15 / -11 across 3 files | 1 reviews · 0 comments |
+| 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#3092: fix(ci): distinguish TODO tests from skips in JUnit comparisons](https://github.com/openai/codex-security/pull/3092) | +21 / -3 across 2 files | 1 reviews · 0 comments |
+| 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#3088: fix(release): stop polling incomplete GitHub job listings](https://github.com/openai/codex-security/pull/3088) | +21 / -0 across 2 files | 1 reviews · 0 comments |
 | 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#2638: fix(imports): skip Inspector NotAvailable fixed versions](https://github.com/openai/codex-security/pull/2638) | +3 / -2 across 2 files | 1 reviews · 0 comments |
 | 2026-12-06 | [Luo-Yihang/Mundo](https://github.com/Luo-Yihang/Mundo) | [#14: Check weight shard count before preparing a render](https://github.com/Luo-Yihang/Mundo/pull/14) | +9 / -0 across 1 files | 1 reviews · 0 comments |
 | 2026-12-06 | [Luo-Yihang/Mundo](https://github.com/Luo-Yihang/Mundo) | [#13: Reject unsupported GPU shard counts before preparing weights](https://github.com/Luo-Yihang/Mundo/pull/13) | +2 / -0 across 1 files | 0 reviews · 0 comments |
