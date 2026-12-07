@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 3,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 6,
+      "created_at": "2026-11-13T08:42:50Z",
+      "deletions": 2,
+      "merged_at": "2026-12-07T01:18:37Z",
+      "number": 2638,
+      "repository": "openai/codex-security",
+      "repository_url": "https://github.com/openai/codex-security",
+      "reviews": 1,
+      "title": "fix(imports): skip Inspector NotAvailable fixed versions",
+      "url": "https://github.com/openai/codex-security/pull/2638"
+    },
+    {
       "additions": 9,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 1,
@@ -67648,7 +67664,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4226,
+  "record_count": 4227,
   "schema_version": 1,
   "updated_at_utc": "2026-12-07"
 }
