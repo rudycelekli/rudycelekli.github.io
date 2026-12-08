@@ -5816,6 +5816,22 @@
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/1976"
     },
     {
+      "additions": 21,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 10,
+      "commits": 1,
+      "created_at": "2026-11-11T22:56:50Z",
+      "deletions": 2,
+      "merged_at": "2026-11-17T13:04:57Z",
+      "number": 2784,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 2,
+      "title": "[TASK FIX] hysteretic-aquifer-control: cap verifier threads before any numerical work",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2784"
+    },
+    {
       "additions": 180,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 7,
@@ -5878,6 +5894,22 @@
       "reviews": 0,
       "title": "docs: link maintained LWJGL game development book",
       "url": "https://github.com/codecrafters-io/build-your-own-x/pull/2021"
+    },
+    {
+      "additions": 9,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 8,
+      "commits": 1,
+      "created_at": "2026-11-11T23:04:51Z",
+      "deletions": 9,
+      "merged_at": "2026-11-17T03:42:56Z",
+      "number": 2800,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 2,
+      "title": "[TASK FIX] cell-lineage-reconstruction: state the F1 and error bars as requirements",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2800"
     },
     {
       "additions": 58,
@@ -8504,6 +8536,22 @@
       "url": "https://github.com/opensandbox-group/OpenSandbox/pull/2809"
     },
     {
+      "additions": 1,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 8,
+      "commits": 1,
+      "created_at": "2026-11-11T23:02:05Z",
+      "deletions": 1,
+      "merged_at": "2026-11-13T00:46:31Z",
+      "number": 2795,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 1,
+      "title": "[TASK FIX] tumor-immune-interface: state the two acceptance parts as requirements",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2795"
+    },
+    {
       "additions": 62,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -8758,6 +8806,22 @@
       "reviews": 2,
       "title": "Fix reactor feed cutoff at the dosing-window boundary",
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/1897"
+    },
+    {
+      "additions": 7,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 10,
+      "commits": 1,
+      "created_at": "2026-11-11T23:05:47Z",
+      "deletions": 1,
+      "merged_at": "2026-11-13T00:22:26Z",
+      "number": 2802,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 1,
+      "title": "[TASK FIX] geometric-pharmacophore-alignment: describe the reference solution the rubric grades",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2802"
     },
     {
       "additions": 0,
@@ -9016,6 +9080,38 @@
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2025"
     },
     {
+      "additions": 98,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 8,
+      "commits": 1,
+      "created_at": "2026-11-11T22:56:23Z",
+      "deletions": 1,
+      "merged_at": "2026-11-12T22:20:11Z",
+      "number": 2783,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 0,
+      "title": "[TASK FIX] certified-sparse-regression: size the verifier pool by the container CPU quota",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2783"
+    },
+    {
+      "additions": 20,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 6,
+      "commits": 1,
+      "created_at": "2026-11-11T22:58:40Z",
+      "deletions": 6,
+      "merged_at": "2026-11-12T22:20:06Z",
+      "number": 2788,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 0,
+      "title": "[TASK FIX] energy-routing: stop requiring an undisclosed order between the two experiments",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2788"
+    },
+    {
       "additions": 95,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -9030,6 +9126,22 @@
       "reviews": 1,
       "title": "[TASK FIX] noisy-blackbox-optimization: support annotated dataclass solvers",
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2112"
+    },
+    {
+      "additions": 5,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 6,
+      "commits": 1,
+      "created_at": "2026-11-11T23:03:04Z",
+      "deletions": 5,
+      "merged_at": "2026-11-12T22:18:44Z",
+      "number": 2797,
+      "repository": "harbor-framework/terminal-bench-science",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-science",
+      "reviews": 1,
+      "title": "[TASK FIX] noisy-blackbox-optimization: drop the reward values from the policy and failure rules",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2797"
     },
     {
       "additions": 128,
@@ -9128,6 +9240,22 @@
       "url": "https://github.com/facebookresearch/swe-sweep/pull/26"
     },
     {
+      "additions": 89,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-11-09T20:33:57Z",
+      "deletions": 3,
+      "merged_at": "2026-11-12T14:37:10Z",
+      "number": 58,
+      "repository": "facebookresearch/swe-sweep",
+      "repository_url": "https://github.com/facebookresearch/swe-sweep",
+      "reviews": 0,
+      "title": "fix(scoring): count grader crashes that omit the trial fields",
+      "url": "https://github.com/facebookresearch/swe-sweep/pull/58"
+    },
+    {
       "additions": 127,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 101,
@@ -9190,6 +9318,22 @@
       "reviews": 0,
       "title": "fix(cli): bound Docker infrastructure health checks",
       "url": "https://github.com/facebookresearch/swe-sweep/pull/44"
+    },
+    {
+      "additions": 2,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-11-09T20:37:19Z",
+      "deletions": 0,
+      "merged_at": "2026-11-12T14:36:14Z",
+      "number": 62,
+      "repository": "facebookresearch/swe-sweep",
+      "repository_url": "https://github.com/facebookresearch/swe-sweep",
+      "reviews": 0,
+      "title": "fix(cli): pass Harbor --yes from sweep eval",
+      "url": "https://github.com/facebookresearch/swe-sweep/pull/62"
     },
     {
       "additions": 1,
@@ -14246,6 +14390,22 @@
       "reviews": 1,
       "title": "fix: refuse superscript Windows device names in a torrent",
       "url": "https://github.com/anmolkapil/plexo/pull/176"
+    },
+    {
+      "additions": 468,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 5,
+      "comments": 3,
+      "commits": 7,
+      "created_at": "2026-11-02T16:24:00Z",
+      "deletions": 46,
+      "merged_at": "2026-11-04T06:33:07Z",
+      "number": 5296,
+      "repository": "thedotmack/claude-mem",
+      "repository_url": "https://github.com/thedotmack/claude-mem",
+      "reviews": 1,
+      "title": "fix(adoption): preserve actual checkout paths before remapping memories",
+      "url": "https://github.com/thedotmack/claude-mem/pull/5296"
     },
     {
       "additions": 95,
@@ -68064,7 +68224,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4252,
+  "record_count": 4262,
   "schema_version": 1,
   "updated_at_utc": "2026-12-08"
 }
