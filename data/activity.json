@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 20,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 0,
+      "commits": 4,
+      "created_at": "2026-10-23T04:22:27Z",
+      "deletions": 29,
+      "merged_at": "2026-12-08T07:38:00Z",
+      "number": 1791,
+      "repository": "open-compass/VLMEvalKit",
+      "repository_url": "https://github.com/open-compass/VLMEvalKit",
+      "reviews": 0,
+      "title": "fix(gsm8k-v): extract numbers written with thousands separators",
+      "url": "https://github.com/open-compass/VLMEvalKit/pull/1791"
+    },
+    {
       "additions": 99,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -67888,7 +67904,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4241,
+  "record_count": 4242,
   "schema_version": 1,
   "updated_at_utc": "2026-12-08"
 }
