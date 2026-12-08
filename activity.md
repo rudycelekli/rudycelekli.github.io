@@ -4,10 +4,22 @@ Evidence timestamp: **2026-12-08 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,242**
+Records: **4,254**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3131: fix(logs): skip unrelated damaged archive headers during scan lookup](https://github.com/openai/codex-security/pull/3131) | +44 / -23 across 2 files | 1 reviews · 1 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3140: fix(reports): keep exact file paths in legacy deferred review notes](https://github.com/openai/codex-security/pull/3140) | +31 / -37 across 2 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3138: fix(workbench): display the latest saved scan activity instant](https://github.com/openai/codex-security/pull/3138) | +25 / -25 across 4 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3137: fix(sarif): preserve saved root-cause evidence locations](https://github.com/openai/codex-security/pull/3137) | +35 / -31 across 2 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3136: fix(package): retain install smoke errors when cleanup also fails](https://github.com/openai/codex-security/pull/3136) | +64 / -100 across 3 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3135: fix(cli): retain saved history errors when diagnostics fail](https://github.com/openai/codex-security/pull/3135) | +58 / -53 across 2 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3134: fix(cli): show when a saved scan finished](https://github.com/openai/codex-security/pull/3134) | +17 / -15 across 4 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3133: fix(ci): run classification and result checks from symlinked checkouts](https://github.com/openai/codex-security/pull/3133) | +15 / -15 across 4 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3132: fix(reports): preserve requested scope in Deep Scan worker threat models](https://github.com/openai/codex-security/pull/3132) | +28 / -23 across 3 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3127: fix(workbench): keep the cited line in bounded source excerpts](https://github.com/openai/codex-security/pull/3127) | +10 / -7 across 2 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3123: fix(cli): resolve symlink parents before creating project configs](https://github.com/openai/codex-security/pull/3123) | +23 / -24 across 3 files | 1 reviews · 0 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3121: fix(export): ignore blank rows in ServiceNow CSV templates](https://github.com/openai/codex-security/pull/3121) | +2 / -2 across 2 files | 1 reviews · 0 comments |
 | 2026-12-08 | [open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | [#1791: fix(gsm8k-v): extract numbers written with thousands separators](https://github.com/open-compass/VLMEvalKit/pull/1791) | +20 / -29 across 1 files | 0 reviews · 0 comments |
 | 2026-12-07 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | [#21321: DecisionTrainer: keep ordinal loss stable across microbatches](https://github.com/unslothai/unsloth/pull/21321) | +99 / -1 across 2 files | 0 reviews · 4 comments |
 | 2026-12-07 | [openai/codex-security](https://github.com/openai/codex-security) | [#3082: fix(ci): balance equally timed test shards by file count](https://github.com/openai/codex-security/pull/3082) | +56 / -19 across 3 files | 1 reviews · 0 comments |

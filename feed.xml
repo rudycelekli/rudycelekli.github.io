@@ -4,8 +4,92 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-08T07:38:00Z</updated>
+  <updated>2026-12-08T10:20:44Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>openai/codex-security #3131: fix(logs): skip unrelated damaged archive headers during scan lookup</title>
+    <id>https://github.com/openai/codex-security/pull/3131</id>
+    <link href="https://github.com/openai/codex-security/pull/3131"/>
+    <updated>2026-12-08T10:20:44Z</updated>
+    <summary>Merged public contribution. +44 / -23 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3140: fix(reports): keep exact file paths in legacy deferred review notes</title>
+    <id>https://github.com/openai/codex-security/pull/3140</id>
+    <link href="https://github.com/openai/codex-security/pull/3140"/>
+    <updated>2026-12-08T10:10:12Z</updated>
+    <summary>Merged public contribution. +31 / -37 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3138: fix(workbench): display the latest saved scan activity instant</title>
+    <id>https://github.com/openai/codex-security/pull/3138</id>
+    <link href="https://github.com/openai/codex-security/pull/3138"/>
+    <updated>2026-12-08T10:10:03Z</updated>
+    <summary>Merged public contribution. +25 / -25 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3137: fix(sarif): preserve saved root-cause evidence locations</title>
+    <id>https://github.com/openai/codex-security/pull/3137</id>
+    <link href="https://github.com/openai/codex-security/pull/3137"/>
+    <updated>2026-12-08T10:09:55Z</updated>
+    <summary>Merged public contribution. +35 / -31 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3136: fix(package): retain install smoke errors when cleanup also fails</title>
+    <id>https://github.com/openai/codex-security/pull/3136</id>
+    <link href="https://github.com/openai/codex-security/pull/3136"/>
+    <updated>2026-12-08T10:09:45Z</updated>
+    <summary>Merged public contribution. +64 / -100 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3135: fix(cli): retain saved history errors when diagnostics fail</title>
+    <id>https://github.com/openai/codex-security/pull/3135</id>
+    <link href="https://github.com/openai/codex-security/pull/3135"/>
+    <updated>2026-12-08T10:09:36Z</updated>
+    <summary>Merged public contribution. +58 / -53 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3134: fix(cli): show when a saved scan finished</title>
+    <id>https://github.com/openai/codex-security/pull/3134</id>
+    <link href="https://github.com/openai/codex-security/pull/3134"/>
+    <updated>2026-12-08T10:09:27Z</updated>
+    <summary>Merged public contribution. +17 / -15 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3133: fix(ci): run classification and result checks from symlinked checkouts</title>
+    <id>https://github.com/openai/codex-security/pull/3133</id>
+    <link href="https://github.com/openai/codex-security/pull/3133"/>
+    <updated>2026-12-08T10:09:19Z</updated>
+    <summary>Merged public contribution. +15 / -15 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3132: fix(reports): preserve requested scope in Deep Scan worker threat models</title>
+    <id>https://github.com/openai/codex-security/pull/3132</id>
+    <link href="https://github.com/openai/codex-security/pull/3132"/>
+    <updated>2026-12-08T10:09:09Z</updated>
+    <summary>Merged public contribution. +28 / -23 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3127: fix(workbench): keep the cited line in bounded source excerpts</title>
+    <id>https://github.com/openai/codex-security/pull/3127</id>
+    <link href="https://github.com/openai/codex-security/pull/3127"/>
+    <updated>2026-12-08T10:08:59Z</updated>
+    <summary>Merged public contribution. +10 / -7 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3123: fix(cli): resolve symlink parents before creating project configs</title>
+    <id>https://github.com/openai/codex-security/pull/3123</id>
+    <link href="https://github.com/openai/codex-security/pull/3123"/>
+    <updated>2026-12-08T10:08:50Z</updated>
+    <summary>Merged public contribution. +23 / -24 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3121: fix(export): ignore blank rows in ServiceNow CSV templates</title>
+    <id>https://github.com/openai/codex-security/pull/3121</id>
+    <link href="https://github.com/openai/codex-security/pull/3121"/>
+    <updated>2026-12-08T10:08:27Z</updated>
+    <summary>Merged public contribution. +2 / -2 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>open-compass/VLMEvalKit #1791: fix(gsm8k-v): extract numbers written with thousands separators</title>
     <id>https://github.com/open-compass/VLMEvalKit/pull/1791</id>
@@ -271,89 +355,5 @@
     <link href="https://github.com/mvanhorn/last30days-skill/pull/1780"/>
     <updated>2026-12-02T21:27:09Z</updated>
     <summary>Merged public contribution. +22 / -10 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1777: fix(watchlist): retain failed subprocess runs without aborting the batch</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1777</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1777"/>
-    <updated>2026-12-02T21:27:02Z</updated>
-    <summary>Merged public contribution. +54 / -0 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1769: fix(planner): keep duplicate labels from sharing ranking streams</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1769</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1769"/>
-    <updated>2026-12-02T21:26:55Z</updated>
-    <summary>Merged public contribution. +33 / -2 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #949: fix(desktop): keep the latest dictation in the paste popover</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/949</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/949"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +72 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #948: test(transcribe): clean temporary audio fixtures after each suite</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/948</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/948"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +16 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #947: fix(desktop): wait for slow recording library refreshes</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/947</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/947"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +63 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #946: fix(desktop): preserve notes typed before the saved draft loads</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/946</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/946"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +70 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #945: fix(moments): keep repeated plain key presses paired when sampling</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/945</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/945"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +31 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #944: fix(desktop): group yesterday by local calendar boundaries</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/944</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/944"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +36 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #943: fix(desktop): preserve input-method keys in clipboard search</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/943</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/943"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +56 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #942: docs(transcribe): explain how to resume model downloads</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/942</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/942"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +3 / -1 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #941: fix(moments): count distinct frames toward the legacy quota</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/941</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/941"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +38 / -7 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>clipy-recorder/clipy #940: fix(config): honor explicit transcription opt-out</title>
-    <id>https://github.com/clipy-recorder/clipy/pull/940</id>
-    <link href="https://github.com/clipy-recorder/clipy/pull/940"/>
-    <updated>2026-12-02T12:35:23Z</updated>
-    <summary>Merged public contribution. +8 / -2 across 2 changed files.</summary>
   </entry>
 </feed>
