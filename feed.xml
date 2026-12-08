@@ -4,8 +4,36 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-08T15:47:15Z</updated>
+  <updated>2026-12-08T21:46:21Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>erkamyaman/sleepytoken #30: Keep the requested wake time across daylight saving changes</title>
+    <id>https://github.com/erkamyaman/sleepytoken/pull/30</id>
+    <link href="https://github.com/erkamyaman/sleepytoken/pull/30"/>
+    <updated>2026-12-08T21:46:21Z</updated>
+    <summary>Merged public contribution. +34 / -8 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/sleepytoken #31: Discover Obsidian vaults from the local registry</title>
+    <id>https://github.com/erkamyaman/sleepytoken/pull/31</id>
+    <link href="https://github.com/erkamyaman/sleepytoken/pull/31"/>
+    <updated>2026-12-08T21:46:07Z</updated>
+    <summary>Merged public contribution. +122 / -1 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/sleepytoken #29: Reject run durations that exceed the supported range</title>
+    <id>https://github.com/erkamyaman/sleepytoken/pull/29</id>
+    <link href="https://github.com/erkamyaman/sleepytoken/pull/29"/>
+    <updated>2026-12-08T21:45:55Z</updated>
+    <summary>Merged public contribution. +24 / -4 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/sleepytoken #32: Keep Markdown fenced code out of extracted ideas</title>
+    <id>https://github.com/erkamyaman/sleepytoken/pull/32</id>
+    <link href="https://github.com/erkamyaman/sleepytoken/pull/32"/>
+    <updated>2026-12-08T21:45:30Z</updated>
+    <summary>Merged public contribution. +49 / -4 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>openai/codex-security #3130: fix(logs): exclude earlier conversation turns from scan logs and feedback</title>
     <id>https://github.com/openai/codex-security/pull/3130</id>
@@ -327,33 +355,5 @@
     <link href="https://github.com/wici-ai/inferssd/pull/509"/>
     <updated>2026-12-03T05:43:03Z</updated>
     <summary>Merged public contribution. +41 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #508: framework: keep machine profile locks exclusive across threads</title>
-    <id>https://github.com/wici-ai/inferssd/pull/508</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/508"/>
-    <updated>2026-12-03T05:42:53Z</updated>
-    <summary>Merged public contribution. +22 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #507: framework: validate show requests before running the engine</title>
-    <id>https://github.com/wici-ai/inferssd/pull/507</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/507"/>
-    <updated>2026-12-03T05:42:41Z</updated>
-    <summary>Merged public contribution. +44 / -14 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #504: bench: capture parsed native diagnostics in the C locale</title>
-    <id>https://github.com/wici-ai/inferssd/pull/504</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/504"/>
-    <updated>2026-12-03T05:42:30Z</updated>
-    <summary>Merged public contribution. +15 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #503: bench: reject ambiguous JSON in benchmark evidence</title>
-    <id>https://github.com/wici-ai/inferssd/pull/503</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/503"/>
-    <updated>2026-12-03T05:42:20Z</updated>
-    <summary>Merged public contribution. +31 / -1 across 2 changed files.</summary>
   </entry>
 </feed>

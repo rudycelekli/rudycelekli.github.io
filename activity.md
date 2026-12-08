@@ -4,10 +4,14 @@ Evidence timestamp: **2026-12-08 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,262**
+Records: **4,266**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#30: Keep the requested wake time across daylight saving changes](https://github.com/erkamyaman/sleepytoken/pull/30) | +34 / -8 across 1 files | 0 reviews · 2 comments |
+| 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#31: Discover Obsidian vaults from the local registry](https://github.com/erkamyaman/sleepytoken/pull/31) | +122 / -1 across 3 files | 0 reviews · 1 comments |
+| 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#29: Reject run durations that exceed the supported range](https://github.com/erkamyaman/sleepytoken/pull/29) | +24 / -4 across 3 files | 0 reviews · 1 comments |
+| 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#32: Keep Markdown fenced code out of extracted ideas](https://github.com/erkamyaman/sleepytoken/pull/32) | +49 / -4 across 1 files | 0 reviews · 1 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3130: fix(logs): exclude earlier conversation turns from scan logs and feedback](https://github.com/openai/codex-security/pull/3130) | +85 / -64 across 5 files | 1 reviews · 8 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3126: ci: use the SDK test profile for TypeScript test helpers](https://github.com/openai/codex-security/pull/3126) | +14 / -14 across 4 files | 1 reviews · 10 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3129: fix(release): refresh progress without fetching unused CI jobs](https://github.com/openai/codex-security/pull/3129) | +5 / -9 across 2 files | 1 reviews · 11 comments |
