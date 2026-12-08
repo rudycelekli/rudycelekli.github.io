@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 17,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-10-26T14:22:38Z",
+      "deletions": 1,
+      "merged_at": "2026-12-08T11:14:51Z",
+      "number": 11,
+      "repository": "designfuchen/word-atlas",
+      "repository_url": "https://github.com/designfuchen/word-atlas",
+      "reviews": 0,
+      "title": "fix(store): drop restored sessions missing newIds/reviewIds/started",
+      "url": "https://github.com/designfuchen/word-atlas/pull/11"
+    },
+    {
       "additions": 44,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -68096,7 +68112,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4254,
+  "record_count": 4255,
   "schema_version": 1,
   "updated_at_utc": "2026-12-08"
 }

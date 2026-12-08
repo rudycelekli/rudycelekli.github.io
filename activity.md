@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-08 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,254**
+Records: **4,255**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-08 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#11: fix(store): drop restored sessions missing newIds/reviewIds/started](https://github.com/designfuchen/word-atlas/pull/11) | +17 / -1 across 2 files | 0 reviews · 1 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3131: fix(logs): skip unrelated damaged archive headers during scan lookup](https://github.com/openai/codex-security/pull/3131) | +44 / -23 across 2 files | 1 reviews · 3 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3140: fix(reports): keep exact file paths in legacy deferred review notes](https://github.com/openai/codex-security/pull/3140) | +31 / -37 across 2 files | 1 reviews · 0 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3138: fix(workbench): display the latest saved scan activity instant](https://github.com/openai/codex-security/pull/3138) | +25 / -25 across 4 files | 1 reviews · 0 comments |
