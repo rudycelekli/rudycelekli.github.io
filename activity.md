@@ -4,10 +4,16 @@ Evidence timestamp: **2026-12-08 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,255**
+Records: **4,261**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3126: ci: use the SDK test profile for TypeScript test helpers](https://github.com/openai/codex-security/pull/3126) | +14 / -14 across 4 files | 1 reviews · 10 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3129: fix(release): refresh progress without fetching unused CI jobs](https://github.com/openai/codex-security/pull/3129) | +5 / -9 across 2 files | 1 reviews · 11 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3124: fix(workbench): keep report links and reproduction scripts visible](https://github.com/openai/codex-security/pull/3124) | +51 / -64 across 6 files | 1 reviews · 8 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3125: fix(workbench): keep cited snippets and exact keys in finding previews](https://github.com/openai/codex-security/pull/3125) | +61 / -71 across 4 files | 1 reviews · 6 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3122: fix(usage): keep the last measured allowance on token-only updates](https://github.com/openai/codex-security/pull/3122) | +19 / -18 across 4 files | 1 reviews · 7 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3139: perf(sdk): initialize the finding tokenizer on first use and share it](https://github.com/openai/codex-security/pull/3139) | +3 / -2 across 1 files | 1 reviews · 7 comments |
 | 2026-12-08 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | [#11: fix(store): drop restored sessions missing newIds/reviewIds/started](https://github.com/designfuchen/word-atlas/pull/11) | +17 / -1 across 2 files | 0 reviews · 1 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3131: fix(logs): skip unrelated damaged archive headers during scan lookup](https://github.com/openai/codex-security/pull/3131) | +44 / -23 across 2 files | 1 reviews · 3 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3140: fix(reports): keep exact file paths in legacy deferred review notes](https://github.com/openai/codex-security/pull/3140) | +31 / -37 across 2 files | 1 reviews · 0 comments |

@@ -4,8 +4,50 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-08T11:14:51Z</updated>
+  <updated>2026-12-08T15:29:08Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>openai/codex-security #3126: ci: use the SDK test profile for TypeScript test helpers</title>
+    <id>https://github.com/openai/codex-security/pull/3126</id>
+    <link href="https://github.com/openai/codex-security/pull/3126"/>
+    <updated>2026-12-08T15:29:08Z</updated>
+    <summary>Merged public contribution. +14 / -14 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3129: fix(release): refresh progress without fetching unused CI jobs</title>
+    <id>https://github.com/openai/codex-security/pull/3129</id>
+    <link href="https://github.com/openai/codex-security/pull/3129"/>
+    <updated>2026-12-08T15:28:57Z</updated>
+    <summary>Merged public contribution. +5 / -9 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3124: fix(workbench): keep report links and reproduction scripts visible</title>
+    <id>https://github.com/openai/codex-security/pull/3124</id>
+    <link href="https://github.com/openai/codex-security/pull/3124"/>
+    <updated>2026-12-08T15:28:46Z</updated>
+    <summary>Merged public contribution. +51 / -64 across 6 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3125: fix(workbench): keep cited snippets and exact keys in finding previews</title>
+    <id>https://github.com/openai/codex-security/pull/3125</id>
+    <link href="https://github.com/openai/codex-security/pull/3125"/>
+    <updated>2026-12-08T15:28:35Z</updated>
+    <summary>Merged public contribution. +61 / -71 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3122: fix(usage): keep the last measured allowance on token-only updates</title>
+    <id>https://github.com/openai/codex-security/pull/3122</id>
+    <link href="https://github.com/openai/codex-security/pull/3122"/>
+    <updated>2026-12-08T15:28:23Z</updated>
+    <summary>Merged public contribution. +19 / -18 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3139: perf(sdk): initialize the finding tokenizer on first use and share it</title>
+    <id>https://github.com/openai/codex-security/pull/3139</id>
+    <link href="https://github.com/openai/codex-security/pull/3139"/>
+    <updated>2026-12-08T15:27:23Z</updated>
+    <summary>Merged public contribution. +3 / -2 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>designfuchen/word-atlas #11: fix(store): drop restored sessions missing newIds/reviewIds/started</title>
     <id>https://github.com/designfuchen/word-atlas/pull/11</id>
@@ -313,47 +355,5 @@
     <link href="https://github.com/wici-ai/inferssd/pull/502"/>
     <updated>2026-12-03T05:42:11Z</updated>
     <summary>Merged public contribution. +38 / -6 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1706: fix(watchlist): validate saved queries before recording a run</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1706</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1706"/>
-    <updated>2026-12-02T21:30:14Z</updated>
-    <summary>Merged public contribution. +65 / -10 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1710: fix(cli): reject impossible research lookback windows</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1710</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1710"/>
-    <updated>2026-12-02T21:28:13Z</updated>
-    <summary>Merged public contribution. +39 / -6 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1776: fix(ranking): evaluate each candidate date independently</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1776</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1776"/>
-    <updated>2026-12-02T21:27:52Z</updated>
-    <summary>Merged public contribution. +33 / -24 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1775: fix(planner): cap external plans after filtering unavailable sources</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1775</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1775"/>
-    <updated>2026-12-02T21:27:46Z</updated>
-    <summary>Merged public contribution. +17 / -3 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1785: fix(briefing): skip unreadable saved archives</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1785</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1785"/>
-    <updated>2026-12-02T21:27:23Z</updated>
-    <summary>Merged public contribution. +21 / -2 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1784: fix(html): keep comparison prose when removing invitations</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1784</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1784"/>
-    <updated>2026-12-02T21:27:16Z</updated>
-    <summary>Merged public contribution. +19 / -1 across 3 changed files.</summary>
   </entry>
 </feed>
