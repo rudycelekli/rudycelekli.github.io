@@ -8,7 +8,7 @@ Records: **4,254**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
-| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3131: fix(logs): skip unrelated damaged archive headers during scan lookup](https://github.com/openai/codex-security/pull/3131) | +44 / -23 across 2 files | 1 reviews · 1 comments |
+| 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3131: fix(logs): skip unrelated damaged archive headers during scan lookup](https://github.com/openai/codex-security/pull/3131) | +44 / -23 across 2 files | 1 reviews · 3 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3140: fix(reports): keep exact file paths in legacy deferred review notes](https://github.com/openai/codex-security/pull/3140) | +31 / -37 across 2 files | 1 reviews · 0 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3138: fix(workbench): display the latest saved scan activity instant](https://github.com/openai/codex-security/pull/3138) | +25 / -25 across 4 files | 1 reviews · 0 comments |
 | 2026-12-08 | [openai/codex-security](https://github.com/openai/codex-security) | [#3137: fix(sarif): preserve saved root-cause evidence locations](https://github.com/openai/codex-security/pull/3137) | +35 / -31 across 2 files | 1 reviews · 0 comments |
