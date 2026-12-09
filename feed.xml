@@ -4,8 +4,50 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-09T13:56:01Z</updated>
+  <updated>2026-12-09T14:52:54Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>openai/codex-security #3190: fix(package): preserve the previous hosted bundle when compression fails</title>
+    <id>https://github.com/openai/codex-security/pull/3190</id>
+    <link href="https://github.com/openai/codex-security/pull/3190"/>
+    <updated>2026-12-09T14:52:54Z</updated>
+    <summary>Merged public contribution. +86 / -30 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3189: fix(cli): complete values attached to long options</title>
+    <id>https://github.com/openai/codex-security/pull/3189</id>
+    <link href="https://github.com/openai/codex-security/pull/3189"/>
+    <updated>2026-12-09T14:52:31Z</updated>
+    <summary>Merged public contribution. +47 / -15 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3188: fix(explorer): restore focus around component inspection</title>
+    <id>https://github.com/openai/codex-security/pull/3188</id>
+    <link href="https://github.com/openai/codex-security/pull/3188"/>
+    <updated>2026-12-09T14:52:18Z</updated>
+    <summary>Merged public contribution. +23 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3185: fix(ci): stop Bun when a running SDK test shard is cancelled</title>
+    <id>https://github.com/openai/codex-security/pull/3185</id>
+    <link href="https://github.com/openai/codex-security/pull/3185"/>
+    <updated>2026-12-09T14:52:07Z</updated>
+    <summary>Merged public contribution. +51 / -10 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3184: fix(release): distinguish unreadable reviewed notes from missing notes</title>
+    <id>https://github.com/openai/codex-security/pull/3184</id>
+    <link href="https://github.com/openai/codex-security/pull/3184"/>
+    <updated>2026-12-09T14:51:55Z</updated>
+    <summary>Merged public contribution. +43 / -17 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3095: fix(cli): select the most recently started scan for logs</title>
+    <id>https://github.com/openai/codex-security/pull/3095</id>
+    <link href="https://github.com/openai/codex-security/pull/3095"/>
+    <updated>2026-12-09T14:51:38Z</updated>
+    <summary>Merged public contribution. +54 / -10 across 6 changed files.</summary>
+  </entry>
   <entry>
     <title>openai/codex-security #3128: test(ci): rebalance SDK shards from recent three-platform runs</title>
     <id>https://github.com/openai/codex-security/pull/3128</id>
@@ -313,47 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3127"/>
     <updated>2026-12-08T10:08:59Z</updated>
     <summary>Merged public contribution. +10 / -7 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3123: fix(cli): resolve symlink parents before creating project configs</title>
-    <id>https://github.com/openai/codex-security/pull/3123</id>
-    <link href="https://github.com/openai/codex-security/pull/3123"/>
-    <updated>2026-12-08T10:08:50Z</updated>
-    <summary>Merged public contribution. +23 / -24 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3121: fix(export): ignore blank rows in ServiceNow CSV templates</title>
-    <id>https://github.com/openai/codex-security/pull/3121</id>
-    <link href="https://github.com/openai/codex-security/pull/3121"/>
-    <updated>2026-12-08T10:08:27Z</updated>
-    <summary>Merged public contribution. +2 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>open-compass/VLMEvalKit #1791: fix(gsm8k-v): extract numbers written with thousands separators</title>
-    <id>https://github.com/open-compass/VLMEvalKit/pull/1791</id>
-    <link href="https://github.com/open-compass/VLMEvalKit/pull/1791"/>
-    <updated>2026-12-08T07:38:00Z</updated>
-    <summary>Merged public contribution. +20 / -29 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>unslothai/unsloth #21321: DecisionTrainer: keep ordinal loss stable across microbatches</title>
-    <id>https://github.com/unslothai/unsloth/pull/21321</id>
-    <link href="https://github.com/unslothai/unsloth/pull/21321"/>
-    <updated>2026-12-07T09:58:50Z</updated>
-    <summary>Merged public contribution. +99 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3082: fix(ci): balance equally timed test shards by file count</title>
-    <id>https://github.com/openai/codex-security/pull/3082</id>
-    <link href="https://github.com/openai/codex-security/pull/3082"/>
-    <updated>2026-12-07T09:31:40Z</updated>
-    <summary>Merged public contribution. +56 / -19 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3096: fix(cli): distinguish same-named checkouts in scan history</title>
-    <id>https://github.com/openai/codex-security/pull/3096</id>
-    <link href="https://github.com/openai/codex-security/pull/3096"/>
-    <updated>2026-12-07T09:30:48Z</updated>
-    <summary>Merged public contribution. +52 / -8 across 2 changed files.</summary>
   </entry>
 </feed>

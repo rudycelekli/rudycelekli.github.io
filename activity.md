@@ -4,10 +4,16 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,290**
+Records: **4,296**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3190: fix(package): preserve the previous hosted bundle when compression fails](https://github.com/openai/codex-security/pull/3190) | +86 / -30 across 3 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3189: fix(cli): complete values attached to long options](https://github.com/openai/codex-security/pull/3189) | +47 / -15 across 2 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3188: fix(explorer): restore focus around component inspection](https://github.com/openai/codex-security/pull/3188) | +23 / -3 across 2 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3185: fix(ci): stop Bun when a running SDK test shard is cancelled](https://github.com/openai/codex-security/pull/3185) | +51 / -10 across 5 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3184: fix(release): distinguish unreadable reviewed notes from missing notes](https://github.com/openai/codex-security/pull/3184) | +43 / -17 across 2 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3095: fix(cli): select the most recently started scan for logs](https://github.com/openai/codex-security/pull/3095) | +54 / -10 across 6 files | 0 reviews · 8 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3128: test(ci): rebalance SDK shards from recent three-platform runs](https://github.com/openai/codex-security/pull/3128) | +336 / -1,122 across 4 files | 0 reviews · 11 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3186: fix(explorer): remove interactive semantics from downloaded SVGs](https://github.com/openai/codex-security/pull/3186) | +12 / -0 across 3 files | 0 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3187: fix(export): retain source line ranges in ServiceNow AVIT details](https://github.com/openai/codex-security/pull/3187) | +14 / -1 across 2 files | 0 reviews · 0 comments |
