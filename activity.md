@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,274**
+Records: **4,276**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-09 | [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | [#506: bench: verify rendered prompt fingerprints in receipts](https://github.com/wici-ai/inferssd/pull/506) | +24 / -3 across 4 files | 1 reviews · 0 comments |
+| 2026-12-09 | [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | [#505: bench: retain every ABBA row for malformed measurements](https://github.com/wici-ai/inferssd/pull/505) | +13 / -3 across 2 files | 1 reviews · 0 comments |
 | 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#789: Document how to recover a WhatsApp registration warning](https://github.com/ArnasDon/wacrm/pull/789) | +13 / -8 across 1 files | 0 reviews · 1 comments |
 | 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#798: Count unread notification transitions instead of read-row updates](https://github.com/ArnasDon/wacrm/pull/798) | +43 / -4 across 2 files | 0 reviews · 1 comments |
 | 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#799: Preserve combining marks in contact searches](https://github.com/ArnasDon/wacrm/pull/799) | +7 / -1 across 2 files | 0 reviews · 1 comments |
