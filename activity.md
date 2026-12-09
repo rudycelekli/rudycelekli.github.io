@@ -4,10 +4,18 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,276**
+Records: **4,284**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3180: perf(cli): bound completed-scan lookup for explicit latest IDs](https://github.com/openai/codex-security/pull/3180) | +39 / -40 across 6 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3178: fix(cli): label linked checkouts in repository scan history](https://github.com/openai/codex-security/pull/3178) | +57 / -61 across 3 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3176: fix(reports): preserve exact patterns in explicit scope exclusions](https://github.com/openai/codex-security/pull/3176) | +36 / -28 across 2 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3175: fix(explorer): support keyboard navigation between inspector tabs](https://github.com/openai/codex-security/pull/3175) | +65 / -16 across 2 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3174: fix(reports): preserve the Git diff base in saved threat models](https://github.com/openai/codex-security/pull/3174) | +96 / -87 across 5 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3173: fix(imports): report exact malformed JSONL row numbers](https://github.com/openai/codex-security/pull/3173) | +47 / -42 across 5 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3172: fix(cli): preserve command results when previews or update notices fail](https://github.com/openai/codex-security/pull/3172) | +44 / -45 across 3 files | 1 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3169: fix(package): make the hosted bundle checksum portable](https://github.com/openai/codex-security/pull/3169) | +27 / -43 across 1 files | 1 reviews · 0 comments |
 | 2026-12-09 | [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | [#506: bench: verify rendered prompt fingerprints in receipts](https://github.com/wici-ai/inferssd/pull/506) | +24 / -3 across 4 files | 1 reviews · 0 comments |
 | 2026-12-09 | [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | [#505: bench: retain every ABBA row for malformed measurements](https://github.com/wici-ai/inferssd/pull/505) | +13 / -3 across 2 files | 1 reviews · 0 comments |
 | 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#789: Document how to recover a WhatsApp registration warning](https://github.com/ArnasDon/wacrm/pull/789) | +13 / -8 across 1 files | 0 reviews · 1 comments |
