@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-08T21:46:21Z</updated>
+  <updated>2026-12-09T06:25:42Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>unslothai/unsloth #21320: Studio: remember collapsed sidebar sections and project folders</title>
+    <id>https://github.com/unslothai/unsloth/pull/21320</id>
+    <link href="https://github.com/unslothai/unsloth/pull/21320"/>
+    <updated>2026-12-09T06:25:42Z</updated>
+    <summary>Merged public contribution. +135 / -32 across 5 changed files.</summary>
+  </entry>
   <entry>
     <title>erkamyaman/sleepytoken #30: Keep the requested wake time across daylight saving changes</title>
     <id>https://github.com/erkamyaman/sleepytoken/pull/30</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/addyosmani/agent-skills/pull/731"/>
     <updated>2026-12-03T05:43:37Z</updated>
     <summary>Merged public contribution. +6 / -3 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #509: scripts: honor the complete macOS package version minimum</title>
-    <id>https://github.com/wici-ai/inferssd/pull/509</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/509"/>
-    <updated>2026-12-03T05:43:03Z</updated>
-    <summary>Merged public contribution. +41 / -3 across 2 changed files.</summary>
   </entry>
 </feed>
