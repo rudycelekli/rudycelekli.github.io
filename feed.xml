@@ -4,8 +4,50 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-09T13:24:57Z</updated>
+  <updated>2026-12-09T13:56:01Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>openai/codex-security #3128: test(ci): rebalance SDK shards from recent three-platform runs</title>
+    <id>https://github.com/openai/codex-security/pull/3128</id>
+    <link href="https://github.com/openai/codex-security/pull/3128"/>
+    <updated>2026-12-09T13:56:01Z</updated>
+    <summary>Merged public contribution. +336 / -1122 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3186: fix(explorer): remove interactive semantics from downloaded SVGs</title>
+    <id>https://github.com/openai/codex-security/pull/3186</id>
+    <link href="https://github.com/openai/codex-security/pull/3186"/>
+    <updated>2026-12-09T13:55:48Z</updated>
+    <summary>Merged public contribution. +12 / -0 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3187: fix(export): retain source line ranges in ServiceNow AVIT details</title>
+    <id>https://github.com/openai/codex-security/pull/3187</id>
+    <link href="https://github.com/openai/codex-security/pull/3187"/>
+    <updated>2026-12-09T13:55:31Z</updated>
+    <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3094: fix(sarif): preserve canonical candidate IDs in results</title>
+    <id>https://github.com/openai/codex-security/pull/3094</id>
+    <link href="https://github.com/openai/codex-security/pull/3094"/>
+    <updated>2026-12-09T13:55:24Z</updated>
+    <summary>Merged public contribution. +26 / -7 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3083: fix(reports): group Deep Scan findings by canonical candidate ID</title>
+    <id>https://github.com/openai/codex-security/pull/3083</id>
+    <link href="https://github.com/openai/codex-security/pull/3083"/>
+    <updated>2026-12-09T13:54:37Z</updated>
+    <summary>Merged public contribution. +67 / -24 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>openai/codex-security #3177: fix(imports): retain ArmorCode links when the scanner URL is blank</title>
+    <id>https://github.com/openai/codex-security/pull/3177</id>
+    <link href="https://github.com/openai/codex-security/pull/3177"/>
+    <updated>2026-12-09T13:40:31Z</updated>
+    <summary>Merged public contribution. +29 / -10 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>openai/codex-security #3180: perf(cli): bound completed-scan lookup for explicit latest IDs</title>
     <id>https://github.com/openai/codex-security/pull/3180</id>
@@ -313,47 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3096"/>
     <updated>2026-12-07T09:30:48Z</updated>
     <summary>Merged public contribution. +52 / -8 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3089: fix(reports): link worker threat models only when they differ</title>
-    <id>https://github.com/openai/codex-security/pull/3089</id>
-    <link href="https://github.com/openai/codex-security/pull/3089"/>
-    <updated>2026-12-07T09:30:14Z</updated>
-    <summary>Merged public contribution. +37 / -20 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3091: fix(cli): show the saved scan lifecycle start time</title>
-    <id>https://github.com/openai/codex-security/pull/3091</id>
-    <link href="https://github.com/openai/codex-security/pull/3091"/>
-    <updated>2026-12-07T09:28:29Z</updated>
-    <summary>Merged public contribution. +40 / -12 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3085: fix(workbench): try another source location when an excerpt is unavailable</title>
-    <id>https://github.com/openai/codex-security/pull/3085</id>
-    <link href="https://github.com/openai/codex-security/pull/3085"/>
-    <updated>2026-12-07T09:23:06Z</updated>
-    <summary>Merged public contribution. +28 / -17 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3090: fix(sarif): record the head revision for committed diff scans</title>
-    <id>https://github.com/openai/codex-security/pull/3090</id>
-    <link href="https://github.com/openai/codex-security/pull/3090"/>
-    <updated>2026-12-07T09:18:42Z</updated>
-    <summary>Merged public contribution. +31 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3084: fix(usage): retain the capture time when combining stage measurements</title>
-    <id>https://github.com/openai/codex-security/pull/3084</id>
-    <link href="https://github.com/openai/codex-security/pull/3084"/>
-    <updated>2026-12-07T09:13:33Z</updated>
-    <summary>Merged public contribution. +23 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3087: docs(plugin): explain how to check marketplace update availability</title>
-    <id>https://github.com/openai/codex-security/pull/3087</id>
-    <link href="https://github.com/openai/codex-security/pull/3087"/>
-    <updated>2026-12-07T09:05:51Z</updated>
-    <summary>Merged public contribution. +16 / -0 across 1 changed files.</summary>
   </entry>
 </feed>

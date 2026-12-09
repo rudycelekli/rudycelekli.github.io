@@ -4,10 +4,16 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,284**
+Records: **4,290**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3128: test(ci): rebalance SDK shards from recent three-platform runs](https://github.com/openai/codex-security/pull/3128) | +336 / -1,122 across 4 files | 0 reviews · 11 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3186: fix(explorer): remove interactive semantics from downloaded SVGs](https://github.com/openai/codex-security/pull/3186) | +12 / -0 across 3 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3187: fix(export): retain source line ranges in ServiceNow AVIT details](https://github.com/openai/codex-security/pull/3187) | +14 / -1 across 2 files | 0 reviews · 0 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3094: fix(sarif): preserve canonical candidate IDs in results](https://github.com/openai/codex-security/pull/3094) | +26 / -7 across 3 files | 0 reviews · 6 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3083: fix(reports): group Deep Scan findings by canonical candidate ID](https://github.com/openai/codex-security/pull/3083) | +67 / -24 across 4 files | 0 reviews · 11 comments |
+| 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3177: fix(imports): retain ArmorCode links when the scanner URL is blank](https://github.com/openai/codex-security/pull/3177) | +29 / -10 across 3 files | 1 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3180: perf(cli): bound completed-scan lookup for explicit latest IDs](https://github.com/openai/codex-security/pull/3180) | +39 / -40 across 6 files | 1 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3178: fix(cli): label linked checkouts in repository scan history](https://github.com/openai/codex-security/pull/3178) | +57 / -61 across 3 files | 1 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3176: fix(reports): preserve exact patterns in explicit scope exclusions](https://github.com/openai/codex-security/pull/3176) | +36 / -28 across 2 files | 1 reviews · 0 comments |
