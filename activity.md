@@ -4,7 +4,7 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,266**
+Records: **4,268**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
@@ -2689,9 +2689,11 @@ Records: **4,266**
 | 2026-10-12 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [#4005: fix(metaharness): fail unreadable oracle pin audits](https://github.com/ruvnet/ruflo/pull/4005) | +33 / -3 across 2 files | 0 reviews · 0 comments |
 | 2026-10-12 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [#3994: fix(scripts): execute tool guards through symlinked entrypoints](https://github.com/ruvnet/ruflo/pull/3994) | +16 / -5 across 2 files | 0 reviews · 0 comments |
 | 2026-10-12 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [#3993: fix(release): reject missing umbrella package identities](https://github.com/ruvnet/ruflo/pull/3993) | +41 / -1 across 2 files | 0 reviews · 0 comments |
+| 2026-10-12 | [debpalash/OpenGTM](https://github.com/debpalash/OpenGTM) | [#74: fix(workbook): refresh only the stale cells in each row](https://github.com/debpalash/OpenGTM/pull/74) | +276 / -13 across 3 files | 0 reviews · 2 comments |
 | 2026-10-12 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | [#3503: fix(policy): require metering for explicit envelope ceilings](https://github.com/ruvnet/ruflo/pull/3503) | +159 / -11 across 6 files | 0 reviews · 3 comments |
 | 2026-10-12 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [#392: fix(import): retain standalone bare states](https://github.com/cathrynlavery/diagram-design/pull/392) | +126 / -0 across 4 files | 3 reviews · 6 comments |
 | 2026-10-12 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [#4711: fix(postgres): preserve literal keys in deterministic JSON](https://github.com/thedotmack/claude-mem/pull/4711) | +35 / -1 across 3 files | 0 reviews · 2 comments |
+| 2026-10-12 | [debpalash/OpenGTM](https://github.com/debpalash/OpenGTM) | [#71: fix(workbook): migrate all matching legacy leads](https://github.com/debpalash/OpenGTM/pull/71) | +133 / -25 across 2 files | 0 reviews · 2 comments |
 | 2026-10-12 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#709: fix(providers): retain native image references when selecting routes](https://github.com/OpenMontageInc/OpenMontage/pull/709) | +124 / -5 across 2 files | 1 reviews · 0 comments |
 | 2026-10-12 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#706: fix(kling): avoid replaying ambiguous task submissions](https://github.com/OpenMontageInc/OpenMontage/pull/706) | +124 / -3 across 2 files | 1 reviews · 0 comments |
 | 2026-10-12 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [#704: fix(checkpoint): validate before persisting stage decisions](https://github.com/OpenMontageInc/OpenMontage/pull/704) | +61 / -1 across 2 files | 1 reviews · 0 comments |

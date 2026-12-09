@@ -42904,6 +42904,22 @@
       "url": "https://github.com/ruvnet/ruflo/pull/3993"
     },
     {
+      "additions": 276,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 2,
+      "commits": 2,
+      "created_at": "2026-10-10T15:48:38Z",
+      "deletions": 13,
+      "merged_at": "2026-10-12T18:26:46Z",
+      "number": 74,
+      "repository": "debpalash/OpenGTM",
+      "repository_url": "https://github.com/debpalash/OpenGTM",
+      "reviews": 0,
+      "title": "fix(workbook): refresh only the stale cells in each row",
+      "url": "https://github.com/debpalash/OpenGTM/pull/74"
+    },
+    {
       "additions": 159,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 6,
@@ -42950,6 +42966,22 @@
       "reviews": 0,
       "title": "fix(postgres): preserve literal keys in deterministic JSON",
       "url": "https://github.com/thedotmack/claude-mem/pull/4711"
+    },
+    {
+      "additions": 133,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 2,
+      "commits": 1,
+      "created_at": "2026-10-10T03:49:31Z",
+      "deletions": 25,
+      "merged_at": "2026-10-12T17:07:54Z",
+      "number": 71,
+      "repository": "debpalash/OpenGTM",
+      "repository_url": "https://github.com/debpalash/OpenGTM",
+      "reviews": 0,
+      "title": "fix(workbook): migrate all matching legacy leads",
+      "url": "https://github.com/debpalash/OpenGTM/pull/71"
     },
     {
       "additions": 124,
@@ -68288,7 +68320,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4266,
+  "record_count": 4268,
   "schema_version": 1,
   "updated_at_utc": "2026-12-09"
 }
