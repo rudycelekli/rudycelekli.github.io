@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 5,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 4,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-10-21T07:47:14Z",
+      "deletions": 6,
+      "merged_at": "2026-12-09T23:16:08Z",
+      "number": 21,
+      "repository": "reacher-z/HarnessBench",
+      "repository_url": "https://github.com/reacher-z/HarnessBench",
+      "reviews": 0,
+      "title": "fix(packaging): require Python 3.11 to match ClawBench dependency",
+      "url": "https://github.com/reacher-z/HarnessBench/pull/21"
+    },
+    {
       "additions": 86,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -68768,7 +68784,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4296,
+  "record_count": 4297,
   "schema_version": 1,
   "updated_at_utc": "2026-12-09"
 }

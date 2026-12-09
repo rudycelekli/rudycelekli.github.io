@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-09T14:52:54Z</updated>
+  <updated>2026-12-09T23:16:08Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>reacher-z/HarnessBench #21: fix(packaging): require Python 3.11 to match ClawBench dependency</title>
+    <id>https://github.com/reacher-z/HarnessBench/pull/21</id>
+    <link href="https://github.com/reacher-z/HarnessBench/pull/21"/>
+    <updated>2026-12-09T23:16:08Z</updated>
+    <summary>Merged public contribution. +5 / -6 across 4 changed files.</summary>
+  </entry>
   <entry>
     <title>openai/codex-security #3190: fix(package): preserve the previous hosted bundle when compression fails</title>
     <id>https://github.com/openai/codex-security/pull/3190</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3132"/>
     <updated>2026-12-08T10:09:09Z</updated>
     <summary>Merged public contribution. +28 / -23 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3127: fix(workbench): keep the cited line in bounded source excerpts</title>
-    <id>https://github.com/openai/codex-security/pull/3127</id>
-    <link href="https://github.com/openai/codex-security/pull/3127"/>
-    <updated>2026-12-08T10:08:59Z</updated>
-    <summary>Merged public contribution. +10 / -7 across 2 changed files.</summary>
   </entry>
 </feed>
