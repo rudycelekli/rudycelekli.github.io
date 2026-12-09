@@ -4,10 +4,15 @@ Evidence timestamp: **2026-12-09 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,269**
+Records: **4,274**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#789: Document how to recover a WhatsApp registration warning](https://github.com/ArnasDon/wacrm/pull/789) | +13 / -8 across 1 files | 0 reviews · 1 comments |
+| 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#798: Count unread notification transitions instead of read-row updates](https://github.com/ArnasDon/wacrm/pull/798) | +43 / -4 across 2 files | 0 reviews · 1 comments |
+| 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#799: Preserve combining marks in contact searches](https://github.com/ArnasDon/wacrm/pull/799) | +7 / -1 across 2 files | 0 reviews · 1 comments |
+| 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#800: Clamp positive fractional API page limits to one row](https://github.com/ArnasDon/wacrm/pull/800) | +14 / -1 across 2 files | 0 reviews · 1 comments |
+| 2026-12-09 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | [#801: Advance inbox history past messages with tied timestamps](https://github.com/ArnasDon/wacrm/pull/801) | +65 / -8 across 3 files | 0 reviews · 1 comments |
 | 2026-12-09 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | [#21320: Studio: remember collapsed sidebar sections and project folders](https://github.com/unslothai/unsloth/pull/21320) | +135 / -32 across 5 files | 0 reviews · 0 comments |
 | 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#30: Keep the requested wake time across daylight saving changes](https://github.com/erkamyaman/sleepytoken/pull/30) | +34 / -8 across 1 files | 0 reviews · 2 comments |
 | 2026-12-08 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | [#31: Discover Obsidian vaults from the local registry](https://github.com/erkamyaman/sleepytoken/pull/31) | +122 / -1 across 3 files | 0 reviews · 1 comments |

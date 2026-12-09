@@ -4,8 +4,43 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-09T06:25:42Z</updated>
+  <updated>2026-12-09T08:28:44Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>ArnasDon/wacrm #789: Document how to recover a WhatsApp registration warning</title>
+    <id>https://github.com/ArnasDon/wacrm/pull/789</id>
+    <link href="https://github.com/ArnasDon/wacrm/pull/789"/>
+    <updated>2026-12-09T08:28:44Z</updated>
+    <summary>Merged public contribution. +13 / -8 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>ArnasDon/wacrm #798: Count unread notification transitions instead of read-row updates</title>
+    <id>https://github.com/ArnasDon/wacrm/pull/798</id>
+    <link href="https://github.com/ArnasDon/wacrm/pull/798"/>
+    <updated>2026-12-09T08:28:32Z</updated>
+    <summary>Merged public contribution. +43 / -4 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>ArnasDon/wacrm #799: Preserve combining marks in contact searches</title>
+    <id>https://github.com/ArnasDon/wacrm/pull/799</id>
+    <link href="https://github.com/ArnasDon/wacrm/pull/799"/>
+    <updated>2026-12-09T08:28:25Z</updated>
+    <summary>Merged public contribution. +7 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>ArnasDon/wacrm #800: Clamp positive fractional API page limits to one row</title>
+    <id>https://github.com/ArnasDon/wacrm/pull/800</id>
+    <link href="https://github.com/ArnasDon/wacrm/pull/800"/>
+    <updated>2026-12-09T08:28:17Z</updated>
+    <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>ArnasDon/wacrm #801: Advance inbox history past messages with tied timestamps</title>
+    <id>https://github.com/ArnasDon/wacrm/pull/801</id>
+    <link href="https://github.com/ArnasDon/wacrm/pull/801"/>
+    <updated>2026-12-09T08:28:08Z</updated>
+    <summary>Merged public contribution. +65 / -8 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>unslothai/unsloth #21320: Studio: remember collapsed sidebar sections and project folders</title>
     <id>https://github.com/unslothai/unsloth/pull/21320</id>
@@ -320,40 +355,5 @@
     <link href="https://github.com/doop-design/doop/pull/797"/>
     <updated>2026-12-04T21:20:07Z</updated>
     <summary>Merged public contribution. +17 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>github-community-projects/safe-settings #1113: fix(teams): ignore teams that hold an All-repository organization role</title>
-    <id>https://github.com/github-community-projects/safe-settings/pull/1113</id>
-    <link href="https://github.com/github-community-projects/safe-settings/pull/1113"/>
-    <updated>2026-12-04T13:54:26Z</updated>
-    <summary>Merged public contribution. +97 / -19 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>tigerless-labs/autoharness #243: fix(stage): enforce advertised string field types</title>
-    <id>https://github.com/tigerless-labs/autoharness/pull/243</id>
-    <link href="https://github.com/tigerless-labs/autoharness/pull/243"/>
-    <updated>2026-12-03T14:02:55Z</updated>
-    <summary>Merged public contribution. +37 / -0 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>addyosmani/agent-skills #722: fix(webperf): pass lighthouse_audit's required page id</title>
-    <id>https://github.com/addyosmani/agent-skills/pull/722</id>
-    <link href="https://github.com/addyosmani/agent-skills/pull/722"/>
-    <updated>2026-12-03T05:44:05Z</updated>
-    <summary>Merged public contribution. +7 / -7 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>addyosmani/agent-skills #730: fix(shipping-and-launch): keep body-parser 4xx errors out of the 500 handler</title>
-    <id>https://github.com/addyosmani/agent-skills/pull/730</id>
-    <link href="https://github.com/addyosmani/agent-skills/pull/730"/>
-    <updated>2026-12-03T05:43:50Z</updated>
-    <summary>Merged public contribution. +3 / -1 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>addyosmani/agent-skills #731: fix(git-workflow-and-versioning): create the worktree branch so the example runs</title>
-    <id>https://github.com/addyosmani/agent-skills/pull/731</id>
-    <link href="https://github.com/addyosmani/agent-skills/pull/731"/>
-    <updated>2026-12-03T05:43:37Z</updated>
-    <summary>Merged public contribution. +6 / -3 across 1 changed files.</summary>
   </entry>
 </feed>
