@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-10 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,297**
+Records: **4,300**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1645: warp: skip oversized task blobs before loading them](https://github.com/Asymptote-Labs/agent-beacon/pull/1645) | +34 / -5 across 2 files | 3 reviews · 1 comments |
+| 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1644: memory: stabilize paging when update times tie](https://github.com/Asymptote-Labs/agent-beacon/pull/1644) | +48 / -2 across 2 files | 3 reviews · 1 comments |
+| 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1643: Check package install settings for cross-platform drift](https://github.com/Asymptote-Labs/agent-beacon/pull/1643) | +99 / -0 across 3 files | 3 reviews · 1 comments |
 | 2026-12-09 | [reacher-z/HarnessBench](https://github.com/reacher-z/HarnessBench) | [#21: fix(packaging): require Python 3.11 to match ClawBench dependency](https://github.com/reacher-z/HarnessBench/pull/21) | +5 / -6 across 4 files | 0 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3190: fix(package): preserve the previous hosted bundle when compression fails](https://github.com/openai/codex-security/pull/3190) | +86 / -30 across 3 files | 0 reviews · 0 comments |
 | 2026-12-09 | [openai/codex-security](https://github.com/openai/codex-security) | [#3189: fix(cli): complete values attached to long options](https://github.com/openai/codex-security/pull/3189) | +47 / -15 across 2 files | 0 reviews · 0 comments |

@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "additions": 34,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-12-10T04:13:25Z",
+      "deletions": 5,
+      "merged_at": "2026-12-10T05:14:20Z",
+      "number": 1645,
+      "repository": "Asymptote-Labs/agent-beacon",
+      "repository_url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "reviews": 3,
+      "title": "warp: skip oversized task blobs before loading them",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1645"
+    },
+    {
+      "additions": 48,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-12-10T04:13:24Z",
+      "deletions": 2,
+      "merged_at": "2026-12-10T05:13:58Z",
+      "number": 1644,
+      "repository": "Asymptote-Labs/agent-beacon",
+      "repository_url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "reviews": 3,
+      "title": "memory: stabilize paging when update times tie",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1644"
+    },
+    {
+      "additions": 99,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-12-10T03:42:11Z",
+      "deletions": 0,
+      "merged_at": "2026-12-10T05:13:39Z",
+      "number": 1643,
+      "repository": "Asymptote-Labs/agent-beacon",
+      "repository_url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "reviews": 3,
+      "title": "Check package install settings for cross-platform drift",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1643"
+    },
+    {
       "additions": 5,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 4,
@@ -68784,7 +68832,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4297,
+  "record_count": 4300,
   "schema_version": 1,
   "updated_at_utc": "2026-12-10"
 }

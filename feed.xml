@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-09T23:16:08Z</updated>
+  <updated>2026-12-10T05:14:20Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>Asymptote-Labs/agent-beacon #1645: warp: skip oversized task blobs before loading them</title>
+    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1645</id>
+    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1645"/>
+    <updated>2026-12-10T05:14:20Z</updated>
+    <summary>Merged public contribution. +34 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Asymptote-Labs/agent-beacon #1644: memory: stabilize paging when update times tie</title>
+    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1644</id>
+    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1644"/>
+    <updated>2026-12-10T05:13:58Z</updated>
+    <summary>Merged public contribution. +48 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Asymptote-Labs/agent-beacon #1643: Check package install settings for cross-platform drift</title>
+    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1643</id>
+    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1643"/>
+    <updated>2026-12-10T05:13:39Z</updated>
+    <summary>Merged public contribution. +99 / -0 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>reacher-z/HarnessBench #21: fix(packaging): require Python 3.11 to match ClawBench dependency</title>
     <id>https://github.com/reacher-z/HarnessBench/pull/21</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3135"/>
     <updated>2026-12-08T10:09:36Z</updated>
     <summary>Merged public contribution. +58 / -53 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3134: fix(cli): show when a saved scan finished</title>
-    <id>https://github.com/openai/codex-security/pull/3134</id>
-    <link href="https://github.com/openai/codex-security/pull/3134"/>
-    <updated>2026-12-08T10:09:27Z</updated>
-    <summary>Merged public contribution. +17 / -15 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3133: fix(ci): run classification and result checks from symlinked checkouts</title>
-    <id>https://github.com/openai/codex-security/pull/3133</id>
-    <link href="https://github.com/openai/codex-security/pull/3133"/>
-    <updated>2026-12-08T10:09:19Z</updated>
-    <summary>Merged public contribution. +15 / -15 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3132: fix(reports): preserve requested scope in Deep Scan worker threat models</title>
-    <id>https://github.com/openai/codex-security/pull/3132</id>
-    <link href="https://github.com/openai/codex-security/pull/3132"/>
-    <updated>2026-12-08T10:09:09Z</updated>
-    <summary>Merged public contribution. +28 / -23 across 3 changed files.</summary>
   </entry>
 </feed>
