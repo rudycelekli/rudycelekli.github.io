@@ -4,8 +4,43 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-10T16:01:44Z</updated>
+  <updated>2026-12-10T16:10:54Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>esconsulting-io/knowwise #26: Allow literal hashes in cat filenames</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/26</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/26"/>
+    <updated>2026-12-10T16:10:54Z</updated>
+    <summary>Merged public contribution. +24 / -5 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/knowwise #25: Report the enclosing symbol in find results</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/25</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/25"/>
+    <updated>2026-12-10T16:09:47Z</updated>
+    <summary>Merged public contribution. +8 / -1 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/knowwise #22: Select the requested nested symbol in cat</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/22</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/22"/>
+    <updated>2026-12-10T16:07:58Z</updated>
+    <summary>Merged public contribution. +57 / -16 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/knowwise #21: Handle closed stdout pipes in the CLI</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/21</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/21"/>
+    <updated>2026-12-10T16:02:55Z</updated>
+    <summary>Merged public contribution. +199 / -101 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/knowwise #20: Decode outline sources the same way as indexing</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/20</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/20"/>
+    <updated>2026-12-10T16:02:24Z</updated>
+    <summary>Merged public contribution. +35 / -1 across 4 changed files.</summary>
+  </entry>
   <entry>
     <title>esconsulting-io/knowwise #16: Apply symbol kind before limiting find results</title>
     <id>https://github.com/esconsulting-io/knowwise/pull/16</id>
@@ -320,40 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3130"/>
     <updated>2026-12-08T15:47:15Z</updated>
     <summary>Merged public contribution. +85 / -64 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3126: ci: use the SDK test profile for TypeScript test helpers</title>
-    <id>https://github.com/openai/codex-security/pull/3126</id>
-    <link href="https://github.com/openai/codex-security/pull/3126"/>
-    <updated>2026-12-08T15:29:08Z</updated>
-    <summary>Merged public contribution. +14 / -14 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3129: fix(release): refresh progress without fetching unused CI jobs</title>
-    <id>https://github.com/openai/codex-security/pull/3129</id>
-    <link href="https://github.com/openai/codex-security/pull/3129"/>
-    <updated>2026-12-08T15:28:57Z</updated>
-    <summary>Merged public contribution. +5 / -9 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3124: fix(workbench): keep report links and reproduction scripts visible</title>
-    <id>https://github.com/openai/codex-security/pull/3124</id>
-    <link href="https://github.com/openai/codex-security/pull/3124"/>
-    <updated>2026-12-08T15:28:46Z</updated>
-    <summary>Merged public contribution. +51 / -64 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3125: fix(workbench): keep cited snippets and exact keys in finding previews</title>
-    <id>https://github.com/openai/codex-security/pull/3125</id>
-    <link href="https://github.com/openai/codex-security/pull/3125"/>
-    <updated>2026-12-08T15:28:35Z</updated>
-    <summary>Merged public contribution. +61 / -71 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3122: fix(usage): keep the last measured allowance on token-only updates</title>
-    <id>https://github.com/openai/codex-security/pull/3122</id>
-    <link href="https://github.com/openai/codex-security/pull/3122"/>
-    <updated>2026-12-08T15:28:23Z</updated>
-    <summary>Merged public contribution. +19 / -18 across 4 changed files.</summary>
   </entry>
 </feed>

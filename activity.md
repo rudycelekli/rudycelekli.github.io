@@ -4,10 +4,15 @@ Evidence timestamp: **2026-12-10 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,308**
+Records: **4,313**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#26: Allow literal hashes in cat filenames](https://github.com/esconsulting-io/knowwise/pull/26) | +24 / -5 across 3 files | 2 reviews · 0 comments |
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#25: Report the enclosing symbol in find results](https://github.com/esconsulting-io/knowwise/pull/25) | +8 / -1 across 4 files | 1 reviews · 0 comments |
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#22: Select the requested nested symbol in cat](https://github.com/esconsulting-io/knowwise/pull/22) | +57 / -16 across 3 files | 1 reviews · 0 comments |
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#21: Handle closed stdout pipes in the CLI](https://github.com/esconsulting-io/knowwise/pull/21) | +199 / -101 across 5 files | 1 reviews · 0 comments |
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#20: Decode outline sources the same way as indexing](https://github.com/esconsulting-io/knowwise/pull/20) | +35 / -1 across 4 files | 1 reviews · 0 comments |
 | 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#16: Apply symbol kind before limiting find results](https://github.com/esconsulting-io/knowwise/pull/16) | +43 / -10 across 3 files | 1 reviews · 0 comments |
 | 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#128: Forward the configured endpoint to the Hugging Face provider engine (fixes #11)](https://github.com/facebookresearch/meta-agents-research-environments/pull/128) | +74 / -1 across 3 files | 0 reviews · 0 comments |
 | 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#127: An unresolvable placeholder no longer drops the event's remaining arguments](https://github.com/facebookresearch/meta-agents-research-environments/pull/127) | +72 / -3 across 2 files | 0 reviews · 0 comments |
