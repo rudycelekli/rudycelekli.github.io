@@ -4,10 +4,16 @@ Evidence timestamp: **2026-12-10 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,302**
+Records: **4,308**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#16: Apply symbol kind before limiting find results](https://github.com/esconsulting-io/knowwise/pull/16) | +43 / -10 across 3 files | 1 reviews · 0 comments |
+| 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#128: Forward the configured endpoint to the Hugging Face provider engine (fixes #11)](https://github.com/facebookresearch/meta-agents-research-environments/pull/128) | +74 / -1 across 3 files | 0 reviews · 0 comments |
+| 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#127: An unresolvable placeholder no longer drops the event's remaining arguments](https://github.com/facebookresearch/meta-agents-research-environments/pull/127) | +72 / -3 across 2 files | 0 reviews · 0 comments |
+| 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#126: Trace viewer: a null usage object no longer drops the scenario (fixes #119)](https://github.com/facebookresearch/meta-agents-research-environments/pull/126) | +237 / -4 across 3 files | 0 reviews · 0 comments |
+| 2026-12-10 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [#2148: serve: honor Responses allowed_tools choices](https://github.com/jesdga95/basalt/pull/2148) | +88 / -3 across 4 files | 1 reviews · 0 comments |
+| 2026-12-10 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [#2149: serve: mark responses with a cut-off tool call incomplete](https://github.com/jesdga95/basalt/pull/2149) | +27 / -3 across 2 files | 1 reviews · 0 comments |
 | 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#125: Report a crashed run as an exception run, not a validated failure (fixes #21)](https://github.com/facebookresearch/meta-agents-research-environments/pull/125) | +136 / -5 across 3 files | 0 reviews · 0 comments |
 | 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#124: Parse LLMChecker verdict markers case-insensitively (fixes #29)](https://github.com/facebookresearch/meta-agents-research-environments/pull/124) | +87 / -2 across 2 files | 0 reviews · 0 comments |
 | 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1645: warp: skip oversized task blobs before loading them](https://github.com/Asymptote-Labs/agent-beacon/pull/1645) | +34 / -5 across 2 files | 3 reviews · 1 comments |

@@ -4,8 +4,50 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-10T14:23:39Z</updated>
+  <updated>2026-12-10T16:01:44Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>esconsulting-io/knowwise #16: Apply symbol kind before limiting find results</title>
+    <id>https://github.com/esconsulting-io/knowwise/pull/16</id>
+    <link href="https://github.com/esconsulting-io/knowwise/pull/16"/>
+    <updated>2026-12-10T16:01:44Z</updated>
+    <summary>Merged public contribution. +43 / -10 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>facebookresearch/meta-agents-research-environments #128: Forward the configured endpoint to the Hugging Face provider engine (fixes #11)</title>
+    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/128</id>
+    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/128"/>
+    <updated>2026-12-10T15:50:35Z</updated>
+    <summary>Merged public contribution. +74 / -1 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>facebookresearch/meta-agents-research-environments #127: An unresolvable placeholder no longer drops the event's remaining arguments</title>
+    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/127</id>
+    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/127"/>
+    <updated>2026-12-10T15:50:19Z</updated>
+    <summary>Merged public contribution. +72 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>facebookresearch/meta-agents-research-environments #126: Trace viewer: a null usage object no longer drops the scenario (fixes #119)</title>
+    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/126</id>
+    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/126"/>
+    <updated>2026-12-10T15:48:11Z</updated>
+    <summary>Merged public contribution. +237 / -4 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>jesdga95/basalt #2148: serve: honor Responses allowed_tools choices</title>
+    <id>https://github.com/jesdga95/basalt/pull/2148</id>
+    <link href="https://github.com/jesdga95/basalt/pull/2148"/>
+    <updated>2026-12-10T15:45:56Z</updated>
+    <summary>Merged public contribution. +88 / -3 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>jesdga95/basalt #2149: serve: mark responses with a cut-off tool call incomplete</title>
+    <id>https://github.com/jesdga95/basalt/pull/2149</id>
+    <link href="https://github.com/jesdga95/basalt/pull/2149"/>
+    <updated>2026-12-10T15:45:12Z</updated>
+    <summary>Merged public contribution. +27 / -3 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>facebookresearch/meta-agents-research-environments #125: Report a crashed run as an exception run, not a validated failure (fixes #21)</title>
     <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/125</id>
@@ -313,47 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3122"/>
     <updated>2026-12-08T15:28:23Z</updated>
     <summary>Merged public contribution. +19 / -18 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3139: perf(sdk): initialize the finding tokenizer on first use and share it</title>
-    <id>https://github.com/openai/codex-security/pull/3139</id>
-    <link href="https://github.com/openai/codex-security/pull/3139"/>
-    <updated>2026-12-08T15:27:23Z</updated>
-    <summary>Merged public contribution. +3 / -2 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>designfuchen/word-atlas #11: fix(store): drop restored sessions missing newIds/reviewIds/started</title>
-    <id>https://github.com/designfuchen/word-atlas/pull/11</id>
-    <link href="https://github.com/designfuchen/word-atlas/pull/11"/>
-    <updated>2026-12-08T11:14:51Z</updated>
-    <summary>Merged public contribution. +17 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3131: fix(logs): skip unrelated damaged archive headers during scan lookup</title>
-    <id>https://github.com/openai/codex-security/pull/3131</id>
-    <link href="https://github.com/openai/codex-security/pull/3131"/>
-    <updated>2026-12-08T10:20:44Z</updated>
-    <summary>Merged public contribution. +44 / -23 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3140: fix(reports): keep exact file paths in legacy deferred review notes</title>
-    <id>https://github.com/openai/codex-security/pull/3140</id>
-    <link href="https://github.com/openai/codex-security/pull/3140"/>
-    <updated>2026-12-08T10:10:12Z</updated>
-    <summary>Merged public contribution. +31 / -37 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3138: fix(workbench): display the latest saved scan activity instant</title>
-    <id>https://github.com/openai/codex-security/pull/3138</id>
-    <link href="https://github.com/openai/codex-security/pull/3138"/>
-    <updated>2026-12-08T10:10:03Z</updated>
-    <summary>Merged public contribution. +25 / -25 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3137: fix(sarif): preserve saved root-cause evidence locations</title>
-    <id>https://github.com/openai/codex-security/pull/3137</id>
-    <link href="https://github.com/openai/codex-security/pull/3137"/>
-    <updated>2026-12-08T10:09:55Z</updated>
-    <summary>Merged public contribution. +35 / -31 across 2 changed files.</summary>
   </entry>
 </feed>
