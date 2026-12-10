@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-10 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,300**
+Records: **4,302**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#125: Report a crashed run as an exception run, not a validated failure (fixes #21)](https://github.com/facebookresearch/meta-agents-research-environments/pull/125) | +136 / -5 across 3 files | 0 reviews · 0 comments |
+| 2026-12-10 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | [#124: Parse LLMChecker verdict markers case-insensitively (fixes #29)](https://github.com/facebookresearch/meta-agents-research-environments/pull/124) | +87 / -2 across 2 files | 0 reviews · 0 comments |
 | 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1645: warp: skip oversized task blobs before loading them](https://github.com/Asymptote-Labs/agent-beacon/pull/1645) | +34 / -5 across 2 files | 3 reviews · 1 comments |
 | 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1644: memory: stabilize paging when update times tie](https://github.com/Asymptote-Labs/agent-beacon/pull/1644) | +48 / -2 across 2 files | 3 reviews · 1 comments |
 | 2026-12-10 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | [#1643: Check package install settings for cross-platform drift](https://github.com/Asymptote-Labs/agent-beacon/pull/1643) | +99 / -0 across 3 files | 3 reviews · 1 comments |

@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-10T05:14:20Z</updated>
+  <updated>2026-12-10T14:23:39Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>facebookresearch/meta-agents-research-environments #125: Report a crashed run as an exception run, not a validated failure (fixes #21)</title>
+    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/125</id>
+    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/125"/>
+    <updated>2026-12-10T14:23:39Z</updated>
+    <summary>Merged public contribution. +136 / -5 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>facebookresearch/meta-agents-research-environments #124: Parse LLMChecker verdict markers case-insensitively (fixes #29)</title>
+    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/124</id>
+    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/124"/>
+    <updated>2026-12-10T14:23:27Z</updated>
+    <summary>Merged public contribution. +87 / -2 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>Asymptote-Labs/agent-beacon #1645: warp: skip oversized task blobs before loading them</title>
     <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1645</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3137"/>
     <updated>2026-12-08T10:09:55Z</updated>
     <summary>Merged public contribution. +35 / -31 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3136: fix(package): retain install smoke errors when cleanup also fails</title>
-    <id>https://github.com/openai/codex-security/pull/3136</id>
-    <link href="https://github.com/openai/codex-security/pull/3136"/>
-    <updated>2026-12-08T10:09:45Z</updated>
-    <summary>Merged public contribution. +64 / -100 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3135: fix(cli): retain saved history errors when diagnostics fail</title>
-    <id>https://github.com/openai/codex-security/pull/3135</id>
-    <link href="https://github.com/openai/codex-security/pull/3135"/>
-    <updated>2026-12-08T10:09:36Z</updated>
-    <summary>Merged public contribution. +58 / -53 across 2 changed files.</summary>
   </entry>
 </feed>
