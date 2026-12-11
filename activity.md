@@ -4,10 +4,24 @@ Evidence timestamp: **2026-12-11 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,322**
+Records: **4,336**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7504: fix(db): await AsyncDbAdapter callbacks during achat](https://github.com/MervinPraison/PraisonAI/pull/7504) | +171 / -19 across 3 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7494: fix(train): keep embedding evaluation anchors out of training](https://github.com/MervinPraison/PraisonAI/pull/7494) | +111 / -24 across 3 files | 2 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7496: fix(train): export examples from native trial reports](https://github.com/MervinPraison/PraisonAI/pull/7496) | +82 / -14 across 4 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7495: fix(train): honor retrieval trainer argument overrides](https://github.com/MervinPraison/PraisonAI/pull/7495) | +68 / -4 across 3 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7500: fix(ts): preserve the previous session snapshot on failed writes](https://github.com/MervinPraison/PraisonAI/pull/7500) | +154 / -1 across 2 files | 4 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7502: fix(train): compare JSON output types in exact-match evaluations](https://github.com/MervinPraison/PraisonAI/pull/7502) | +24 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7493: fix(planning): recover from malformed structured plan steps](https://github.com/MervinPraison/PraisonAI/pull/7493) | +80 / -9 across 2 files | 1 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7492: fix(scheduler): preserve cron runs at the scheduled instant](https://github.com/MervinPraison/PraisonAI/pull/7492) | +48 / -5 across 2 files | 1 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7498: fix(bots): preserve provider retry delays at the outbox handoff](https://github.com/MervinPraison/PraisonAI/pull/7498) | +36 / -3 across 2 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7491: fix(scheduler): reject invalid schedule expressions at creation](https://github.com/MervinPraison/PraisonAI/pull/7491) | +30 / -8 across 2 files | 1 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7497: fix(gateway): persist each push recipient independently](https://github.com/MervinPraison/PraisonAI/pull/7497) | +88 / -28 across 2 files | 1 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7499: fix(ts): reclaim expired entries before cache eviction](https://github.com/MervinPraison/PraisonAI/pull/7499) | +53 / -5 across 2 files | 1 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7503: fix(gateway): preserve fresh heartbeats during presence sweeps](https://github.com/MervinPraison/PraisonAI/pull/7503) | +34 / -3 across 2 files | 0 reviews · 3 comments |
+| 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7501: fix(gateway): count only accepted push deliveries](https://github.com/MervinPraison/PraisonAI/pull/7501) | +33 / -5 across 3 files | 0 reviews · 3 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20766: fix(web): deduplicate tags within a single input batch](https://github.com/infiniflow/ragflow/pull/20766) | +30 / -1 across 2 files | 2 reviews · 1 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20764: fix(web): include textarea borders in automatic height measurements](https://github.com/infiniflow/ragflow/pull/20764) | +65 / -3 across 2 files | 2 reviews · 3 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20763: fix(web): hide pause indicators when streaming resumes](https://github.com/infiniflow/ragflow/pull/20763) | +45 / -0 across 2 files | 2 reviews · 2 comments |

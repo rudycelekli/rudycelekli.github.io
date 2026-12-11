@@ -4,8 +4,106 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T09:29:09Z</updated>
+  <updated>2026-12-11T17:30:27Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7504: fix(db): await AsyncDbAdapter callbacks during achat</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7504</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7504"/>
+    <updated>2026-12-11T17:30:27Z</updated>
+    <summary>Merged public contribution. +171 / -19 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7494: fix(train): keep embedding evaluation anchors out of training</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7494</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7494"/>
+    <updated>2026-12-11T17:29:45Z</updated>
+    <summary>Merged public contribution. +111 / -24 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7496: fix(train): export examples from native trial reports</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7496</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7496"/>
+    <updated>2026-12-11T17:29:08Z</updated>
+    <summary>Merged public contribution. +82 / -14 across 4 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7495: fix(train): honor retrieval trainer argument overrides</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7495</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7495"/>
+    <updated>2026-12-11T17:28:01Z</updated>
+    <summary>Merged public contribution. +68 / -4 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7500: fix(ts): preserve the previous session snapshot on failed writes</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7500</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7500"/>
+    <updated>2026-12-11T17:27:11Z</updated>
+    <summary>Merged public contribution. +154 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7502: fix(train): compare JSON output types in exact-match evaluations</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7502</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7502"/>
+    <updated>2026-12-11T17:25:30Z</updated>
+    <summary>Merged public contribution. +24 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7493: fix(planning): recover from malformed structured plan steps</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7493</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7493"/>
+    <updated>2026-12-11T17:20:36Z</updated>
+    <summary>Merged public contribution. +80 / -9 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7492: fix(scheduler): preserve cron runs at the scheduled instant</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7492</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7492"/>
+    <updated>2026-12-11T17:19:46Z</updated>
+    <summary>Merged public contribution. +48 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7498: fix(bots): preserve provider retry delays at the outbox handoff</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7498</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7498"/>
+    <updated>2026-12-11T17:19:05Z</updated>
+    <summary>Merged public contribution. +36 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7491: fix(scheduler): reject invalid schedule expressions at creation</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7491</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7491"/>
+    <updated>2026-12-11T17:18:18Z</updated>
+    <summary>Merged public contribution. +30 / -8 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7497: fix(gateway): persist each push recipient independently</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7497</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7497"/>
+    <updated>2026-12-11T17:17:42Z</updated>
+    <summary>Merged public contribution. +88 / -28 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7499: fix(ts): reclaim expired entries before cache eviction</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7499</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7499"/>
+    <updated>2026-12-11T17:14:56Z</updated>
+    <summary>Merged public contribution. +53 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7503: fix(gateway): preserve fresh heartbeats during presence sweeps</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7503</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7503"/>
+    <updated>2026-12-11T17:14:17Z</updated>
+    <summary>Merged public contribution. +34 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7501: fix(gateway): count only accepted push deliveries</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7501</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7501"/>
+    <updated>2026-12-11T17:13:27Z</updated>
+    <summary>Merged public contribution. +33 / -5 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>infiniflow/ragflow #20766: fix(web): deduplicate tags within a single input batch</title>
     <id>https://github.com/infiniflow/ragflow/pull/20766</id>
@@ -257,103 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3094"/>
     <updated>2026-12-09T13:55:24Z</updated>
     <summary>Merged public contribution. +26 / -7 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3083: fix(reports): group Deep Scan findings by canonical candidate ID</title>
-    <id>https://github.com/openai/codex-security/pull/3083</id>
-    <link href="https://github.com/openai/codex-security/pull/3083"/>
-    <updated>2026-12-09T13:54:37Z</updated>
-    <summary>Merged public contribution. +67 / -24 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3177: fix(imports): retain ArmorCode links when the scanner URL is blank</title>
-    <id>https://github.com/openai/codex-security/pull/3177</id>
-    <link href="https://github.com/openai/codex-security/pull/3177"/>
-    <updated>2026-12-09T13:40:31Z</updated>
-    <summary>Merged public contribution. +29 / -10 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3180: perf(cli): bound completed-scan lookup for explicit latest IDs</title>
-    <id>https://github.com/openai/codex-security/pull/3180</id>
-    <link href="https://github.com/openai/codex-security/pull/3180"/>
-    <updated>2026-12-09T13:24:57Z</updated>
-    <summary>Merged public contribution. +39 / -40 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3178: fix(cli): label linked checkouts in repository scan history</title>
-    <id>https://github.com/openai/codex-security/pull/3178</id>
-    <link href="https://github.com/openai/codex-security/pull/3178"/>
-    <updated>2026-12-09T13:24:51Z</updated>
-    <summary>Merged public contribution. +57 / -61 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3176: fix(reports): preserve exact patterns in explicit scope exclusions</title>
-    <id>https://github.com/openai/codex-security/pull/3176</id>
-    <link href="https://github.com/openai/codex-security/pull/3176"/>
-    <updated>2026-12-09T13:24:42Z</updated>
-    <summary>Merged public contribution. +36 / -28 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3175: fix(explorer): support keyboard navigation between inspector tabs</title>
-    <id>https://github.com/openai/codex-security/pull/3175</id>
-    <link href="https://github.com/openai/codex-security/pull/3175"/>
-    <updated>2026-12-09T13:24:25Z</updated>
-    <summary>Merged public contribution. +65 / -16 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3174: fix(reports): preserve the Git diff base in saved threat models</title>
-    <id>https://github.com/openai/codex-security/pull/3174</id>
-    <link href="https://github.com/openai/codex-security/pull/3174"/>
-    <updated>2026-12-09T13:24:19Z</updated>
-    <summary>Merged public contribution. +96 / -87 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3173: fix(imports): report exact malformed JSONL row numbers</title>
-    <id>https://github.com/openai/codex-security/pull/3173</id>
-    <link href="https://github.com/openai/codex-security/pull/3173"/>
-    <updated>2026-12-09T13:24:12Z</updated>
-    <summary>Merged public contribution. +47 / -42 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3172: fix(cli): preserve command results when previews or update notices fail</title>
-    <id>https://github.com/openai/codex-security/pull/3172</id>
-    <link href="https://github.com/openai/codex-security/pull/3172"/>
-    <updated>2026-12-09T13:24:06Z</updated>
-    <summary>Merged public contribution. +44 / -45 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3169: fix(package): make the hosted bundle checksum portable</title>
-    <id>https://github.com/openai/codex-security/pull/3169</id>
-    <link href="https://github.com/openai/codex-security/pull/3169"/>
-    <updated>2026-12-09T13:22:51Z</updated>
-    <summary>Merged public contribution. +27 / -43 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #506: bench: verify rendered prompt fingerprints in receipts</title>
-    <id>https://github.com/wici-ai/inferssd/pull/506</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/506"/>
-    <updated>2026-12-09T11:18:17Z</updated>
-    <summary>Merged public contribution. +24 / -3 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>wici-ai/inferssd #505: bench: retain every ABBA row for malformed measurements</title>
-    <id>https://github.com/wici-ai/inferssd/pull/505</id>
-    <link href="https://github.com/wici-ai/inferssd/pull/505"/>
-    <updated>2026-12-09T11:00:03Z</updated>
-    <summary>Merged public contribution. +13 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>ArnasDon/wacrm #789: Document how to recover a WhatsApp registration warning</title>
-    <id>https://github.com/ArnasDon/wacrm/pull/789</id>
-    <link href="https://github.com/ArnasDon/wacrm/pull/789"/>
-    <updated>2026-12-09T08:28:44Z</updated>
-    <summary>Merged public contribution. +13 / -8 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>ArnasDon/wacrm #798: Count unread notification transitions instead of read-row updates</title>
-    <id>https://github.com/ArnasDon/wacrm/pull/798</id>
-    <link href="https://github.com/ArnasDon/wacrm/pull/798"/>
-    <updated>2026-12-09T08:28:32Z</updated>
-    <summary>Merged public contribution. +43 / -4 across 2 changed files.</summary>
   </entry>
 </feed>
