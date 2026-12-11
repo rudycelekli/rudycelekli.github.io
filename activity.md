@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-11 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,317**
+Records: **4,320**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20763: fix(web): hide pause indicators when streaming resumes](https://github.com/infiniflow/ragflow/pull/20763) | +45 / -0 across 2 files | 2 reviews · 2 comments |
+| 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20762: fix(web): honor state in object navigation destinations](https://github.com/infiniflow/ragflow/pull/20762) | +47 / -0 across 2 files | 2 reviews · 1 comments |
+| 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20761: fix(web): reject malformed model cache envelopes](https://github.com/infiniflow/ragflow/pull/20761) | +51 / -0 across 2 files | 2 reviews · 1 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1782: fix(linkedin): enforce the recent bucket quota within a page](https://github.com/mvanhorn/last30days-skill/pull/1782) | +20 / -1 across 3 files | 0 reviews · 1 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1779: fix(html): match closing fences to their opening marker](https://github.com/mvanhorn/last30days-skill/pull/1779) | +70 / -41 across 3 files | 0 reviews · 1 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1703: fix(bluesky): isolate malformed posts and counters](https://github.com/mvanhorn/last30days-skill/pull/1703) | +67 / -14 across 3 files | 0 reviews · 1 comments |

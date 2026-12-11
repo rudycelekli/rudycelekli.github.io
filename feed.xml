@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T01:56:53Z</updated>
+  <updated>2026-12-11T09:27:31Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>infiniflow/ragflow #20763: fix(web): hide pause indicators when streaming resumes</title>
+    <id>https://github.com/infiniflow/ragflow/pull/20763</id>
+    <link href="https://github.com/infiniflow/ragflow/pull/20763"/>
+    <updated>2026-12-11T09:27:31Z</updated>
+    <summary>Merged public contribution. +45 / -0 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>infiniflow/ragflow #20762: fix(web): honor state in object navigation destinations</title>
+    <id>https://github.com/infiniflow/ragflow/pull/20762</id>
+    <link href="https://github.com/infiniflow/ragflow/pull/20762"/>
+    <updated>2026-12-11T09:27:00Z</updated>
+    <summary>Merged public contribution. +47 / -0 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>infiniflow/ragflow #20761: fix(web): reject malformed model cache envelopes</title>
+    <id>https://github.com/infiniflow/ragflow/pull/20761</id>
+    <link href="https://github.com/infiniflow/ragflow/pull/20761"/>
+    <updated>2026-12-11T09:26:17Z</updated>
+    <summary>Merged public contribution. +51 / -0 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>mvanhorn/last30days-skill #1782: fix(linkedin): enforce the recent bucket quota within a page</title>
     <id>https://github.com/mvanhorn/last30days-skill/pull/1782</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/ArnasDon/wacrm/pull/800"/>
     <updated>2026-12-09T08:28:17Z</updated>
     <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>ArnasDon/wacrm #801: Advance inbox history past messages with tied timestamps</title>
-    <id>https://github.com/ArnasDon/wacrm/pull/801</id>
-    <link href="https://github.com/ArnasDon/wacrm/pull/801"/>
-    <updated>2026-12-09T08:28:08Z</updated>
-    <summary>Merged public contribution. +65 / -8 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>unslothai/unsloth #21320: Studio: remember collapsed sidebar sections and project folders</title>
-    <id>https://github.com/unslothai/unsloth/pull/21320</id>
-    <link href="https://github.com/unslothai/unsloth/pull/21320"/>
-    <updated>2026-12-09T06:25:42Z</updated>
-    <summary>Merged public contribution. +135 / -32 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/sleepytoken #30: Keep the requested wake time across daylight saving changes</title>
-    <id>https://github.com/erkamyaman/sleepytoken/pull/30</id>
-    <link href="https://github.com/erkamyaman/sleepytoken/pull/30"/>
-    <updated>2026-12-08T21:46:21Z</updated>
-    <summary>Merged public contribution. +34 / -8 across 1 changed files.</summary>
   </entry>
 </feed>

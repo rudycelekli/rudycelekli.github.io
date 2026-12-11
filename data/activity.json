@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "additions": 45,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 2,
+      "commits": 2,
+      "created_at": "2026-10-10T15:29:03Z",
+      "deletions": 0,
+      "merged_at": "2026-12-11T09:27:31Z",
+      "number": 20763,
+      "repository": "infiniflow/ragflow",
+      "repository_url": "https://github.com/infiniflow/ragflow",
+      "reviews": 2,
+      "title": "fix(web): hide pause indicators when streaming resumes",
+      "url": "https://github.com/infiniflow/ragflow/pull/20763"
+    },
+    {
+      "additions": 47,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-10-10T14:29:09Z",
+      "deletions": 0,
+      "merged_at": "2026-12-11T09:27:00Z",
+      "number": 20762,
+      "repository": "infiniflow/ragflow",
+      "repository_url": "https://github.com/infiniflow/ragflow",
+      "reviews": 2,
+      "title": "fix(web): honor state in object navigation destinations",
+      "url": "https://github.com/infiniflow/ragflow/pull/20762"
+    },
+    {
+      "additions": 51,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-10-10T14:29:00Z",
+      "deletions": 0,
+      "merged_at": "2026-12-11T09:26:17Z",
+      "number": 20761,
+      "repository": "infiniflow/ragflow",
+      "repository_url": "https://github.com/infiniflow/ragflow",
+      "reviews": 2,
+      "title": "fix(web): reject malformed model cache envelopes",
+      "url": "https://github.com/infiniflow/ragflow/pull/20761"
+    },
+    {
       "additions": 20,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -69104,7 +69152,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4317,
+  "record_count": 4320,
   "schema_version": 1,
   "updated_at_utc": "2026-12-11"
 }
