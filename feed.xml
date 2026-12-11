@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T20:07:03Z</updated>
+  <updated>2026-12-11T21:57:59Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>mvanhorn/last30days-skill #1711: fix(normalize): compare publication timestamps by UTC day</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1711</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1711"/>
+    <updated>2026-12-11T21:57:59Z</updated>
+    <summary>Merged public contribution. +105 / -25 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>mvanhorn/last30days-skill #1701: fix(stocktwits): preserve accurate coverage across pages</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1701</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1701"/>
+    <updated>2026-12-11T21:56:18Z</updated>
+    <summary>Merged public contribution. +173 / -13 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>mvanhorn/last30days-skill #1695: fix(render): omit impossible market probabilities</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1695</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1695"/>
+    <updated>2026-12-11T21:54:39Z</updated>
+    <summary>Merged public contribution. +99 / -29 across 4 changed files.</summary>
+  </entry>
   <entry>
     <title>NationalSecurityAgency/ghidra #9825: Require one selected transform for Edit Transform</title>
     <id>https://github.com/NationalSecurityAgency/ghidra/pull/9825</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3184"/>
     <updated>2026-12-09T14:51:55Z</updated>
     <summary>Merged public contribution. +43 / -17 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3095: fix(cli): select the most recently started scan for logs</title>
-    <id>https://github.com/openai/codex-security/pull/3095</id>
-    <link href="https://github.com/openai/codex-security/pull/3095"/>
-    <updated>2026-12-09T14:51:38Z</updated>
-    <summary>Merged public contribution. +54 / -10 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3128: test(ci): rebalance SDK shards from recent three-platform runs</title>
-    <id>https://github.com/openai/codex-security/pull/3128</id>
-    <link href="https://github.com/openai/codex-security/pull/3128"/>
-    <updated>2026-12-09T13:56:01Z</updated>
-    <summary>Merged public contribution. +336 / -1122 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3186: fix(explorer): remove interactive semantics from downloaded SVGs</title>
-    <id>https://github.com/openai/codex-security/pull/3186</id>
-    <link href="https://github.com/openai/codex-security/pull/3186"/>
-    <updated>2026-12-09T13:55:48Z</updated>
-    <summary>Merged public contribution. +12 / -0 across 3 changed files.</summary>
   </entry>
 </feed>

@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-11 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,338**
+Records: **4,341**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1711: fix(normalize): compare publication timestamps by UTC day](https://github.com/mvanhorn/last30days-skill/pull/1711) | +105 / -25 across 5 files | 1 reviews · 1 comments |
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1701: fix(stocktwits): preserve accurate coverage across pages](https://github.com/mvanhorn/last30days-skill/pull/1701) | +173 / -13 across 3 files | 1 reviews · 1 comments |
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1695: fix(render): omit impossible market probabilities](https://github.com/mvanhorn/last30days-skill/pull/1695) | +99 / -29 across 4 files | 1 reviews · 1 comments |
 | 2026-12-11 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [#9825: Require one selected transform for Edit Transform](https://github.com/NationalSecurityAgency/ghidra/pull/9825) | +1 / -0 across 1 files | 0 reviews · 1 comments |
 | 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7505: fix(ts): keep shared event listeners alive when a subscriber closes](https://github.com/MervinPraison/PraisonAI/pull/7505) | +173 / -19 across 2 files | 2 reviews · 3 comments |
 | 2026-12-11 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7504: fix(db): await AsyncDbAdapter callbacks during achat](https://github.com/MervinPraison/PraisonAI/pull/7504) | +171 / -19 across 3 files | 0 reviews · 3 comments |
