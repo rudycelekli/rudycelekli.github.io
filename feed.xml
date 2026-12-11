@@ -4,8 +4,36 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-10T16:10:54Z</updated>
+  <updated>2026-12-11T01:56:53Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>mvanhorn/last30days-skill #1782: fix(linkedin): enforce the recent bucket quota within a page</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1782</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1782"/>
+    <updated>2026-12-11T01:56:53Z</updated>
+    <summary>Merged public contribution. +20 / -1 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>mvanhorn/last30days-skill #1779: fix(html): match closing fences to their opening marker</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1779</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1779"/>
+    <updated>2026-12-11T01:54:53Z</updated>
+    <summary>Merged public contribution. +70 / -41 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>mvanhorn/last30days-skill #1703: fix(bluesky): isolate malformed posts and counters</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1703</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1703"/>
+    <updated>2026-12-11T01:54:17Z</updated>
+    <summary>Merged public contribution. +67 / -14 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>mvanhorn/last30days-skill #1709: fix(planner): honor explicit freshness for how-to plans</title>
+    <id>https://github.com/mvanhorn/last30days-skill/pull/1709</id>
+    <link href="https://github.com/mvanhorn/last30days-skill/pull/1709"/>
+    <updated>2026-12-11T01:53:43Z</updated>
+    <summary>Merged public contribution. +34 / -1 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>esconsulting-io/knowwise #26: Allow literal hashes in cat filenames</title>
     <id>https://github.com/esconsulting-io/knowwise/pull/26</id>
@@ -327,33 +355,5 @@
     <link href="https://github.com/erkamyaman/sleepytoken/pull/30"/>
     <updated>2026-12-08T21:46:21Z</updated>
     <summary>Merged public contribution. +34 / -8 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/sleepytoken #31: Discover Obsidian vaults from the local registry</title>
-    <id>https://github.com/erkamyaman/sleepytoken/pull/31</id>
-    <link href="https://github.com/erkamyaman/sleepytoken/pull/31"/>
-    <updated>2026-12-08T21:46:07Z</updated>
-    <summary>Merged public contribution. +122 / -1 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/sleepytoken #29: Reject run durations that exceed the supported range</title>
-    <id>https://github.com/erkamyaman/sleepytoken/pull/29</id>
-    <link href="https://github.com/erkamyaman/sleepytoken/pull/29"/>
-    <updated>2026-12-08T21:45:55Z</updated>
-    <summary>Merged public contribution. +24 / -4 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/sleepytoken #32: Keep Markdown fenced code out of extracted ideas</title>
-    <id>https://github.com/erkamyaman/sleepytoken/pull/32</id>
-    <link href="https://github.com/erkamyaman/sleepytoken/pull/32"/>
-    <updated>2026-12-08T21:45:30Z</updated>
-    <summary>Merged public contribution. +49 / -4 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3130: fix(logs): exclude earlier conversation turns from scan logs and feedback</title>
-    <id>https://github.com/openai/codex-security/pull/3130</id>
-    <link href="https://github.com/openai/codex-security/pull/3130"/>
-    <updated>2026-12-08T15:47:15Z</updated>
-    <summary>Merged public contribution. +85 / -64 across 5 changed files.</summary>
   </entry>
 </feed>

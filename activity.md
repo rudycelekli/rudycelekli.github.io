@@ -4,10 +4,14 @@ Evidence timestamp: **2026-12-11 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,313**
+Records: **4,317**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1782: fix(linkedin): enforce the recent bucket quota within a page](https://github.com/mvanhorn/last30days-skill/pull/1782) | +20 / -1 across 3 files | 0 reviews · 1 comments |
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1779: fix(html): match closing fences to their opening marker](https://github.com/mvanhorn/last30days-skill/pull/1779) | +70 / -41 across 3 files | 0 reviews · 1 comments |
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1703: fix(bluesky): isolate malformed posts and counters](https://github.com/mvanhorn/last30days-skill/pull/1703) | +67 / -14 across 3 files | 0 reviews · 1 comments |
+| 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1709: fix(planner): honor explicit freshness for how-to plans](https://github.com/mvanhorn/last30days-skill/pull/1709) | +34 / -1 across 3 files | 0 reviews · 1 comments |
 | 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#26: Allow literal hashes in cat filenames](https://github.com/esconsulting-io/knowwise/pull/26) | +24 / -5 across 3 files | 2 reviews · 0 comments |
 | 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#25: Report the enclosing symbol in find results](https://github.com/esconsulting-io/knowwise/pull/25) | +8 / -1 across 4 files | 1 reviews · 0 comments |
 | 2026-12-10 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | [#22: Select the requested nested symbol in cat](https://github.com/esconsulting-io/knowwise/pull/22) | +57 / -16 across 3 files | 1 reviews · 0 comments |
