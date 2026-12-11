@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-11 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,320**
+Records: **4,322**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20766: fix(web): deduplicate tags within a single input batch](https://github.com/infiniflow/ragflow/pull/20766) | +30 / -1 across 2 files | 2 reviews · 1 comments |
+| 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20764: fix(web): include textarea borders in automatic height measurements](https://github.com/infiniflow/ragflow/pull/20764) | +65 / -3 across 2 files | 2 reviews · 3 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20763: fix(web): hide pause indicators when streaming resumes](https://github.com/infiniflow/ragflow/pull/20763) | +45 / -0 across 2 files | 2 reviews · 2 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20762: fix(web): honor state in object navigation destinations](https://github.com/infiniflow/ragflow/pull/20762) | +47 / -0 across 2 files | 2 reviews · 1 comments |
 | 2026-12-11 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [#20761: fix(web): reject malformed model cache envelopes](https://github.com/infiniflow/ragflow/pull/20761) | +51 / -0 across 2 files | 2 reviews · 1 comments |

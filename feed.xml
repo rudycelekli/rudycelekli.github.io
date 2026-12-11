@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T09:27:31Z</updated>
+  <updated>2026-12-11T09:29:09Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>infiniflow/ragflow #20766: fix(web): deduplicate tags within a single input batch</title>
+    <id>https://github.com/infiniflow/ragflow/pull/20766</id>
+    <link href="https://github.com/infiniflow/ragflow/pull/20766"/>
+    <updated>2026-12-11T09:29:09Z</updated>
+    <summary>Merged public contribution. +30 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>infiniflow/ragflow #20764: fix(web): include textarea borders in automatic height measurements</title>
+    <id>https://github.com/infiniflow/ragflow/pull/20764</id>
+    <link href="https://github.com/infiniflow/ragflow/pull/20764"/>
+    <updated>2026-12-11T09:28:34Z</updated>
+    <summary>Merged public contribution. +65 / -3 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>infiniflow/ragflow #20763: fix(web): hide pause indicators when streaming resumes</title>
     <id>https://github.com/infiniflow/ragflow/pull/20763</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/ArnasDon/wacrm/pull/798"/>
     <updated>2026-12-09T08:28:32Z</updated>
     <summary>Merged public contribution. +43 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>ArnasDon/wacrm #799: Preserve combining marks in contact searches</title>
-    <id>https://github.com/ArnasDon/wacrm/pull/799</id>
-    <link href="https://github.com/ArnasDon/wacrm/pull/799"/>
-    <updated>2026-12-09T08:28:25Z</updated>
-    <summary>Merged public contribution. +7 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>ArnasDon/wacrm #800: Clamp positive fractional API page limits to one row</title>
-    <id>https://github.com/ArnasDon/wacrm/pull/800</id>
-    <link href="https://github.com/ArnasDon/wacrm/pull/800"/>
-    <updated>2026-12-09T08:28:17Z</updated>
-    <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
   </entry>
 </feed>
