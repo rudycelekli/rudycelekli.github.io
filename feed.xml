@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T17:33:20Z</updated>
+  <updated>2026-12-11T20:07:03Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>NationalSecurityAgency/ghidra #9825: Require one selected transform for Edit Transform</title>
+    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9825</id>
+    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9825"/>
+    <updated>2026-12-11T20:07:03Z</updated>
+    <summary>Merged public contribution. +1 / -0 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7505: fix(ts): keep shared event listeners alive when a subscriber closes</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7505</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3186"/>
     <updated>2026-12-09T13:55:48Z</updated>
     <summary>Merged public contribution. +12 / -0 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3187: fix(export): retain source line ranges in ServiceNow AVIT details</title>
-    <id>https://github.com/openai/codex-security/pull/3187</id>
-    <link href="https://github.com/openai/codex-security/pull/3187"/>
-    <updated>2026-12-09T13:55:31Z</updated>
-    <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
   </entry>
 </feed>

@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 1,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-10-12T00:10:12Z",
+      "deletions": 0,
+      "merged_at": "2026-12-11T20:07:03Z",
+      "number": 9825,
+      "repository": "NationalSecurityAgency/ghidra",
+      "repository_url": "https://github.com/NationalSecurityAgency/ghidra",
+      "reviews": 0,
+      "title": "Require one selected transform for Edit Transform",
+      "url": "https://github.com/NationalSecurityAgency/ghidra/pull/9825"
+    },
+    {
       "additions": 173,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -69424,7 +69440,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4337,
+  "record_count": 4338,
   "schema_version": 1,
   "updated_at_utc": "2026-12-11"
 }
