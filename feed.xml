@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T17:30:27Z</updated>
+  <updated>2026-12-11T17:33:20Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7505: fix(ts): keep shared event listeners alive when a subscriber closes</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7505</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7505"/>
+    <updated>2026-12-11T17:33:20Z</updated>
+    <summary>Merged public contribution. +173 / -19 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7504: fix(db): await AsyncDbAdapter callbacks during achat</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7504</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/openai/codex-security/pull/3187"/>
     <updated>2026-12-09T13:55:31Z</updated>
     <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3094: fix(sarif): preserve canonical candidate IDs in results</title>
-    <id>https://github.com/openai/codex-security/pull/3094</id>
-    <link href="https://github.com/openai/codex-security/pull/3094"/>
-    <updated>2026-12-09T13:55:24Z</updated>
-    <summary>Merged public contribution. +26 / -7 across 3 changed files.</summary>
   </entry>
 </feed>
