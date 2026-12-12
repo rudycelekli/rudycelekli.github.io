@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-12 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,354**
+Records: **4,356**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7514: fix(train): reject non-finite JSON in evaluation](https://github.com/MervinPraison/PraisonAI/pull/7514) | +52 / -5 across 2 files | 2 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7515: fix(knowledge): accept NumPy embeddings from Chroma](https://github.com/MervinPraison/PraisonAI/pull/7515) | +33 / -3 across 2 files | 0 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7517: fix(gateway): keep the replacement long-poll queue registered](https://github.com/MervinPraison/PraisonAI/pull/7517) | +13 / -1 across 2 files | 1 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7529: fix(hooks): report async tool errors and elapsed time](https://github.com/MervinPraison/PraisonAI/pull/7529) | +62 / -0 across 2 files | 0 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7527: fix(workflows): evaluate expressions in YAML repeat conditions](https://github.com/MervinPraison/PraisonAI/pull/7527) | +45 / -0 across 2 files | 0 reviews · 3 comments |
