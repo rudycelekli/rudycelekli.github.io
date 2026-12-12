@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-12T09:01:52Z</updated>
+  <updated>2026-12-12T15:25:13Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7517: fix(gateway): keep the replacement long-poll queue registered</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7517</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7517"/>
+    <updated>2026-12-12T15:25:13Z</updated>
+    <summary>Merged public contribution. +13 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7529: fix(hooks): report async tool errors and elapsed time</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7529</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/126"/>
     <updated>2026-12-10T15:48:11Z</updated>
     <summary>Merged public contribution. +237 / -4 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>jesdga95/basalt #2148: serve: honor Responses allowed_tools choices</title>
-    <id>https://github.com/jesdga95/basalt/pull/2148</id>
-    <link href="https://github.com/jesdga95/basalt/pull/2148"/>
-    <updated>2026-12-10T15:45:56Z</updated>
-    <summary>Merged public contribution. +88 / -3 across 4 changed files.</summary>
   </entry>
 </feed>
