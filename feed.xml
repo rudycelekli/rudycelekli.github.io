@@ -4,8 +4,92 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-11T21:57:59Z</updated>
+  <updated>2026-12-12T09:01:52Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7529: fix(hooks): report async tool errors and elapsed time</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7529</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7529"/>
+    <updated>2026-12-12T09:01:52Z</updated>
+    <summary>Merged public contribution. +62 / -0 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7527: fix(workflows): evaluate expressions in YAML repeat conditions</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7527</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7527"/>
+    <updated>2026-12-12T09:01:29Z</updated>
+    <summary>Merged public contribution. +45 / -0 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7525: fix(ts): clear workflow step timers when execution settles</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7525</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7525"/>
+    <updated>2026-12-12T09:01:15Z</updated>
+    <summary>Merged public contribution. +35 / -7 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7524: fix(ts): isolate include chains across parallel workflow branches</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7524</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7524"/>
+    <updated>2026-12-12T09:01:03Z</updated>
+    <summary>Merged public contribution. +33 / -26 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7523: fix(ts): honor native embedding request options and cancellation</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7523</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7523"/>
+    <updated>2026-12-12T09:00:52Z</updated>
+    <summary>Merged public contribution. +72 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7522: fix(ts): retry failed background session saves</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7522</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7522"/>
+    <updated>2026-12-12T09:00:38Z</updated>
+    <summary>Merged public contribution. +33 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7521: fix(ts): reject mismatched knowledge embedding batches</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7521</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7521"/>
+    <updated>2026-12-12T09:00:24Z</updated>
+    <summary>Merged public contribution. +39 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7520: fix(train): prevent duplicate retrieval IDs from overwriting evaluation rows</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7520</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7520"/>
+    <updated>2026-12-12T08:59:55Z</updated>
+    <summary>Merged public contribution. +53 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7518: fix(gateway): retain declarative schedules after a failed update</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7518</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7518"/>
+    <updated>2026-12-12T08:59:21Z</updated>
+    <summary>Merged public contribution. +22 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7512: fix(data): stream JSONL files during global deduplication</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7512</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7512"/>
+    <updated>2026-12-12T08:59:06Z</updated>
+    <summary>Merged public contribution. +22 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7511: fix(train): restore classifier mode after failed inference</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7511</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7511"/>
+    <updated>2026-12-12T08:58:41Z</updated>
+    <summary>Merged public contribution. +48 / -7 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7510: fix(data): measure instruction bigrams within each row</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7510</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7510"/>
+    <updated>2026-12-12T08:58:18Z</updated>
+    <summary>Merged public contribution. +15 / -4 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>mvanhorn/last30days-skill #1711: fix(normalize): compare publication timestamps by UTC day</title>
     <id>https://github.com/mvanhorn/last30days-skill/pull/1711</id>
@@ -271,89 +355,5 @@
     <link href="https://github.com/jesdga95/basalt/pull/2148"/>
     <updated>2026-12-10T15:45:56Z</updated>
     <summary>Merged public contribution. +88 / -3 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>jesdga95/basalt #2149: serve: mark responses with a cut-off tool call incomplete</title>
-    <id>https://github.com/jesdga95/basalt/pull/2149</id>
-    <link href="https://github.com/jesdga95/basalt/pull/2149"/>
-    <updated>2026-12-10T15:45:12Z</updated>
-    <summary>Merged public contribution. +27 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>facebookresearch/meta-agents-research-environments #125: Report a crashed run as an exception run, not a validated failure (fixes #21)</title>
-    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/125</id>
-    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/125"/>
-    <updated>2026-12-10T14:23:39Z</updated>
-    <summary>Merged public contribution. +136 / -5 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>facebookresearch/meta-agents-research-environments #124: Parse LLMChecker verdict markers case-insensitively (fixes #29)</title>
-    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/124</id>
-    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/124"/>
-    <updated>2026-12-10T14:23:27Z</updated>
-    <summary>Merged public contribution. +87 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>Asymptote-Labs/agent-beacon #1645: warp: skip oversized task blobs before loading them</title>
-    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1645</id>
-    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1645"/>
-    <updated>2026-12-10T05:14:20Z</updated>
-    <summary>Merged public contribution. +34 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>Asymptote-Labs/agent-beacon #1644: memory: stabilize paging when update times tie</title>
-    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1644</id>
-    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1644"/>
-    <updated>2026-12-10T05:13:58Z</updated>
-    <summary>Merged public contribution. +48 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>Asymptote-Labs/agent-beacon #1643: Check package install settings for cross-platform drift</title>
-    <id>https://github.com/Asymptote-Labs/agent-beacon/pull/1643</id>
-    <link href="https://github.com/Asymptote-Labs/agent-beacon/pull/1643"/>
-    <updated>2026-12-10T05:13:39Z</updated>
-    <summary>Merged public contribution. +99 / -0 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>reacher-z/HarnessBench #21: fix(packaging): require Python 3.11 to match ClawBench dependency</title>
-    <id>https://github.com/reacher-z/HarnessBench/pull/21</id>
-    <link href="https://github.com/reacher-z/HarnessBench/pull/21"/>
-    <updated>2026-12-09T23:16:08Z</updated>
-    <summary>Merged public contribution. +5 / -6 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3190: fix(package): preserve the previous hosted bundle when compression fails</title>
-    <id>https://github.com/openai/codex-security/pull/3190</id>
-    <link href="https://github.com/openai/codex-security/pull/3190"/>
-    <updated>2026-12-09T14:52:54Z</updated>
-    <summary>Merged public contribution. +86 / -30 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3189: fix(cli): complete values attached to long options</title>
-    <id>https://github.com/openai/codex-security/pull/3189</id>
-    <link href="https://github.com/openai/codex-security/pull/3189"/>
-    <updated>2026-12-09T14:52:31Z</updated>
-    <summary>Merged public contribution. +47 / -15 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3188: fix(explorer): restore focus around component inspection</title>
-    <id>https://github.com/openai/codex-security/pull/3188</id>
-    <link href="https://github.com/openai/codex-security/pull/3188"/>
-    <updated>2026-12-09T14:52:18Z</updated>
-    <summary>Merged public contribution. +23 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3185: fix(ci): stop Bun when a running SDK test shard is cancelled</title>
-    <id>https://github.com/openai/codex-security/pull/3185</id>
-    <link href="https://github.com/openai/codex-security/pull/3185"/>
-    <updated>2026-12-09T14:52:07Z</updated>
-    <summary>Merged public contribution. +51 / -10 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #3184: fix(release): distinguish unreadable reviewed notes from missing notes</title>
-    <id>https://github.com/openai/codex-security/pull/3184</id>
-    <link href="https://github.com/openai/codex-security/pull/3184"/>
-    <updated>2026-12-09T14:51:55Z</updated>
-    <summary>Merged public contribution. +43 / -17 across 2 changed files.</summary>
   </entry>
 </feed>

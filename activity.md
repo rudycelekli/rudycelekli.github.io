@@ -4,10 +4,22 @@ Evidence timestamp: **2026-12-12 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,341**
+Records: **4,353**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7529: fix(hooks): report async tool errors and elapsed time](https://github.com/MervinPraison/PraisonAI/pull/7529) | +62 / -0 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7527: fix(workflows): evaluate expressions in YAML repeat conditions](https://github.com/MervinPraison/PraisonAI/pull/7527) | +45 / -0 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7525: fix(ts): clear workflow step timers when execution settles](https://github.com/MervinPraison/PraisonAI/pull/7525) | +35 / -7 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7524: fix(ts): isolate include chains across parallel workflow branches](https://github.com/MervinPraison/PraisonAI/pull/7524) | +33 / -26 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7523: fix(ts): honor native embedding request options and cancellation](https://github.com/MervinPraison/PraisonAI/pull/7523) | +72 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7522: fix(ts): retry failed background session saves](https://github.com/MervinPraison/PraisonAI/pull/7522) | +33 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7521: fix(ts): reject mismatched knowledge embedding batches](https://github.com/MervinPraison/PraisonAI/pull/7521) | +39 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7520: fix(train): prevent duplicate retrieval IDs from overwriting evaluation rows](https://github.com/MervinPraison/PraisonAI/pull/7520) | +53 / -3 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7518: fix(gateway): retain declarative schedules after a failed update](https://github.com/MervinPraison/PraisonAI/pull/7518) | +22 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7512: fix(data): stream JSONL files during global deduplication](https://github.com/MervinPraison/PraisonAI/pull/7512) | +22 / -3 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7511: fix(train): restore classifier mode after failed inference](https://github.com/MervinPraison/PraisonAI/pull/7511) | +48 / -7 across 2 files | 0 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7510: fix(data): measure instruction bigrams within each row](https://github.com/MervinPraison/PraisonAI/pull/7510) | +15 / -4 across 2 files | 0 reviews · 3 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1711: fix(normalize): compare publication timestamps by UTC day](https://github.com/mvanhorn/last30days-skill/pull/1711) | +105 / -25 across 5 files | 1 reviews · 1 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1701: fix(stocktwits): preserve accurate coverage across pages](https://github.com/mvanhorn/last30days-skill/pull/1701) | +173 / -13 across 3 files | 1 reviews · 1 comments |
 | 2026-12-11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [#1695: fix(render): omit impossible market probabilities](https://github.com/mvanhorn/last30days-skill/pull/1695) | +99 / -29 across 4 files | 1 reviews · 1 comments |
