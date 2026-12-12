@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-12T15:43:39Z</updated>
+  <updated>2026-12-12T16:54:05Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7526: fix(workflows): give unnamed workflow tasks distinct routing names</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7526</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7526"/>
+    <updated>2026-12-12T16:54:05Z</updated>
+    <summary>Merged public contribution. +55 / -0 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7514: fix(train): reject non-finite JSON in evaluation</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7514</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/esconsulting-io/knowwise/pull/16"/>
     <updated>2026-12-10T16:01:44Z</updated>
     <summary>Merged public contribution. +43 / -10 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>facebookresearch/meta-agents-research-environments #128: Forward the configured endpoint to the Hugging Face provider engine (fixes #11)</title>
-    <id>https://github.com/facebookresearch/meta-agents-research-environments/pull/128</id>
-    <link href="https://github.com/facebookresearch/meta-agents-research-environments/pull/128"/>
-    <updated>2026-12-10T15:50:35Z</updated>
-    <summary>Merged public contribution. +74 / -1 across 3 changed files.</summary>
   </entry>
 </feed>

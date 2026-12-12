@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 55,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 3,
+      "commits": 4,
+      "created_at": "2026-12-11T20:09:39Z",
+      "deletions": 0,
+      "merged_at": "2026-12-12T16:54:05Z",
+      "number": 7526,
+      "repository": "MervinPraison/PraisonAI",
+      "repository_url": "https://github.com/MervinPraison/PraisonAI",
+      "reviews": 2,
+      "title": "fix(workflows): give unnamed workflow tasks distinct routing names",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7526"
+    },
+    {
       "additions": 52,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -69728,7 +69744,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4356,
+  "record_count": 4357,
   "schema_version": 1,
   "updated_at_utc": "2026-12-12"
 }
