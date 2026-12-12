@@ -4,10 +4,14 @@ Evidence timestamp: **2026-12-12 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,357**
+Records: **4,361**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7519: fix(gateway): discard health results for changed channels](https://github.com/MervinPraison/PraisonAI/pull/7519) | +87 / -4 across 3 files | 2 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7528: fix(agents): apply configured context management during achat](https://github.com/MervinPraison/PraisonAI/pull/7528) | +110 / -6 across 4 files | 2 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7513: fix(agents): send ephemeral attachments through async chat](https://github.com/MervinPraison/PraisonAI/pull/7513) | +91 / -11 across 2 files | 2 reviews · 3 comments |
+| 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7516: fix(gateway): close stale Redis handles before reconnecting](https://github.com/MervinPraison/PraisonAI/pull/7516) | +53 / -19 across 2 files | 1 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7526: fix(workflows): give unnamed workflow tasks distinct routing names](https://github.com/MervinPraison/PraisonAI/pull/7526) | +55 / -0 across 2 files | 2 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7514: fix(train): reject non-finite JSON in evaluation](https://github.com/MervinPraison/PraisonAI/pull/7514) | +52 / -5 across 2 files | 2 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7515: fix(knowledge): accept NumPy embeddings from Chroma](https://github.com/MervinPraison/PraisonAI/pull/7515) | +33 / -3 across 2 files | 0 reviews · 3 comments |
