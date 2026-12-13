@@ -4,8 +4,36 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-12T17:05:44Z</updated>
+  <updated>2026-12-13T12:43:35Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>BaaRai/ARTEX #1360: fix(web): clean up clipboard fallback and restore keyboard focus</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1360</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1360"/>
+    <updated>2026-12-13T12:43:35Z</updated>
+    <summary>Merged public contribution. +91 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1357: fix(report): account for every finding in severity summaries</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1357</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1357"/>
+    <updated>2026-12-13T12:43:28Z</updated>
+    <summary>Merged public contribution. +67 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1358: fix(report): honor standalone triage status over stale node snapshots</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1358</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1358"/>
+    <updated>2026-12-13T12:43:25Z</updated>
+    <summary>Merged public contribution. +62 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1354: fix(build): keep packaged binary names compatible with launchers</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1354</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1354"/>
+    <updated>2026-12-13T12:43:21Z</updated>
+    <summary>Merged public contribution. +87 / -4 across 4 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7519: fix(gateway): discard health results for changed channels</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7519</id>
@@ -327,33 +355,5 @@
     <link href="https://github.com/mvanhorn/last30days-skill/pull/1779"/>
     <updated>2026-12-11T01:54:53Z</updated>
     <summary>Merged public contribution. +70 / -41 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1703: fix(bluesky): isolate malformed posts and counters</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1703</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1703"/>
-    <updated>2026-12-11T01:54:17Z</updated>
-    <summary>Merged public contribution. +67 / -14 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1709: fix(planner): honor explicit freshness for how-to plans</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1709</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1709"/>
-    <updated>2026-12-11T01:53:43Z</updated>
-    <summary>Merged public contribution. +34 / -1 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>esconsulting-io/knowwise #26: Allow literal hashes in cat filenames</title>
-    <id>https://github.com/esconsulting-io/knowwise/pull/26</id>
-    <link href="https://github.com/esconsulting-io/knowwise/pull/26"/>
-    <updated>2026-12-10T16:10:54Z</updated>
-    <summary>Merged public contribution. +24 / -5 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>esconsulting-io/knowwise #25: Report the enclosing symbol in find results</title>
-    <id>https://github.com/esconsulting-io/knowwise/pull/25</id>
-    <link href="https://github.com/esconsulting-io/knowwise/pull/25"/>
-    <updated>2026-12-10T16:09:47Z</updated>
-    <summary>Merged public contribution. +8 / -1 across 4 changed files.</summary>
   </entry>
 </feed>

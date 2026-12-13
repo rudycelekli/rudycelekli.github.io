@@ -4,10 +4,14 @@ Evidence timestamp: **2026-12-13 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,361**
+Records: **4,365**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1360: fix(web): clean up clipboard fallback and restore keyboard focus](https://github.com/BaaRai/ARTEX/pull/1360) | +91 / -5 across 2 files | 0 reviews · 1 comments |
+| 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1357: fix(report): account for every finding in severity summaries](https://github.com/BaaRai/ARTEX/pull/1357) | +67 / -3 across 2 files | 0 reviews · 1 comments |
+| 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1358: fix(report): honor standalone triage status over stale node snapshots](https://github.com/BaaRai/ARTEX/pull/1358) | +62 / -1 across 2 files | 0 reviews · 1 comments |
+| 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1354: fix(build): keep packaged binary names compatible with launchers](https://github.com/BaaRai/ARTEX/pull/1354) | +87 / -4 across 4 files | 0 reviews · 1 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7519: fix(gateway): discard health results for changed channels](https://github.com/MervinPraison/PraisonAI/pull/7519) | +87 / -4 across 3 files | 2 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7528: fix(agents): apply configured context management during achat](https://github.com/MervinPraison/PraisonAI/pull/7528) | +110 / -6 across 4 files | 2 reviews · 3 comments |
 | 2026-12-12 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7513: fix(agents): send ephemeral attachments through async chat](https://github.com/MervinPraison/PraisonAI/pull/7513) | +91 / -11 across 2 files | 2 reviews · 3 comments |
