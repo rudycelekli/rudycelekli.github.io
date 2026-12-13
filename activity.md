@@ -4,10 +4,18 @@ Evidence timestamp: **2026-12-13 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,368**
+Records: **4,376**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4194: feat(cli): add offline private-learning self-check (#3057)](https://github.com/maziyarpanahi/openmed/pull/4194) | +723 / -0 across 8 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4188: feat: simulate reproducible non-IID synthetic institution partitions](https://github.com/maziyarpanahi/openmed/pull/4188) | +407 / -0 across 6 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4180: feat(training): validate federated checkpoint ancestry (#2835)](https://github.com/maziyarpanahi/openmed/pull/4180) | +354 / -0 across 6 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4177: feat: add transparent federated site weighting](https://github.com/maziyarpanahi/openmed/pull/4177) | +530 / -0 across 6 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4174: feat: verify signed offline federation round and return transfers](https://github.com/maziyarpanahi/openmed/pull/4174) | +747 / -0 across 6 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4166: feat: validate version-bound federation charters](https://github.com/maziyarpanahi/openmed/pull/4166) | +594 / -0 across 6 files | 0 reviews · 0 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4163: feat: preflight secure-aggregation planning counts](https://github.com/maziyarpanahi/openmed/pull/4163) | +363 / -0 across 6 files | 0 reviews · 3 comments |
+| 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4162: feat: add deterministic synthetic federation metadata fixtures](https://github.com/maziyarpanahi/openmed/pull/4162) | +324 / -0 across 6 files | 0 reviews · 3 comments |
 | 2026-12-13 | [google-deepmind/concordia](https://github.com/google-deepmind/concordia) | [#450: Format entity names in PuppetAct model fallback questions](https://github.com/google-deepmind/concordia/pull/450) | +115 / -3 across 2 files | 1 reviews · 0 comments |
 | 2026-12-13 | [google-deepmind/concordia](https://github.com/google-deepmind/concordia) | [#451: Forward logging channels to wrapped question components](https://github.com/google-deepmind/concordia/pull/451) | +149 / -0 across 2 files | 1 reviews · 0 comments |
 | 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1356: fix(traffic): preserve the selected company in HAR exports](https://github.com/BaaRai/ARTEX/pull/1356) | +207 / -8 across 7 files | 0 reviews · 1 comments |
