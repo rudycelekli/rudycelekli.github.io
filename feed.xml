@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-13T14:23:06Z</updated>
+  <updated>2026-12-13T15:54:58Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>google-deepmind/concordia #450: Format entity names in PuppetAct model fallback questions</title>
+    <id>https://github.com/google-deepmind/concordia/pull/450</id>
+    <link href="https://github.com/google-deepmind/concordia/pull/450"/>
+    <updated>2026-12-13T15:54:58Z</updated>
+    <summary>Merged public contribution. +115 / -3 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>google-deepmind/concordia #451: Forward logging channels to wrapped question components</title>
+    <id>https://github.com/google-deepmind/concordia/pull/451</id>
+    <link href="https://github.com/google-deepmind/concordia/pull/451"/>
+    <updated>2026-12-13T15:49:17Z</updated>
+    <summary>Merged public contribution. +149 / -0 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>BaaRai/ARTEX #1356: fix(traffic): preserve the selected company in HAR exports</title>
     <id>https://github.com/BaaRai/ARTEX/pull/1356</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/infiniflow/ragflow/pull/20762"/>
     <updated>2026-12-11T09:27:00Z</updated>
     <summary>Merged public contribution. +47 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>infiniflow/ragflow #20761: fix(web): reject malformed model cache envelopes</title>
-    <id>https://github.com/infiniflow/ragflow/pull/20761</id>
-    <link href="https://github.com/infiniflow/ragflow/pull/20761"/>
-    <updated>2026-12-11T09:26:17Z</updated>
-    <summary>Merged public contribution. +51 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1782: fix(linkedin): enforce the recent bucket quota within a page</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1782</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1782"/>
-    <updated>2026-12-11T01:56:53Z</updated>
-    <summary>Merged public contribution. +20 / -1 across 3 changed files.</summary>
   </entry>
 </feed>

@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 115,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-11-04T19:52:46Z",
+      "deletions": 3,
+      "merged_at": "2026-12-13T15:54:58Z",
+      "number": 450,
+      "repository": "google-deepmind/concordia",
+      "repository_url": "https://github.com/google-deepmind/concordia",
+      "reviews": 1,
+      "title": "Format entity names in PuppetAct model fallback questions",
+      "url": "https://github.com/google-deepmind/concordia/pull/450"
+    },
+    {
+      "additions": 149,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-11-04T19:59:30Z",
+      "deletions": 0,
+      "merged_at": "2026-12-13T15:49:17Z",
+      "number": 451,
+      "repository": "google-deepmind/concordia",
+      "repository_url": "https://github.com/google-deepmind/concordia",
+      "reviews": 1,
+      "title": "Forward logging channels to wrapped question components",
+      "url": "https://github.com/google-deepmind/concordia/pull/451"
+    },
+    {
       "additions": 207,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 7,
@@ -69888,7 +69920,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4366,
+  "record_count": 4368,
   "schema_version": 1,
   "updated_at_utc": "2026-12-13"
 }
