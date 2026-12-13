@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-13T12:43:35Z</updated>
+  <updated>2026-12-13T14:23:06Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>BaaRai/ARTEX #1356: fix(traffic): preserve the selected company in HAR exports</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1356</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1356"/>
+    <updated>2026-12-13T14:23:06Z</updated>
+    <summary>Merged public contribution. +207 / -8 across 7 changed files.</summary>
+  </entry>
   <entry>
     <title>BaaRai/ARTEX #1360: fix(web): clean up clipboard fallback and restore keyboard focus</title>
     <id>https://github.com/BaaRai/ARTEX/pull/1360</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/mvanhorn/last30days-skill/pull/1782"/>
     <updated>2026-12-11T01:56:53Z</updated>
     <summary>Merged public contribution. +20 / -1 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1779: fix(html): match closing fences to their opening marker</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1779</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1779"/>
-    <updated>2026-12-11T01:54:53Z</updated>
-    <summary>Merged public contribution. +70 / -41 across 3 changed files.</summary>
   </entry>
 </feed>

@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-13 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,365**
+Records: **4,366**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1356: fix(traffic): preserve the selected company in HAR exports](https://github.com/BaaRai/ARTEX/pull/1356) | +207 / -8 across 7 files | 0 reviews · 1 comments |
 | 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1360: fix(web): clean up clipboard fallback and restore keyboard focus](https://github.com/BaaRai/ARTEX/pull/1360) | +91 / -5 across 2 files | 0 reviews · 1 comments |
 | 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1357: fix(report): account for every finding in severity summaries](https://github.com/BaaRai/ARTEX/pull/1357) | +67 / -3 across 2 files | 0 reviews · 1 comments |
 | 2026-12-13 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1358: fix(report): honor standalone triage status over stale node snapshots](https://github.com/BaaRai/ARTEX/pull/1358) | +62 / -1 across 2 files | 0 reviews · 1 comments |
