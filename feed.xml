@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-14T10:14:29Z</updated>
+  <updated>2026-12-14T13:02:46Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>BaaRai/ARTEX #1406: Exclude generated backup archives from Git and Docker inputs</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1406</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1406"/>
+    <updated>2026-12-14T13:02:46Z</updated>
+    <summary>Merged public contribution. +6 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1405: Clarify safe handling of startup setup credentials</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1405</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1405"/>
+    <updated>2026-12-14T13:02:42Z</updated>
+    <summary>Merged public contribution. +4 / -2 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7588: fix(train): preserve checkpoints after timeline corruption</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7588</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7520"/>
     <updated>2026-12-12T08:59:55Z</updated>
     <summary>Merged public contribution. +53 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7518: fix(gateway): retain declarative schedules after a failed update</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7518</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7518"/>
-    <updated>2026-12-12T08:59:21Z</updated>
-    <summary>Merged public contribution. +22 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7512: fix(data): stream JSONL files during global deduplication</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7512</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7512"/>
-    <updated>2026-12-12T08:59:06Z</updated>
-    <summary>Merged public contribution. +22 / -3 across 2 changed files.</summary>
   </entry>
 </feed>
