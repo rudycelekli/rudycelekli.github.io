@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-14T19:24:24Z</updated>
+  <updated>2026-12-14T22:14:52Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>openai/codex-security #2620: fix(workbench): identify inventory read errors during budget recovery</title>
+    <id>https://github.com/openai/codex-security/pull/2620</id>
+    <link href="https://github.com/openai/codex-security/pull/2620"/>
+    <updated>2026-12-14T22:14:52Z</updated>
+    <summary>Merged public contribution. +37 / -32 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>cloudflare/security-audit-skill #104: fix: reject a coverage unit that excludes its own ordinary attack-class block</title>
     <id>https://github.com/cloudflare/security-audit-skill/pull/104</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7525"/>
     <updated>2026-12-12T09:01:15Z</updated>
     <summary>Merged public contribution. +35 / -7 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7524: fix(ts): isolate include chains across parallel workflow branches</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7524</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7524"/>
-    <updated>2026-12-12T09:01:03Z</updated>
-    <summary>Merged public contribution. +33 / -26 across 2 changed files.</summary>
   </entry>
 </feed>
