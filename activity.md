@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-14 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,376**
+Records: **4,379**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7599: fix(train): deduplicate only qualified dataset rows](https://github.com/MervinPraison/PraisonAI/pull/7599) | +13 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7592: fix(ts): substitute repeat results as literal text](https://github.com/MervinPraison/PraisonAI/pull/7592) | +11 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7601: fix(ts): report deletion of list-only memory cache keys](https://github.com/MervinPraison/PraisonAI/pull/7601) | +20 / -4 across 2 files | 0 reviews · 3 comments |
 | 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4194: feat(cli): add offline private-learning self-check (#3057)](https://github.com/maziyarpanahi/openmed/pull/4194) | +723 / -0 across 8 files | 0 reviews · 0 comments |
 | 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4188: feat: simulate reproducible non-IID synthetic institution partitions](https://github.com/maziyarpanahi/openmed/pull/4188) | +407 / -0 across 6 files | 0 reviews · 0 comments |
 | 2026-12-13 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | [#4180: feat(training): validate federated checkpoint ancestry (#2835)](https://github.com/maziyarpanahi/openmed/pull/4180) | +354 / -0 across 6 files | 0 reviews · 0 comments |

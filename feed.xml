@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-13T22:02:23Z</updated>
+  <updated>2026-12-14T09:23:34Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7599: fix(train): deduplicate only qualified dataset rows</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7599</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7599"/>
+    <updated>2026-12-14T09:23:34Z</updated>
+    <summary>Merged public contribution. +13 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7592: fix(ts): substitute repeat results as literal text</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7592</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7592"/>
+    <updated>2026-12-14T09:23:13Z</updated>
+    <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7601: fix(ts): report deletion of list-only memory cache keys</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7601</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7601"/>
+    <updated>2026-12-14T09:22:00Z</updated>
+    <summary>Merged public contribution. +20 / -4 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>maziyarpanahi/openmed #4194: feat(cli): add offline private-learning self-check (#3057)</title>
     <id>https://github.com/maziyarpanahi/openmed/pull/4194</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7493"/>
     <updated>2026-12-11T17:20:36Z</updated>
     <summary>Merged public contribution. +80 / -9 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7492: fix(scheduler): preserve cron runs at the scheduled instant</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7492</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7492"/>
-    <updated>2026-12-11T17:19:46Z</updated>
-    <summary>Merged public contribution. +48 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7498: fix(bots): preserve provider retry delays at the outbox handoff</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7498</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7498"/>
-    <updated>2026-12-11T17:19:05Z</updated>
-    <summary>Merged public contribution. +36 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7491: fix(scheduler): reject invalid schedule expressions at creation</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7491</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7491"/>
-    <updated>2026-12-11T17:18:18Z</updated>
-    <summary>Merged public contribution. +30 / -8 across 2 changed files.</summary>
   </entry>
 </feed>
