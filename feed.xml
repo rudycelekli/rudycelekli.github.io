@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-14T09:54:36Z</updated>
+  <updated>2026-12-14T10:14:29Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7588: fix(train): preserve checkpoints after timeline corruption</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7588</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7588"/>
+    <updated>2026-12-14T10:14:29Z</updated>
+    <summary>Merged public contribution. +66 / -4 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7602: fix(ts): enforce the shared context token budget</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7602</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7602"/>
+    <updated>2026-12-14T10:03:45Z</updated>
+    <summary>Merged public contribution. +59 / -5 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7595: fix(train): distinguish JSON evaluation field paths</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7595</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7512"/>
     <updated>2026-12-12T08:59:06Z</updated>
     <summary>Merged public contribution. +22 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7511: fix(train): restore classifier mode after failed inference</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7511</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7511"/>
-    <updated>2026-12-12T08:58:41Z</updated>
-    <summary>Merged public contribution. +48 / -7 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7510: fix(data): measure instruction bigrams within each row</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7510</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7510"/>
-    <updated>2026-12-12T08:58:18Z</updated>
-    <summary>Merged public contribution. +15 / -4 across 2 changed files.</summary>
   </entry>
 </feed>

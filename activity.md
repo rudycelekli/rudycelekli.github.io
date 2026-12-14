@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-14 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,391**
+Records: **4,393**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7588: fix(train): preserve checkpoints after timeline corruption](https://github.com/MervinPraison/PraisonAI/pull/7588) | +66 / -4 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7602: fix(ts): enforce the shared context token budget](https://github.com/MervinPraison/PraisonAI/pull/7602) | +59 / -5 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7595: fix(train): distinguish JSON evaluation field paths](https://github.com/MervinPraison/PraisonAI/pull/7595) | +33 / -2 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7598: perf(train): stream capped local JSONL datasets](https://github.com/MervinPraison/PraisonAI/pull/7598) | +46 / -2 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7586: fix(train): reject invalid verifier scores from SFT export](https://github.com/MervinPraison/PraisonAI/pull/7586) | +35 / -6 across 2 files | 2 reviews · 3 comments |
