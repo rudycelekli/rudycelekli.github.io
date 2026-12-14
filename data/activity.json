@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "additions": 18,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-10-25T03:36:19Z",
+      "deletions": 0,
+      "merged_at": "2026-12-14T19:24:24Z",
+      "number": 104,
+      "repository": "cloudflare/security-audit-skill",
+      "repository_url": "https://github.com/cloudflare/security-audit-skill",
+      "reviews": 1,
+      "title": "fix: reject a coverage unit that excludes its own ordinary attack-class block",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/104"
+    },
+    {
+      "additions": 51,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-10-25T03:36:16Z",
+      "deletions": 3,
+      "merged_at": "2026-12-14T19:24:24Z",
+      "number": 103,
+      "repository": "cloudflare/security-audit-skill",
+      "repository_url": "https://github.com/cloudflare/security-audit-skill",
+      "reviews": 1,
+      "title": "fix: reject duplicate object keys in coverage-ledger.json",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/103"
+    },
+    {
+      "additions": 65,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-10-25T03:36:14Z",
+      "deletions": 5,
+      "merged_at": "2026-12-14T19:24:24Z",
+      "number": 102,
+      "repository": "cloudflare/security-audit-skill",
+      "repository_url": "https://github.com/cloudflare/security-audit-skill",
+      "reviews": 3,
+      "title": "fix: reject duplicate object keys in findings.json",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/102"
+    },
+    {
       "additions": 61,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -70368,7 +70416,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4396,
+  "record_count": 4399,
   "schema_version": 1,
   "updated_at_utc": "2026-12-14"
 }

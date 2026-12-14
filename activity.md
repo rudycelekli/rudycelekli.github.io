@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-14 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,396**
+Records: **4,399**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-14 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [#104: fix: reject a coverage unit that excludes its own ordinary attack-class block](https://github.com/cloudflare/security-audit-skill/pull/104) | +18 / -0 across 2 files | 1 reviews · 0 comments |
+| 2026-12-14 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [#103: fix: reject duplicate object keys in coverage-ledger.json](https://github.com/cloudflare/security-audit-skill/pull/103) | +51 / -3 across 2 files | 1 reviews · 0 comments |
+| 2026-12-14 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [#102: fix: reject duplicate object keys in findings.json](https://github.com/cloudflare/security-audit-skill/pull/102) | +65 / -5 across 2 files | 3 reviews · 0 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7593: fix(knowledge): reject partial in-memory vector batches](https://github.com/MervinPraison/PraisonAI/pull/7593) | +61 / -3 across 2 files | 2 reviews · 3 comments |
 | 2026-12-14 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1406: Exclude generated backup archives from Git and Docker inputs](https://github.com/BaaRai/ARTEX/pull/1406) | +6 / -1 across 2 files | 0 reviews · 1 comments |
 | 2026-12-14 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1405: Clarify safe handling of startup setup credentials](https://github.com/BaaRai/ARTEX/pull/1405) | +4 / -2 across 1 files | 0 reviews · 1 comments |
