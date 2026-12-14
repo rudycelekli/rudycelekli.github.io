@@ -4,10 +4,22 @@ Evidence timestamp: **2026-12-14 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,379**
+Records: **4,391**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7595: fix(train): distinguish JSON evaluation field paths](https://github.com/MervinPraison/PraisonAI/pull/7595) | +33 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7598: perf(train): stream capped local JSONL datasets](https://github.com/MervinPraison/PraisonAI/pull/7598) | +46 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7586: fix(train): reject invalid verifier scores from SFT export](https://github.com/MervinPraison/PraisonAI/pull/7586) | +35 / -6 across 2 files | 2 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7587: fix(train): reject mismatched classification output dimensions](https://github.com/MervinPraison/PraisonAI/pull/7587) | +10 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7596: fix(train): reserve explicit columns before inferring aliases](https://github.com/MervinPraison/PraisonAI/pull/7596) | +8 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7597: perf(train): reuse edit distance across CER aggregates](https://github.com/MervinPraison/PraisonAI/pull/7597) | +19 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7603: fix(train): reject repeated tags in strict GRPO format rewards](https://github.com/MervinPraison/PraisonAI/pull/7603) | +18 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7604: fix(train): restore TTS training mode after ASR evaluation errors](https://github.com/MervinPraison/PraisonAI/pull/7604) | +50 / -10 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7594: fix(ts): keep quoted CSV records intact in workflow loops](https://github.com/MervinPraison/PraisonAI/pull/7594) | +43 / -46 across 3 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7589: fix(ts): keep direct-array loop input local to each run](https://github.com/MervinPraison/PraisonAI/pull/7589) | +13 / -9 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7606: fix(ts): validate performance samples and preserve zero p95](https://github.com/MervinPraison/PraisonAI/pull/7606) | +37 / -2 across 2 files | 0 reviews · 3 comments |
+| 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7605: fix(ts): score distinct tool names in reliability evaluations](https://github.com/MervinPraison/PraisonAI/pull/7605) | +16 / -3 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7599: fix(train): deduplicate only qualified dataset rows](https://github.com/MervinPraison/PraisonAI/pull/7599) | +13 / -1 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7592: fix(ts): substitute repeat results as literal text](https://github.com/MervinPraison/PraisonAI/pull/7592) | +11 / -1 across 2 files | 0 reviews · 3 comments |
 | 2026-12-14 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7601: fix(ts): report deletion of list-only memory cache keys](https://github.com/MervinPraison/PraisonAI/pull/7601) | +20 / -4 across 2 files | 0 reviews · 3 comments |

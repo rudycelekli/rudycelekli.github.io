@@ -4,8 +4,92 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-14T09:23:34Z</updated>
+  <updated>2026-12-14T09:54:36Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>MervinPraison/PraisonAI #7595: fix(train): distinguish JSON evaluation field paths</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7595</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7595"/>
+    <updated>2026-12-14T09:54:36Z</updated>
+    <summary>Merged public contribution. +33 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7598: perf(train): stream capped local JSONL datasets</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7598</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7598"/>
+    <updated>2026-12-14T09:54:02Z</updated>
+    <summary>Merged public contribution. +46 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7586: fix(train): reject invalid verifier scores from SFT export</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7586</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7586"/>
+    <updated>2026-12-14T09:53:48Z</updated>
+    <summary>Merged public contribution. +35 / -6 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7587: fix(train): reject mismatched classification output dimensions</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7587</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7587"/>
+    <updated>2026-12-14T09:53:35Z</updated>
+    <summary>Merged public contribution. +10 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7596: fix(train): reserve explicit columns before inferring aliases</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7596</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7596"/>
+    <updated>2026-12-14T09:53:21Z</updated>
+    <summary>Merged public contribution. +8 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7597: perf(train): reuse edit distance across CER aggregates</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7597</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7597"/>
+    <updated>2026-12-14T09:53:07Z</updated>
+    <summary>Merged public contribution. +19 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7603: fix(train): reject repeated tags in strict GRPO format rewards</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7603</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7603"/>
+    <updated>2026-12-14T09:52:53Z</updated>
+    <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7604: fix(train): restore TTS training mode after ASR evaluation errors</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7604</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7604"/>
+    <updated>2026-12-14T09:52:38Z</updated>
+    <summary>Merged public contribution. +50 / -10 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7594: fix(ts): keep quoted CSV records intact in workflow loops</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7594</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7594"/>
+    <updated>2026-12-14T09:52:20Z</updated>
+    <summary>Merged public contribution. +43 / -46 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7589: fix(ts): keep direct-array loop input local to each run</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7589</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7589"/>
+    <updated>2026-12-14T09:52:01Z</updated>
+    <summary>Merged public contribution. +13 / -9 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7606: fix(ts): validate performance samples and preserve zero p95</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7606</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7606"/>
+    <updated>2026-12-14T09:51:41Z</updated>
+    <summary>Merged public contribution. +37 / -2 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7605: fix(ts): score distinct tool names in reliability evaluations</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7605</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7605"/>
+    <updated>2026-12-14T09:51:23Z</updated>
+    <summary>Merged public contribution. +16 / -3 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7599: fix(train): deduplicate only qualified dataset rows</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7599</id>
@@ -271,89 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7510"/>
     <updated>2026-12-12T08:58:18Z</updated>
     <summary>Merged public contribution. +15 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1711: fix(normalize): compare publication timestamps by UTC day</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1711</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1711"/>
-    <updated>2026-12-11T21:57:59Z</updated>
-    <summary>Merged public contribution. +105 / -25 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1701: fix(stocktwits): preserve accurate coverage across pages</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1701</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1701"/>
-    <updated>2026-12-11T21:56:18Z</updated>
-    <summary>Merged public contribution. +173 / -13 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>mvanhorn/last30days-skill #1695: fix(render): omit impossible market probabilities</title>
-    <id>https://github.com/mvanhorn/last30days-skill/pull/1695</id>
-    <link href="https://github.com/mvanhorn/last30days-skill/pull/1695"/>
-    <updated>2026-12-11T21:54:39Z</updated>
-    <summary>Merged public contribution. +99 / -29 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>NationalSecurityAgency/ghidra #9825: Require one selected transform for Edit Transform</title>
-    <id>https://github.com/NationalSecurityAgency/ghidra/pull/9825</id>
-    <link href="https://github.com/NationalSecurityAgency/ghidra/pull/9825"/>
-    <updated>2026-12-11T20:07:03Z</updated>
-    <summary>Merged public contribution. +1 / -0 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7505: fix(ts): keep shared event listeners alive when a subscriber closes</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7505</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7505"/>
-    <updated>2026-12-11T17:33:20Z</updated>
-    <summary>Merged public contribution. +173 / -19 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7504: fix(db): await AsyncDbAdapter callbacks during achat</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7504</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7504"/>
-    <updated>2026-12-11T17:30:27Z</updated>
-    <summary>Merged public contribution. +171 / -19 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7494: fix(train): keep embedding evaluation anchors out of training</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7494</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7494"/>
-    <updated>2026-12-11T17:29:45Z</updated>
-    <summary>Merged public contribution. +111 / -24 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7496: fix(train): export examples from native trial reports</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7496</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7496"/>
-    <updated>2026-12-11T17:29:08Z</updated>
-    <summary>Merged public contribution. +82 / -14 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7495: fix(train): honor retrieval trainer argument overrides</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7495</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7495"/>
-    <updated>2026-12-11T17:28:01Z</updated>
-    <summary>Merged public contribution. +68 / -4 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7500: fix(ts): preserve the previous session snapshot on failed writes</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7500</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7500"/>
-    <updated>2026-12-11T17:27:11Z</updated>
-    <summary>Merged public contribution. +154 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7502: fix(train): compare JSON output types in exact-match evaluations</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7502</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7502"/>
-    <updated>2026-12-11T17:25:30Z</updated>
-    <summary>Merged public contribution. +24 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7493: fix(planning): recover from malformed structured plan steps</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7493</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7493"/>
-    <updated>2026-12-11T17:20:36Z</updated>
-    <summary>Merged public contribution. +80 / -9 across 2 changed files.</summary>
   </entry>
 </feed>
