@@ -4,8 +4,43 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T18:29:34Z</updated>
+  <updated>2026-12-15T20:29:41Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>konic-labs/kubic #59: fix(cost): include requests before context changes</title>
+    <id>https://github.com/konic-labs/kubic/pull/59</id>
+    <link href="https://github.com/konic-labs/kubic/pull/59"/>
+    <updated>2026-12-15T20:29:41Z</updated>
+    <summary>Merged public contribution. +66 / -2 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1509: fix(web): name the rows-per-page selector for assistive technology</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1509</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1509"/>
+    <updated>2026-12-15T20:07:29Z</updated>
+    <summary>Merged public contribution. +30 / -2 across 9 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1510: fix(verify): check Go files before staging</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1510</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1510"/>
+    <updated>2026-12-15T20:07:04Z</updated>
+    <summary>Merged public contribution. +34 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1508: fix(archivestore): preserve configured S3 prefixes in archive locations</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1508</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1508"/>
+    <updated>2026-12-15T20:06:55Z</updated>
+    <summary>Merged public contribution. +33 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>BaaRai/ARTEX #1507: fix(web): deduplicate persisted logs after live replay</title>
+    <id>https://github.com/BaaRai/ARTEX/pull/1507</id>
+    <link href="https://github.com/BaaRai/ARTEX/pull/1507"/>
+    <updated>2026-12-15T20:06:49Z</updated>
+    <summary>Merged public contribution. +38 / -13 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>konic-labs/kubic #58: fix(cost): exclude copied requests from fork usage</title>
     <id>https://github.com/konic-labs/kubic/pull/58</id>
@@ -320,40 +355,5 @@
     <link href="https://github.com/maziyarpanahi/openmed/pull/4177"/>
     <updated>2026-12-13T22:02:23Z</updated>
     <summary>Merged public contribution. +530 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4174: feat: verify signed offline federation round and return transfers</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4174</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4174"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +747 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4166: feat: validate version-bound federation charters</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4166</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4166"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +594 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4163: feat: preflight secure-aggregation planning counts</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4163</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4163"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +363 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4162: feat: add deterministic synthetic federation metadata fixtures</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4162</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4162"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +324 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>google-deepmind/concordia #450: Format entity names in PuppetAct model fallback questions</title>
-    <id>https://github.com/google-deepmind/concordia/pull/450</id>
-    <link href="https://github.com/google-deepmind/concordia/pull/450"/>
-    <updated>2026-12-13T15:54:58Z</updated>
-    <summary>Merged public contribution. +115 / -3 across 2 changed files.</summary>
   </entry>
 </feed>

@@ -4,10 +4,15 @@ Evidence timestamp: **2026-12-15 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,417**
+Records: **4,422**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#59: fix(cost): include requests before context changes](https://github.com/konic-labs/kubic/pull/59) | +66 / -2 across 3 files | 2 reviews · 0 comments |
+| 2026-12-15 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1509: fix(web): name the rows-per-page selector for assistive technology](https://github.com/BaaRai/ARTEX/pull/1509) | +30 / -2 across 9 files | 0 reviews · 1 comments |
+| 2026-12-15 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1510: fix(verify): check Go files before staging](https://github.com/BaaRai/ARTEX/pull/1510) | +34 / -5 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1508: fix(archivestore): preserve configured S3 prefixes in archive locations](https://github.com/BaaRai/ARTEX/pull/1508) | +33 / -1 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1507: fix(web): deduplicate persisted logs after live replay](https://github.com/BaaRai/ARTEX/pull/1507) | +38 / -13 across 2 files | 0 reviews · 1 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#58: fix(cost): exclude copied requests from fork usage](https://github.com/konic-labs/kubic/pull/58) | +169 / -7 across 6 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#57: fix(cli): reject integers beyond the exact numeric range](https://github.com/konic-labs/kubic/pull/57) | +33 / -6 across 7 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#56: fix(journal): clip JSON diffs on UTF-8 character boundaries](https://github.com/konic-labs/kubic/pull/56) | +26 / -13 across 3 files | 2 reviews · 0 comments |
