@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 62,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 6,
+      "comments": 0,
+      "commits": 3,
+      "created_at": "2026-12-15T01:48:10Z",
+      "deletions": 15,
+      "merged_at": "2026-12-15T22:48:39Z",
+      "number": 64,
+      "repository": "konic-labs/kubic",
+      "repository_url": "https://github.com/konic-labs/kubic",
+      "reviews": 2,
+      "title": "fix(git): keep newest commits when clipping log output",
+      "url": "https://github.com/konic-labs/kubic/pull/64"
+    },
+    {
+      "additions": 23,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 0,
+      "commits": 2,
+      "created_at": "2026-12-15T01:48:10Z",
+      "deletions": 21,
+      "merged_at": "2026-12-15T22:33:03Z",
+      "number": 63,
+      "repository": "konic-labs/kubic",
+      "repository_url": "https://github.com/konic-labs/kubic",
+      "reviews": 2,
+      "title": "fix(sessions): keep attach JSON output machine-readable",
+      "url": "https://github.com/konic-labs/kubic/pull/63"
+    },
+    {
       "additions": 45,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -70800,7 +70832,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4423,
+  "record_count": 4425,
   "schema_version": 1,
   "updated_at_utc": "2026-12-15"
 }

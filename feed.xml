@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T21:56:36Z</updated>
+  <updated>2026-12-15T22:48:39Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>konic-labs/kubic #64: fix(git): keep newest commits when clipping log output</title>
+    <id>https://github.com/konic-labs/kubic/pull/64</id>
+    <link href="https://github.com/konic-labs/kubic/pull/64"/>
+    <updated>2026-12-15T22:48:39Z</updated>
+    <summary>Merged public contribution. +62 / -15 across 6 changed files.</summary>
+  </entry>
+  <entry>
+    <title>konic-labs/kubic #63: fix(sessions): keep attach JSON output machine-readable</title>
+    <id>https://github.com/konic-labs/kubic/pull/63</id>
+    <link href="https://github.com/konic-labs/kubic/pull/63"/>
+    <updated>2026-12-15T22:33:03Z</updated>
+    <summary>Merged public contribution. +23 / -21 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>konic-labs/kubic #61: fix(audit): reject ambiguous and impossible time filters</title>
     <id>https://github.com/konic-labs/kubic/pull/61</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/maziyarpanahi/openmed/pull/4194"/>
     <updated>2026-12-13T22:02:23Z</updated>
     <summary>Merged public contribution. +723 / -0 across 8 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4188: feat: simulate reproducible non-IID synthetic institution partitions</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4188</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4188"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +407 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4180: feat(training): validate federated checkpoint ancestry (#2835)</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4180</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4180"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +354 / -0 across 6 changed files.</summary>
   </entry>
 </feed>
