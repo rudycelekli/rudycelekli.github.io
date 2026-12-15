@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-15 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,401**
+Records: **4,402**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-15 | [antchfx/xpath](https://github.com/antchfx/xpath) | [#182: Use document order for scalar arguments selected on reverse axes](https://github.com/antchfx/xpath/pull/182) | +107 / -13 across 3 files | 0 reviews · 1 comments |
 | 2026-12-15 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7600: fix(train): preserve single JSON records with a data field](https://github.com/MervinPraison/PraisonAI/pull/7600) | +44 / -4 across 2 files | 1 reviews · 3 comments |
 | 2026-12-14 | [openai/codex-security](https://github.com/openai/codex-security) | [#2620: fix(workbench): identify inventory read errors during budget recovery](https://github.com/openai/codex-security/pull/2620) | +37 / -32 across 2 files | 1 reviews · 11 comments |
 | 2026-12-14 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [#104: fix: reject a coverage unit that excludes its own ordinary attack-class block](https://github.com/cloudflare/security-audit-skill/pull/104) | +18 / -0 across 2 files | 1 reviews · 0 comments |

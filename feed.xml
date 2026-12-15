@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T09:17:37Z</updated>
+  <updated>2026-12-15T13:01:39Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>antchfx/xpath #182: Use document order for scalar arguments selected on reverse axes</title>
+    <id>https://github.com/antchfx/xpath/pull/182</id>
+    <link href="https://github.com/antchfx/xpath/pull/182"/>
+    <updated>2026-12-15T13:01:39Z</updated>
+    <summary>Merged public contribution. +107 / -13 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>MervinPraison/PraisonAI #7600: fix(train): preserve single JSON records with a data field</title>
     <id>https://github.com/MervinPraison/PraisonAI/pull/7600</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7529"/>
     <updated>2026-12-12T09:01:52Z</updated>
     <summary>Merged public contribution. +62 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7527: fix(workflows): evaluate expressions in YAML repeat conditions</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7527</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7527"/>
-    <updated>2026-12-12T09:01:29Z</updated>
-    <summary>Merged public contribution. +45 / -0 across 2 changed files.</summary>
   </entry>
 </feed>
