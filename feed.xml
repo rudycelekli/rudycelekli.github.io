@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T20:29:41Z</updated>
+  <updated>2026-12-15T21:56:36Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>konic-labs/kubic #61: fix(audit): reject ambiguous and impossible time filters</title>
+    <id>https://github.com/konic-labs/kubic/pull/61</id>
+    <link href="https://github.com/konic-labs/kubic/pull/61"/>
+    <updated>2026-12-15T21:56:36Z</updated>
+    <summary>Merged public contribution. +45 / -5 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>konic-labs/kubic #59: fix(cost): include requests before context changes</title>
     <id>https://github.com/konic-labs/kubic/pull/59</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/maziyarpanahi/openmed/pull/4180"/>
     <updated>2026-12-13T22:02:23Z</updated>
     <summary>Merged public contribution. +354 / -0 across 6 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4177: feat: add transparent federated site weighting</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4177</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4177"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +530 / -0 across 6 changed files.</summary>
   </entry>
 </feed>

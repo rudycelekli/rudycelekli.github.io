@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 45,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 0,
+      "commits": 2,
+      "created_at": "2026-12-15T00:33:12Z",
+      "deletions": 5,
+      "merged_at": "2026-12-15T21:56:36Z",
+      "number": 61,
+      "repository": "konic-labs/kubic",
+      "repository_url": "https://github.com/konic-labs/kubic",
+      "reviews": 2,
+      "title": "fix(audit): reject ambiguous and impossible time filters",
+      "url": "https://github.com/konic-labs/kubic/pull/61"
+    },
+    {
       "additions": 66,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -70784,7 +70800,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4422,
+  "record_count": 4423,
   "schema_version": 1,
   "updated_at_utc": "2026-12-15"
 }
