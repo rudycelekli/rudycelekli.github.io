@@ -4,10 +4,21 @@ Evidence timestamp: **2026-12-15 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,402**
+Records: **4,413**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#876: fix: keep optional worker launch errors out of foreground commands](https://github.com/trailhq/Trail-Code/pull/876) | +74 / -23 across 5 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#892: Upgrade Bun-global Trail installations in place](https://github.com/trailhq/Trail-Code/pull/892) | +208 / -25 across 3 files | 0 reviews · 2 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#879: fix(cursor): return orientation for installed session-start hooks](https://github.com/trailhq/Trail-Code/pull/879) | +53 / -0 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#880: fix(init): preserve Unicode in Claude subprocess output](https://github.com/trailhq/Trail-Code/pull/880) | +45 / -4 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#888: Preserve literal Git paths in learning touches](https://github.com/trailhq/Trail-Code/pull/888) | +59 / -11 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#875: fix(opencode): refresh only existing MCP registrations](https://github.com/trailhq/Trail-Code/pull/875) | +63 / -7 across 5 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#874: fix(codex): replace quoted MCP server table headers](https://github.com/trailhq/Trail-Code/pull/874) | +56 / -14 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#886: fix(graph): keep one markdown card per source file](https://github.com/trailhq/Trail-Code/pull/886) | +57 / -4 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#883: fix(ask): preserve single CJK words and whole-character bigrams](https://github.com/trailhq/Trail-Code/pull/883) | +51 / -16 across 2 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#885: feat(graph): index MQL5 sources with the C++ grammar](https://github.com/trailhq/Trail-Code/pull/885) | +18 / -1 across 3 files | 0 reviews · 1 comments |
+| 2026-12-15 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | [#881: fix(graph): release the first-map lock when launch fails](https://github.com/trailhq/Trail-Code/pull/881) | +41 / -5 across 2 files | 0 reviews · 1 comments |
 | 2026-12-15 | [antchfx/xpath](https://github.com/antchfx/xpath) | [#182: Use document order for scalar arguments selected on reverse axes](https://github.com/antchfx/xpath/pull/182) | +107 / -13 across 3 files | 0 reviews · 1 comments |
 | 2026-12-15 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#7600: fix(train): preserve single JSON records with a data field](https://github.com/MervinPraison/PraisonAI/pull/7600) | +44 / -4 across 2 files | 1 reviews · 3 comments |
 | 2026-12-14 | [openai/codex-security](https://github.com/openai/codex-security) | [#2620: fix(workbench): identify inventory read errors during budget recovery](https://github.com/openai/codex-security/pull/2620) | +37 / -32 across 2 files | 1 reviews · 11 comments |

@@ -4,8 +4,85 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T13:01:39Z</updated>
+  <updated>2026-12-15T13:44:20Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>trailhq/Trail-Code #876: fix: keep optional worker launch errors out of foreground commands</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/876</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/876"/>
+    <updated>2026-12-15T13:44:20Z</updated>
+    <summary>Merged public contribution. +74 / -23 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #892: Upgrade Bun-global Trail installations in place</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/892</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/892"/>
+    <updated>2026-12-15T13:42:35Z</updated>
+    <summary>Merged public contribution. +208 / -25 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #879: fix(cursor): return orientation for installed session-start hooks</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/879</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/879"/>
+    <updated>2026-12-15T13:42:26Z</updated>
+    <summary>Merged public contribution. +53 / -0 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #880: fix(init): preserve Unicode in Claude subprocess output</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/880</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/880"/>
+    <updated>2026-12-15T13:40:30Z</updated>
+    <summary>Merged public contribution. +45 / -4 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #888: Preserve literal Git paths in learning touches</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/888</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/888"/>
+    <updated>2026-12-15T13:39:53Z</updated>
+    <summary>Merged public contribution. +59 / -11 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #875: fix(opencode): refresh only existing MCP registrations</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/875</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/875"/>
+    <updated>2026-12-15T13:39:36Z</updated>
+    <summary>Merged public contribution. +63 / -7 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #874: fix(codex): replace quoted MCP server table headers</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/874</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/874"/>
+    <updated>2026-12-15T13:39:27Z</updated>
+    <summary>Merged public contribution. +56 / -14 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #886: fix(graph): keep one markdown card per source file</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/886</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/886"/>
+    <updated>2026-12-15T13:37:13Z</updated>
+    <summary>Merged public contribution. +57 / -4 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #883: fix(ask): preserve single CJK words and whole-character bigrams</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/883</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/883"/>
+    <updated>2026-12-15T13:37:05Z</updated>
+    <summary>Merged public contribution. +51 / -16 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #885: feat(graph): index MQL5 sources with the C++ grammar</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/885</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/885"/>
+    <updated>2026-12-15T13:36:11Z</updated>
+    <summary>Merged public contribution. +18 / -1 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>trailhq/Trail-Code #881: fix(graph): release the first-map lock when launch fails</title>
+    <id>https://github.com/trailhq/Trail-Code/pull/881</id>
+    <link href="https://github.com/trailhq/Trail-Code/pull/881"/>
+    <updated>2026-12-15T13:34:19Z</updated>
+    <summary>Merged public contribution. +41 / -5 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>antchfx/xpath #182: Use document order for scalar arguments selected on reverse axes</title>
     <id>https://github.com/antchfx/xpath/pull/182</id>
@@ -278,82 +355,5 @@
     <link href="https://github.com/BaaRai/ARTEX/pull/1357"/>
     <updated>2026-12-13T12:43:28Z</updated>
     <summary>Merged public contribution. +67 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1358: fix(report): honor standalone triage status over stale node snapshots</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1358</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1358"/>
-    <updated>2026-12-13T12:43:25Z</updated>
-    <summary>Merged public contribution. +62 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1354: fix(build): keep packaged binary names compatible with launchers</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1354</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1354"/>
-    <updated>2026-12-13T12:43:21Z</updated>
-    <summary>Merged public contribution. +87 / -4 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7519: fix(gateway): discard health results for changed channels</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7519</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7519"/>
-    <updated>2026-12-12T17:05:44Z</updated>
-    <summary>Merged public contribution. +87 / -4 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7528: fix(agents): apply configured context management during achat</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7528</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7528"/>
-    <updated>2026-12-12T17:04:50Z</updated>
-    <summary>Merged public contribution. +110 / -6 across 4 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7513: fix(agents): send ephemeral attachments through async chat</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7513</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7513"/>
-    <updated>2026-12-12T16:57:19Z</updated>
-    <summary>Merged public contribution. +91 / -11 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7516: fix(gateway): close stale Redis handles before reconnecting</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7516</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7516"/>
-    <updated>2026-12-12T16:56:39Z</updated>
-    <summary>Merged public contribution. +53 / -19 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7526: fix(workflows): give unnamed workflow tasks distinct routing names</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7526</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7526"/>
-    <updated>2026-12-12T16:54:05Z</updated>
-    <summary>Merged public contribution. +55 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7514: fix(train): reject non-finite JSON in evaluation</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7514</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7514"/>
-    <updated>2026-12-12T15:43:39Z</updated>
-    <summary>Merged public contribution. +52 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7515: fix(knowledge): accept NumPy embeddings from Chroma</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7515</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7515"/>
-    <updated>2026-12-12T15:28:41Z</updated>
-    <summary>Merged public contribution. +33 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7517: fix(gateway): keep the replacement long-poll queue registered</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7517</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7517"/>
-    <updated>2026-12-12T15:25:13Z</updated>
-    <summary>Merged public contribution. +13 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7529: fix(hooks): report async tool errors and elapsed time</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7529</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7529"/>
-    <updated>2026-12-12T09:01:52Z</updated>
-    <summary>Merged public contribution. +62 / -0 across 2 changed files.</summary>
   </entry>
 </feed>
