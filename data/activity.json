@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 169,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 6,
+      "comments": 0,
+      "commits": 2,
+      "created_at": "2026-12-15T00:32:54Z",
+      "deletions": 7,
+      "merged_at": "2026-12-15T18:29:34Z",
+      "number": 58,
+      "repository": "konic-labs/kubic",
+      "repository_url": "https://github.com/konic-labs/kubic",
+      "reviews": 2,
+      "title": "fix(cost): exclude copied requests from fork usage",
+      "url": "https://github.com/konic-labs/kubic/pull/58"
+    },
+    {
       "additions": 33,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 7,
@@ -70688,7 +70704,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4416,
+  "record_count": 4417,
   "schema_version": 1,
   "updated_at_utc": "2026-12-15"
 }
