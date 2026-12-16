@@ -4,10 +4,30 @@ Evidence timestamp: **2026-12-16 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,427**
+Records: **4,447**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2482: fix(node): read package engines from UTF-8 BOM manifests](https://github.com/erkamyaman/rust-anything/pull/2482) | +37 / -5 across 2 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2481: fix(cases): keep escaped object keys out of marker counts](https://github.com/erkamyaman/rust-anything/pull/2481) | +18 / -0 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2480: Show cache sizes using terabytes and larger units](https://github.com/erkamyaman/rust-anything/pull/2480) | +8 / -1 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2473: fix(cache): measure cache directories reached through symlinks](https://github.com/erkamyaman/rust-anything/pull/2473) | +26 / -1 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2472: fix(cache): keep dry runs measurement-only in text and JSON](https://github.com/erkamyaman/rust-anything/pull/2472) | +22 / -9 across 3 files | 2 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2471: fix(audit): read UTF-8 BOM before the first audit record](https://github.com/erkamyaman/rust-anything/pull/2471) | +23 / -0 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2470: fix(report): keep whole-app entry paths inside their Markdown cells](https://github.com/erkamyaman/rust-anything/pull/2470) | +45 / -2 across 1 files | 2 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2469: fix(bench): reject comparisons with nonpositive original timings](https://github.com/erkamyaman/rust-anything/pull/2469) | +21 / -1 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2468: fix(go): keep loose files separate from nested modules](https://github.com/erkamyaman/rust-anything/pull/2468) | +44 / -4 across 1 files | 2 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2467: fix(python): follow quoted requirements file includes](https://github.com/erkamyaman/rust-anything/pull/2467) | +74 / -4 across 1 files | 5 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2466: fix(ruby): read gemspec dependencies from actual calls](https://github.com/erkamyaman/rust-anything/pull/2466) | +66 / -11 across 1 files | 2 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2465: fix(python): omit bare archive files from registry dependencies](https://github.com/erkamyaman/rust-anything/pull/2465) | +62 / -0 across 1 files | 5 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2464: fix(python): read indented setup.cfg dependency options](https://github.com/erkamyaman/rust-anything/pull/2464) | +34 / -19 across 1 files | 5 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2463: fix(analyze): respect Node fallbacks in .tool-versions](https://github.com/erkamyaman/rust-anything/pull/2463) | +112 / -19 across 1 files | 6 reviews · 5 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2462: fix(java): keep standalone sources out of nested build modules](https://github.com/erkamyaman/rust-anything/pull/2462) | +94 / -6 across 1 files | 4 reviews · 4 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2461: fix(js): resolve aliases declared in jsconfig.json](https://github.com/erkamyaman/rust-anything/pull/2461) | +76 / -11 across 1 files | 8 reviews · 5 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2460: fix(java): recognize Gradle compile-only dependency scopes](https://github.com/erkamyaman/rust-anything/pull/2460) | +14 / -1 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2459: fix(analyze): reject Node versions with extra components](https://github.com/erkamyaman/rust-anything/pull/2459) | +13 / -4 across 1 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2458: fix(gate): accept a UTF-8 BOM in saved JUnit input](https://github.com/erkamyaman/rust-anything/pull/2458) | +11 / -1 across 2 files | 0 reviews · 3 comments |
+| 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2483: fix(coverage): avoid argument advice for nullary exports](https://github.com/erkamyaman/rust-anything/pull/2483) | +18 / -1 across 2 files | 0 reviews · 4 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#62: fix(tui): keep drafts on the new side of session switches](https://github.com/konic-labs/kubic/pull/62) | +244 / -7 across 7 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#60: fix(journal): count physical lines in text diffs](https://github.com/konic-labs/kubic/pull/60) | +82 / -32 across 6 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#64: fix(git): keep newest commits when clipping log output](https://github.com/konic-labs/kubic/pull/64) | +62 / -15 across 6 files | 2 reviews · 0 comments |

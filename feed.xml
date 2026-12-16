@@ -4,8 +4,148 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T23:41:53Z</updated>
+  <updated>2026-12-16T13:02:51Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>erkamyaman/rust-anything #2482: fix(node): read package engines from UTF-8 BOM manifests</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2482</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2482"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +37 / -5 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2481: fix(cases): keep escaped object keys out of marker counts</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2481</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2481"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +18 / -0 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2480: Show cache sizes using terabytes and larger units</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2480</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2480"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +8 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2473: fix(cache): measure cache directories reached through symlinks</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2473</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2473"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +26 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2472: fix(cache): keep dry runs measurement-only in text and JSON</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2472</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2472"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +22 / -9 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2471: fix(audit): read UTF-8 BOM before the first audit record</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2471</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2471"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +23 / -0 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2470: fix(report): keep whole-app entry paths inside their Markdown cells</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2470</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2470"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +45 / -2 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2469: fix(bench): reject comparisons with nonpositive original timings</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2469</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2469"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +21 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2468: fix(go): keep loose files separate from nested modules</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2468</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2468"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +44 / -4 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2467: fix(python): follow quoted requirements file includes</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2467</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2467"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +74 / -4 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2466: fix(ruby): read gemspec dependencies from actual calls</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2466</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2466"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +66 / -11 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2465: fix(python): omit bare archive files from registry dependencies</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2465</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2465"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +62 / -0 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2464: fix(python): read indented setup.cfg dependency options</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2464</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2464"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +34 / -19 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2463: fix(analyze): respect Node fallbacks in .tool-versions</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2463</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2463"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +112 / -19 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2462: fix(java): keep standalone sources out of nested build modules</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2462</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2462"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +94 / -6 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2461: fix(js): resolve aliases declared in jsconfig.json</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2461</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2461"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +76 / -11 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2460: fix(java): recognize Gradle compile-only dependency scopes</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2460</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2460"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +14 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2459: fix(analyze): reject Node versions with extra components</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2459</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2459"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +13 / -4 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2458: fix(gate): accept a UTF-8 BOM in saved JUnit input</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2458</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2458"/>
+    <updated>2026-12-16T13:02:51Z</updated>
+    <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/rust-anything #2483: fix(coverage): avoid argument advice for nullary exports</title>
+    <id>https://github.com/erkamyaman/rust-anything/pull/2483</id>
+    <link href="https://github.com/erkamyaman/rust-anything/pull/2483"/>
+    <updated>2026-12-16T13:02:50Z</updated>
+    <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>konic-labs/kubic #62: fix(tui): keep drafts on the new side of session switches</title>
     <id>https://github.com/konic-labs/kubic/pull/62</id>
@@ -215,145 +355,5 @@
     <link href="https://github.com/cloudflare/security-audit-skill/pull/103"/>
     <updated>2026-12-14T19:24:24Z</updated>
     <summary>Merged public contribution. +51 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>cloudflare/security-audit-skill #102: fix: reject duplicate object keys in findings.json</title>
-    <id>https://github.com/cloudflare/security-audit-skill/pull/102</id>
-    <link href="https://github.com/cloudflare/security-audit-skill/pull/102"/>
-    <updated>2026-12-14T19:24:24Z</updated>
-    <summary>Merged public contribution. +65 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7593: fix(knowledge): reject partial in-memory vector batches</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7593</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7593"/>
-    <updated>2026-12-14T17:18:28Z</updated>
-    <summary>Merged public contribution. +61 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1406: Exclude generated backup archives from Git and Docker inputs</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1406</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1406"/>
-    <updated>2026-12-14T13:02:46Z</updated>
-    <summary>Merged public contribution. +6 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1405: Clarify safe handling of startup setup credentials</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1405</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1405"/>
-    <updated>2026-12-14T13:02:42Z</updated>
-    <summary>Merged public contribution. +4 / -2 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7588: fix(train): preserve checkpoints after timeline corruption</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7588</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7588"/>
-    <updated>2026-12-14T10:14:29Z</updated>
-    <summary>Merged public contribution. +66 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7602: fix(ts): enforce the shared context token budget</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7602</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7602"/>
-    <updated>2026-12-14T10:03:45Z</updated>
-    <summary>Merged public contribution. +59 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7595: fix(train): distinguish JSON evaluation field paths</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7595</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7595"/>
-    <updated>2026-12-14T09:54:36Z</updated>
-    <summary>Merged public contribution. +33 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7598: perf(train): stream capped local JSONL datasets</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7598</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7598"/>
-    <updated>2026-12-14T09:54:02Z</updated>
-    <summary>Merged public contribution. +46 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7586: fix(train): reject invalid verifier scores from SFT export</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7586</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7586"/>
-    <updated>2026-12-14T09:53:48Z</updated>
-    <summary>Merged public contribution. +35 / -6 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7587: fix(train): reject mismatched classification output dimensions</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7587</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7587"/>
-    <updated>2026-12-14T09:53:35Z</updated>
-    <summary>Merged public contribution. +10 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7596: fix(train): reserve explicit columns before inferring aliases</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7596</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7596"/>
-    <updated>2026-12-14T09:53:21Z</updated>
-    <summary>Merged public contribution. +8 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7597: perf(train): reuse edit distance across CER aggregates</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7597</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7597"/>
-    <updated>2026-12-14T09:53:07Z</updated>
-    <summary>Merged public contribution. +19 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7603: fix(train): reject repeated tags in strict GRPO format rewards</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7603</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7603"/>
-    <updated>2026-12-14T09:52:53Z</updated>
-    <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7604: fix(train): restore TTS training mode after ASR evaluation errors</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7604</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7604"/>
-    <updated>2026-12-14T09:52:38Z</updated>
-    <summary>Merged public contribution. +50 / -10 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7594: fix(ts): keep quoted CSV records intact in workflow loops</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7594</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7594"/>
-    <updated>2026-12-14T09:52:20Z</updated>
-    <summary>Merged public contribution. +43 / -46 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7589: fix(ts): keep direct-array loop input local to each run</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7589</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7589"/>
-    <updated>2026-12-14T09:52:01Z</updated>
-    <summary>Merged public contribution. +13 / -9 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7606: fix(ts): validate performance samples and preserve zero p95</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7606</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7606"/>
-    <updated>2026-12-14T09:51:41Z</updated>
-    <summary>Merged public contribution. +37 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7605: fix(ts): score distinct tool names in reliability evaluations</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7605</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7605"/>
-    <updated>2026-12-14T09:51:23Z</updated>
-    <summary>Merged public contribution. +16 / -3 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7599: fix(train): deduplicate only qualified dataset rows</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7599</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7599"/>
-    <updated>2026-12-14T09:23:34Z</updated>
-    <summary>Merged public contribution. +13 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7592: fix(ts): substitute repeat results as literal text</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7592</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7592"/>
-    <updated>2026-12-14T09:23:13Z</updated>
-    <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
   </entry>
 </feed>
