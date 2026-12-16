@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-16 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,451**
+Records: **4,452**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-16 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | [#1359: fix(report): preserve matching code fences when truncating details](https://github.com/BaaRai/ARTEX/pull/1359) | +98 / -12 across 3 files | 1 reviews · 1 comments |
 | 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#951: fix(captions): show duplicate results from one update only once](https://github.com/danieldaeschle/rusty-teams/pull/951) | +37 / -1 across 1 files | 0 reviews · 1 comments |
 | 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#953: fix(files): keep channel subfolders linked to their drive](https://github.com/danieldaeschle/rusty-teams/pull/953) | +30 / -8 across 1 files | 0 reviews · 0 comments |
 | 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#948: docs(macos): explain how to open Firefox during a Teams session](https://github.com/danieldaeschle/rusty-teams/pull/948) | +1 / -0 across 1 files | 0 reviews · 1 comments |
