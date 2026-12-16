@@ -117,7 +117,7 @@
       "description": "Canonical research profile for Rudy Mizrahi Celekli: verifiable AI agents, evaluator robustness, and open-source evidence.",
       "full_name": "rudycelekli/rudycelekli.github.io",
       "language": "HTML",
-      "last_pushed_at": "2026-12-16T08:19:15Z",
+      "last_pushed_at": "2026-12-16T08:39:29Z",
       "latest_release": null,
       "name": "rudycelekli.github.io",
       "repository_forks": 0,
@@ -205,7 +205,7 @@
       "url": "https://github.com/rudycelekli/lifeweave"
     },
     {
-      "attributed_commits": 90,
+      "attributed_commits": 94,
       "description": "Gradia Labs \u00b7 CPU inference for small machines. Run Qwen3 locally, explore live browser inference and reproduce sparse reads on Amazon Ergo.",
       "full_name": "rudycelekli/pagemoe",
       "language": "Python",
@@ -553,7 +553,7 @@
     "accepted_deletions": 179909,
     "accepted_line_changes": 902706,
     "attributed_commits": 5496,
-    "combined_repository_stars": 6281882,
+    "combined_repository_stars": 6282481,
     "merged_pull_request_records": 4427,
     "merged_pull_requests": 4427,
     "owned_public_repositories": 37,
@@ -576,7 +576,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 10789,
-      "repository_stars": 123063,
+      "repository_stars": 123064,
       "url": "https://github.com/thedotmack/claude-mem",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -615,8 +615,8 @@
       "name": "MoneyPrinterTurbo",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/harry0703/MoneyPrinterTurbo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 24116,
-      "repository_stars": 149331,
+      "repository_forks": 24118,
+      "repository_stars": 149336,
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -655,8 +655,8 @@
       "name": "marketingskills",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/coreyhaines31/marketingskills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 9950,
-      "repository_stars": 66617,
+      "repository_forks": 9951,
+      "repository_stars": 66621,
       "url": "https://github.com/coreyhaines31/marketingskills",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -675,8 +675,8 @@
       "name": "agency-agents",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/msitarzewski/agency-agents/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 28820,
-      "repository_stars": 176253,
+      "repository_forks": 28822,
+      "repository_stars": 176263,
       "url": "https://github.com/msitarzewski/agency-agents",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -716,7 +716,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/JustVugg/colibri/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 6899,
-      "repository_stars": 56684,
+      "repository_stars": 56688,
       "url": "https://github.com/JustVugg/colibri",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -815,8 +815,8 @@
       "name": "rea",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 120125,
-      "repository_stars": 501029,
+      "repository_forks": 120128,
+      "repository_stars": 501059,
       "url": "https://github.com/morluto/rea",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -895,8 +895,8 @@
       "name": "OpenSandbox",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 1840,
-      "repository_stars": 18467,
+      "repository_forks": 1841,
+      "repository_stars": 18468,
       "url": "https://github.com/opensandbox-group/OpenSandbox",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -936,7 +936,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/elementalsouls/Claude-BugHunter/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 3621,
-      "repository_stars": 38813,
+      "repository_stars": 38817,
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -975,8 +975,8 @@
       "name": "PraisonAI",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 1891,
-      "repository_stars": 10509,
+      "repository_forks": 1892,
+      "repository_stars": 10511,
       "url": "https://github.com/MervinPraison/PraisonAI",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -995,8 +995,8 @@
       "name": "ai-job-search",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/ai-job-search-dev/ai-job-search/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 24047,
-      "repository_stars": 76236,
+      "repository_forks": 24048,
+      "repository_stars": 76238,
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1015,8 +1015,8 @@
       "name": "DeepTutor",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 8178,
-      "repository_stars": 67743,
+      "repository_forks": 8179,
+      "repository_stars": 67746,
       "url": "https://github.com/HKUDS/DeepTutor",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1036,7 +1036,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 13849,
-      "repository_stars": 69448,
+      "repository_stars": 69449,
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1156,7 +1156,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/deeplethe/utopia/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1209,
-      "repository_stars": 8120,
+      "repository_stars": 8121,
       "url": "https://github.com/deeplethe/utopia",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1196,7 +1196,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/addyosmani/agent-skills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 13046,
-      "repository_stars": 125134,
+      "repository_stars": 125144,
       "url": "https://github.com/addyosmani/agent-skills",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1216,7 +1216,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1437,
-      "repository_stars": 16966,
+      "repository_stars": 16970,
       "url": "https://github.com/erkamyaman/rust-anything",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1236,7 +1236,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/wheresryan22/anatomy/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2727,
-      "repository_stars": 31608,
+      "repository_stars": 31609,
       "url": "https://github.com/wheresryan22/anatomy",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1256,7 +1256,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/backnotprop/plannotator/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1413,
-      "repository_stars": 17445,
+      "repository_stars": 17447,
       "url": "https://github.com/backnotprop/plannotator",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1356,7 +1356,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/HelixDB/helix-foundry/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 363,
-      "repository_stars": 2681,
+      "repository_stars": 2682,
       "url": "https://github.com/HelixDB/helix-foundry",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1395,8 +1395,8 @@
       "name": "phonebox",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/ersinkoc/phonebox/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 1687,
-      "repository_stars": 17034,
+      "repository_forks": 1688,
+      "repository_stars": 17042,
       "url": "https://github.com/ersinkoc/phonebox",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1455,7 +1455,7 @@
       "name": "ghidra",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/NationalSecurityAgency/ghidra/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 11838,
+      "repository_forks": 11839,
       "repository_stars": 103168,
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "verification_label": "GitHub-listed contributor",
@@ -1475,8 +1475,8 @@
       "name": "last30days-skill",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 7699,
-      "repository_stars": 84891,
+      "repository_forks": 7701,
+      "repository_stars": 84898,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1496,7 +1496,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/cathrynlavery/diagram-design/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 5689,
-      "repository_stars": 82398,
+      "repository_stars": 82402,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1535,8 +1535,8 @@
       "name": "OpenMontage",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/OpenMontageInc/OpenMontage/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 12143,
-      "repository_stars": 88825,
+      "repository_forks": 12145,
+      "repository_stars": 88835,
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1596,7 +1596,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/hindsightai/hindsight/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 9152,
-      "repository_stars": 73835,
+      "repository_stars": 73843,
       "url": "https://github.com/hindsightai/hindsight",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1616,7 +1616,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/headroomlabs-ai/headroom/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 6511,
-      "repository_stars": 82150,
+      "repository_stars": 82151,
       "url": "https://github.com/headroomlabs-ai/headroom",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1676,7 +1676,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/nvdriver/nvdriver/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1116,
-      "repository_stars": 8897,
+      "repository_stars": 8902,
       "url": "https://github.com/nvdriver/nvdriver",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1755,8 +1755,8 @@
       "name": "app-store-compliance",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/mjmirza/app-store-compliance/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 886,
-      "repository_stars": 11971,
+      "repository_forks": 887,
+      "repository_stars": 11972,
       "url": "https://github.com/mjmirza/app-store-compliance",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1776,7 +1776,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/The-PR-Agent/pr-agent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2305,
-      "repository_stars": 17083,
+      "repository_stars": 17085,
       "url": "https://github.com/The-PR-Agent/pr-agent",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1815,8 +1815,8 @@
       "name": "claude-seo",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 4652,
-      "repository_stars": 35985,
+      "repository_forks": 4653,
+      "repository_stars": 35987,
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1955,8 +1955,8 @@
       "name": "ARTEX",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 15572,
-      "repository_stars": 43286,
+      "repository_forks": 15581,
+      "repository_stars": 43311,
       "url": "https://github.com/BaaRai/ARTEX",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -1976,7 +1976,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/latent-spaces/brag/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1907,
-      "repository_stars": 24306,
+      "repository_stars": 24307,
       "url": "https://github.com/latent-spaces/brag",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2036,7 +2036,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/Nutlope/hallmark/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 4027,
-      "repository_stars": 70673,
+      "repository_stars": 70674,
       "url": "https://github.com/Nutlope/hallmark",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2055,8 +2055,8 @@
       "name": "WeKnora",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/Tencent/WeKnora/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 5663,
-      "repository_stars": 39552,
+      "repository_forks": 5664,
+      "repository_stars": 39553,
       "url": "https://github.com/Tencent/WeKnora",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2135,8 +2135,8 @@
       "name": "archify",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/tt-a1i/archify/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 7633,
-      "repository_stars": 111166,
+      "repository_forks": 7634,
+      "repository_stars": 111180,
       "url": "https://github.com/tt-a1i/archify",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2155,8 +2155,8 @@
       "name": "hyperframes",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 10136,
-      "repository_stars": 107492,
+      "repository_forks": 10145,
+      "repository_stars": 107543,
       "url": "https://github.com/heygen-com/hyperframes",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2176,7 +2176,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/google-research/harness2/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2917,
-      "repository_stars": 29065,
+      "repository_stars": 29067,
       "url": "https://github.com/google-research/harness2",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2255,8 +2255,8 @@
       "name": "craft-anything",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 10475,
-      "repository_stars": 53149,
+      "repository_forks": 10476,
+      "repository_stars": 53154,
       "url": "https://github.com/storytold/craft-anything",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2275,7 +2275,7 @@
       "name": "xpath",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/antchfx/xpath/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 121,
+      "repository_forks": 122,
       "repository_stars": 742,
       "url": "https://github.com/antchfx/xpath",
       "verification_label": "GitHub-listed contributor",
@@ -2315,8 +2315,8 @@
       "name": "ECC",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/affaan-m/ECC/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 47336,
-      "repository_stars": 323674,
+      "repository_forks": 47337,
+      "repository_stars": 323681,
       "url": "https://github.com/affaan-m/ECC",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2376,7 +2376,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 11619,
-      "repository_stars": 95588,
+      "repository_stars": 95589,
       "url": "https://github.com/infiniflow/ragflow",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2396,7 +2396,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/google-research/timesfm/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 3610,
-      "repository_stars": 36439,
+      "repository_stars": 36440,
       "url": "https://github.com/google-research/timesfm",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2415,8 +2415,8 @@
       "name": "wacrm",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 8038,
-      "repository_stars": 4858,
+      "repository_forks": 8039,
+      "repository_stars": 4859,
       "url": "https://github.com/ArnasDon/wacrm",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2456,7 +2456,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 999,
-      "repository_stars": 9021,
+      "repository_stars": 9022,
       "url": "https://github.com/beenuar/AiSOC",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2475,8 +2475,8 @@
       "name": "openclaw",
       "official_contributor": false,
       "pull_requests_url": "https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 83216,
-      "repository_stars": 396284,
+      "repository_forks": 83219,
+      "repository_stars": 396289,
       "url": "https://github.com/openclaw/openclaw",
       "verification_label": "Default-branch commit verified",
       "verification_tier": "default_branch_commit_verified"
@@ -2536,7 +2536,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/erkamyaman/sleepytoken/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 190,
-      "repository_stars": 1892,
+      "repository_stars": 1896,
       "url": "https://github.com/erkamyaman/sleepytoken",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2576,7 +2576,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/google-labs-code/stitch-skills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1822,
-      "repository_stars": 18235,
+      "repository_stars": 18237,
       "url": "https://github.com/google-labs-code/stitch-skills",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2636,7 +2636,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 10978,
-      "repository_stars": 120993,
+      "repository_stars": 121019,
       "url": "https://github.com/Panniantong/Agent-Reach",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2656,7 +2656,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/cloudflare/security-audit-skill/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 6252,
-      "repository_stars": 88111,
+      "repository_stars": 88117,
       "url": "https://github.com/cloudflare/security-audit-skill",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2695,8 +2695,8 @@
       "name": "floorplan",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/haydenschmitty/floorplan/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 787,
-      "repository_stars": 8364,
+      "repository_forks": 788,
+      "repository_stars": 8365,
       "url": "https://github.com/haydenschmitty/floorplan",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2716,7 +2716,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/truefoundry/trueforge/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 618,
-      "repository_stars": 6900,
+      "repository_stars": 6903,
       "url": "https://github.com/truefoundry/trueforge",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2796,7 +2796,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/HKUDS/nanobot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 8825,
-      "repository_stars": 50783,
+      "repository_stars": 50785,
       "url": "https://github.com/HKUDS/nanobot",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2815,8 +2815,8 @@
       "name": "unsloth",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/unslothai/unsloth/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 7950,
-      "repository_stars": 84283,
+      "repository_forks": 7951,
+      "repository_stars": 84288,
       "url": "https://github.com/unslothai/unsloth",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2856,7 +2856,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/lightpanda-io/browser/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2205,
-      "repository_stars": 43276,
+      "repository_stars": 43277,
       "url": "https://github.com/lightpanda-io/browser",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2876,7 +2876,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 4700,
-      "repository_stars": 32517,
+      "repository_stars": 32525,
       "url": "https://github.com/milind-soni/OpenMausBot",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2896,7 +2896,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/huggingface/lerobot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 6279,
-      "repository_stars": 29510,
+      "repository_stars": 29511,
       "url": "https://github.com/huggingface/lerobot",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -2976,7 +2976,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/jesdga95/basalt/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1240,
-      "repository_stars": 7506,
+      "repository_stars": 7516,
       "url": "https://github.com/jesdga95/basalt",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3136,7 +3136,7 @@
       "official_contributor": false,
       "pull_requests_url": "https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 11614,
-      "repository_stars": 39900,
+      "repository_stars": 39901,
       "url": "https://github.com/sgl-project/sglang",
       "verification_label": "Default-branch commit verified",
       "verification_tier": "default_branch_commit_verified"
@@ -3156,7 +3156,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/xerj-org/xerj/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 1401,
-      "repository_stars": 27406,
+      "repository_stars": 27410,
       "url": "https://github.com/xerj-org/xerj",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3196,7 +3196,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/max-sixty/worktrunk/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 535,
-      "repository_stars": 13046,
+      "repository_stars": 13047,
       "url": "https://github.com/max-sixty/worktrunk",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3235,8 +3235,8 @@
       "name": "harbor",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/harbor-framework/harbor/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 2446,
-      "repository_stars": 8106,
+      "repository_forks": 2447,
+      "repository_stars": 8107,
       "url": "https://github.com/harbor-framework/harbor",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3276,7 +3276,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/areal-project/AReaL/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 697,
-      "repository_stars": 5970,
+      "repository_stars": 5971,
       "url": "https://github.com/areal-project/AReaL",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3336,7 +3336,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/lightseekorg/tokenspeed/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 453,
-      "repository_stars": 3064,
+      "repository_stars": 3065,
       "url": "https://github.com/lightseekorg/tokenspeed",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3415,7 +3415,7 @@
       "name": "chunkhound",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 189,
+      "repository_forks": 190,
       "repository_stars": 1474,
       "url": "https://github.com/chunkhound/chunkhound",
       "verification_label": "GitHub-listed contributor",
@@ -3496,7 +3496,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/debpalash/VoiceStudio/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 14467,
-      "repository_stars": 128649,
+      "repository_stars": 128658,
       "url": "https://github.com/debpalash/VoiceStudio",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3535,8 +3535,8 @@
       "name": "graphify",
       "official_contributor": true,
       "pull_requests_url": "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 15594,
-      "repository_stars": 161509,
+      "repository_forks": 15595,
+      "repository_stars": 161517,
       "url": "https://github.com/Graphify-Labs/graphify",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
@@ -3556,7 +3556,7 @@
       "official_contributor": false,
       "pull_requests_url": "https://github.com/earthtojake/text-to-cad/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2765,
-      "repository_stars": 28876,
+      "repository_stars": 28877,
       "url": "https://github.com/earthtojake/text-to-cad",
       "verification_label": "GitHub graph verified",
       "verification_tier": "github_contribution_graph_verified"
@@ -3575,8 +3575,8 @@
       "name": "hermes-agent",
       "official_contributor": false,
       "pull_requests_url": "https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 62615,
-      "repository_stars": 273254,
+      "repository_forks": 62623,
+      "repository_stars": 273265,
       "url": "https://github.com/NousResearch/hermes-agent",
       "verification_label": "Default-branch commit verified",
       "verification_tier": "default_branch_commit_verified"
@@ -3595,8 +3595,8 @@
       "name": "agent-desktop",
       "official_contributor": false,
       "pull_requests_url": "https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 2189,
-      "repository_stars": 29109,
+      "repository_forks": 2190,
+      "repository_stars": 29112,
       "url": "https://github.com/vercel-labs/agent-desktop",
       "verification_label": "GitHub graph verified",
       "verification_tier": "github_contribution_graph_verified"
@@ -3616,7 +3616,7 @@
       "official_contributor": false,
       "pull_requests_url": "https://github.com/cursor/plugins/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 2951,
-      "repository_stars": 25444,
+      "repository_stars": 25452,
       "url": "https://github.com/cursor/plugins",
       "verification_label": "GitHub graph verified",
       "verification_tier": "github_contribution_graph_verified"
@@ -3655,8 +3655,8 @@
       "name": "freefall",
       "official_contributor": false,
       "pull_requests_url": "https://github.com/walidboulanouar/freefall/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
-      "repository_forks": 2030,
-      "repository_stars": 11370,
+      "repository_forks": 2054,
+      "repository_stars": 11576,
       "url": "https://github.com/walidboulanouar/freefall",
       "verification_label": "GitHub graph verified",
       "verification_tier": "github_contribution_graph_verified"
@@ -3716,7 +3716,7 @@
       "official_contributor": false,
       "pull_requests_url": "https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 20430,
-      "repository_stars": 122267,
+      "repository_stars": 122269,
       "url": "https://github.com/paperclipai/paperclip",
       "verification_label": "GitHub graph verified",
       "verification_tier": "github_contribution_graph_verified"
@@ -3736,7 +3736,7 @@
       "official_contributor": true,
       "pull_requests_url": "https://github.com/Niko1221/Strata/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged",
       "repository_forks": 7203,
-      "repository_stars": 64480,
+      "repository_stars": 64503,
       "url": "https://github.com/Niko1221/Strata",
       "verification_label": "GitHub-listed contributor",
       "verification_tier": "github_listed_contributor"
