@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 37,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 1,
+      "commits": 1,
+      "created_at": "2026-12-16T20:10:12Z",
+      "deletions": 1,
+      "merged_at": "2026-12-16T21:00:59Z",
+      "number": 951,
+      "repository": "danieldaeschle/rusty-teams",
+      "repository_url": "https://github.com/danieldaeschle/rusty-teams",
+      "reviews": 0,
+      "title": "fix(captions): show duplicate results from one update only once",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/951"
+    },
+    {
+      "additions": 30,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 0,
+      "commits": 1,
+      "created_at": "2026-12-16T20:13:52Z",
+      "deletions": 8,
+      "merged_at": "2026-12-16T21:00:55Z",
+      "number": 953,
+      "repository": "danieldaeschle/rusty-teams",
+      "repository_url": "https://github.com/danieldaeschle/rusty-teams",
+      "reviews": 0,
+      "title": "fix(files): keep channel subfolders linked to their drive",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/953"
+    },
+    {
       "additions": 1,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 1,
@@ -71216,7 +71248,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4449,
+  "record_count": 4451,
   "schema_version": 1,
   "updated_at_utc": "2026-12-16"
 }

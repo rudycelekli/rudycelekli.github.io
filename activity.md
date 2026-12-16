@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-16 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,449**
+Records: **4,451**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#951: fix(captions): show duplicate results from one update only once](https://github.com/danieldaeschle/rusty-teams/pull/951) | +37 / -1 across 1 files | 0 reviews · 1 comments |
+| 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#953: fix(files): keep channel subfolders linked to their drive](https://github.com/danieldaeschle/rusty-teams/pull/953) | +30 / -8 across 1 files | 0 reviews · 0 comments |
 | 2026-12-16 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#948: docs(macos): explain how to open Firefox during a Teams session](https://github.com/danieldaeschle/rusty-teams/pull/948) | +1 / -0 across 1 files | 0 reviews · 1 comments |
 | 2026-12-16 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [#2146: serve: add opt-in load-first routing for GPU request pools](https://github.com/jesdga95/basalt/pull/2146) | +59 / -9 across 8 files | 1 reviews · 1 comments |
 | 2026-12-16 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [#2482: fix(node): read package engines from UTF-8 BOM manifests](https://github.com/erkamyaman/rust-anything/pull/2482) | +37 / -5 across 2 files | 0 reviews · 3 comments |

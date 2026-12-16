@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-16T20:44:46Z</updated>
+  <updated>2026-12-16T21:00:59Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>danieldaeschle/rusty-teams #951: fix(captions): show duplicate results from one update only once</title>
+    <id>https://github.com/danieldaeschle/rusty-teams/pull/951</id>
+    <link href="https://github.com/danieldaeschle/rusty-teams/pull/951"/>
+    <updated>2026-12-16T21:00:59Z</updated>
+    <summary>Merged public contribution. +37 / -1 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>danieldaeschle/rusty-teams #953: fix(files): keep channel subfolders linked to their drive</title>
+    <id>https://github.com/danieldaeschle/rusty-teams/pull/953</id>
+    <link href="https://github.com/danieldaeschle/rusty-teams/pull/953"/>
+    <updated>2026-12-16T21:00:55Z</updated>
+    <summary>Merged public contribution. +30 / -8 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>danieldaeschle/rusty-teams #948: docs(macos): explain how to open Firefox during a Teams session</title>
     <id>https://github.com/danieldaeschle/rusty-teams/pull/948</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/antchfx/xpath/pull/182"/>
     <updated>2026-12-15T13:01:39Z</updated>
     <summary>Merged public contribution. +107 / -13 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7600: fix(train): preserve single JSON records with a data field</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7600</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7600"/>
-    <updated>2026-12-15T09:17:37Z</updated>
-    <summary>Merged public contribution. +44 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>openai/codex-security #2620: fix(workbench): identify inventory read errors during budget recovery</title>
-    <id>https://github.com/openai/codex-security/pull/2620</id>
-    <link href="https://github.com/openai/codex-security/pull/2620"/>
-    <updated>2026-12-14T22:14:52Z</updated>
-    <summary>Merged public contribution. +37 / -32 across 2 changed files.</summary>
   </entry>
 </feed>
