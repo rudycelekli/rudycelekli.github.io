@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 59,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 8,
+      "comments": 1,
+      "commits": 2,
+      "created_at": "2026-12-10T03:49:46Z",
+      "deletions": 9,
+      "merged_at": "2026-12-16T16:21:22Z",
+      "number": 2146,
+      "repository": "jesdga95/basalt",
+      "repository_url": "https://github.com/jesdga95/basalt",
+      "reviews": 1,
+      "title": "serve: add opt-in load-first routing for GPU request pools",
+      "url": "https://github.com/jesdga95/basalt/pull/2146"
+    },
+    {
       "additions": 37,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -71184,7 +71200,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4447,
+  "record_count": 4448,
   "schema_version": 1,
   "updated_at_utc": "2026-12-16"
 }
