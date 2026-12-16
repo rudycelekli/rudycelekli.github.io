@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-15 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,425**
+Records: **4,427**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#62: fix(tui): keep drafts on the new side of session switches](https://github.com/konic-labs/kubic/pull/62) | +244 / -7 across 7 files | 2 reviews · 0 comments |
+| 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#60: fix(journal): count physical lines in text diffs](https://github.com/konic-labs/kubic/pull/60) | +82 / -32 across 6 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#64: fix(git): keep newest commits when clipping log output](https://github.com/konic-labs/kubic/pull/64) | +62 / -15 across 6 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#63: fix(sessions): keep attach JSON output machine-readable](https://github.com/konic-labs/kubic/pull/63) | +23 / -21 across 3 files | 2 reviews · 0 comments |
 | 2026-12-15 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | [#61: fix(audit): reject ambiguous and impossible time filters](https://github.com/konic-labs/kubic/pull/61) | +45 / -5 across 3 files | 2 reviews · 0 comments |

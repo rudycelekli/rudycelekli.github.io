@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-15T22:48:39Z</updated>
+  <updated>2026-12-15T23:41:53Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>konic-labs/kubic #62: fix(tui): keep drafts on the new side of session switches</title>
+    <id>https://github.com/konic-labs/kubic/pull/62</id>
+    <link href="https://github.com/konic-labs/kubic/pull/62"/>
+    <updated>2026-12-15T23:41:53Z</updated>
+    <summary>Merged public contribution. +244 / -7 across 7 changed files.</summary>
+  </entry>
+  <entry>
+    <title>konic-labs/kubic #60: fix(journal): count physical lines in text diffs</title>
+    <id>https://github.com/konic-labs/kubic/pull/60</id>
+    <link href="https://github.com/konic-labs/kubic/pull/60"/>
+    <updated>2026-12-15T23:30:44Z</updated>
+    <summary>Merged public contribution. +82 / -32 across 6 changed files.</summary>
+  </entry>
   <entry>
     <title>konic-labs/kubic #64: fix(git): keep newest commits when clipping log output</title>
     <id>https://github.com/konic-labs/kubic/pull/64</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/MervinPraison/PraisonAI/pull/7592"/>
     <updated>2026-12-14T09:23:13Z</updated>
     <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>MervinPraison/PraisonAI #7601: fix(ts): report deletion of list-only memory cache keys</title>
-    <id>https://github.com/MervinPraison/PraisonAI/pull/7601</id>
-    <link href="https://github.com/MervinPraison/PraisonAI/pull/7601"/>
-    <updated>2026-12-14T09:22:00Z</updated>
-    <summary>Merged public contribution. +20 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>maziyarpanahi/openmed #4194: feat(cli): add offline private-learning self-check (#3057)</title>
-    <id>https://github.com/maziyarpanahi/openmed/pull/4194</id>
-    <link href="https://github.com/maziyarpanahi/openmed/pull/4194"/>
-    <updated>2026-12-13T22:02:23Z</updated>
-    <summary>Merged public contribution. +723 / -0 across 8 changed files.</summary>
   </entry>
 </feed>
