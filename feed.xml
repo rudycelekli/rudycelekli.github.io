@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-17T13:27:09Z</updated>
+  <updated>2026-12-17T13:43:27Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>Gradiated/grad #170: fix(sdk-go): isolate concurrent dataset export staging</title>
+    <id>https://github.com/Gradiated/grad/pull/170</id>
+    <link href="https://github.com/Gradiated/grad/pull/170"/>
+    <updated>2026-12-17T13:43:27Z</updated>
+    <summary>Merged public contribution. +188 / -34 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #175: fix(trainer): honor a minimum source score of zero</title>
+    <id>https://github.com/Gradiated/grad/pull/175</id>
+    <link href="https://github.com/Gradiated/grad/pull/175"/>
+    <updated>2026-12-17T13:41:34Z</updated>
+    <summary>Merged public contribution. +51 / -3 across 5 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #174: fix(sdk-go): enforce wait timeout during in-flight polls</title>
+    <id>https://github.com/Gradiated/grad/pull/174</id>
+    <link href="https://github.com/Gradiated/grad/pull/174"/>
+    <updated>2026-12-17T13:39:27Z</updated>
+    <summary>Merged public contribution. +213 / -14 across 6 changed files.</summary>
+  </entry>
   <entry>
     <title>Gradiated/grad #182: fix(sdk-ts): close dataset iterators when a push fails</title>
     <id>https://github.com/Gradiated/grad/pull/182</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/konic-labs/kubic/pull/55"/>
     <updated>2026-12-15T17:05:17Z</updated>
     <summary>Merged public contribution. +14 / -2 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #876: fix: keep optional worker launch errors out of foreground commands</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/876</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/876"/>
-    <updated>2026-12-15T13:44:20Z</updated>
-    <summary>Merged public contribution. +74 / -23 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #892: Upgrade Bun-global Trail installations in place</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/892</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/892"/>
-    <updated>2026-12-15T13:42:35Z</updated>
-    <summary>Merged public contribution. +208 / -25 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #879: fix(cursor): return orientation for installed session-start hooks</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/879</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/879"/>
-    <updated>2026-12-15T13:42:26Z</updated>
-    <summary>Merged public contribution. +53 / -0 across 2 changed files.</summary>
   </entry>
 </feed>

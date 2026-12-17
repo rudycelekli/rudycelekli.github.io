@@ -8,6 +8,54 @@
   },
   "items": [
     {
+      "additions": 188,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 1,
+      "commits": 7,
+      "created_at": "2026-12-15T01:52:34Z",
+      "deletions": 34,
+      "merged_at": "2026-12-17T13:43:27Z",
+      "number": 170,
+      "repository": "Gradiated/grad",
+      "repository_url": "https://github.com/Gradiated/grad",
+      "reviews": 16,
+      "title": "fix(sdk-go): isolate concurrent dataset export staging",
+      "url": "https://github.com/Gradiated/grad/pull/170"
+    },
+    {
+      "additions": 51,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 5,
+      "comments": 1,
+      "commits": 7,
+      "created_at": "2026-12-15T01:52:35Z",
+      "deletions": 3,
+      "merged_at": "2026-12-17T13:41:34Z",
+      "number": 175,
+      "repository": "Gradiated/grad",
+      "repository_url": "https://github.com/Gradiated/grad",
+      "reviews": 17,
+      "title": "fix(trainer): honor a minimum source score of zero",
+      "url": "https://github.com/Gradiated/grad/pull/175"
+    },
+    {
+      "additions": 213,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 6,
+      "comments": 1,
+      "commits": 5,
+      "created_at": "2026-12-15T01:52:34Z",
+      "deletions": 14,
+      "merged_at": "2026-12-17T13:39:27Z",
+      "number": 174,
+      "repository": "Gradiated/grad",
+      "repository_url": "https://github.com/Gradiated/grad",
+      "reviews": 15,
+      "title": "fix(sdk-go): enforce wait timeout during in-flight polls",
+      "url": "https://github.com/Gradiated/grad/pull/174"
+    },
+    {
       "additions": 71,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -71392,7 +71440,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4460,
+  "record_count": 4463,
   "schema_version": 1,
   "updated_at_utc": "2026-12-17"
 }

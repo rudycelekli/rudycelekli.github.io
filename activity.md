@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-17 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,460**
+Records: **4,463**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#170: fix(sdk-go): isolate concurrent dataset export staging](https://github.com/Gradiated/grad/pull/170) | +188 / -34 across 3 files | 16 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#175: fix(trainer): honor a minimum source score of zero](https://github.com/Gradiated/grad/pull/175) | +51 / -3 across 5 files | 17 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#174: fix(sdk-go): enforce wait timeout during in-flight polls](https://github.com/Gradiated/grad/pull/174) | +213 / -14 across 6 files | 15 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#182: fix(sdk-ts): close dataset iterators when a push fails](https://github.com/Gradiated/grad/pull/182) | +71 / -0 across 3 files | 7 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#177: fix(sdk-python): stream large dataset pushes into staging](https://github.com/Gradiated/grad/pull/177) | +89 / -23 across 3 files | 7 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#178: fix(sdk-go): keep the latest cursor across duplicate SSE events](https://github.com/Gradiated/grad/pull/178) | +26 / -3 across 3 files | 7 reviews · 1 comments |
