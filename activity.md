@@ -4,10 +4,15 @@ Evidence timestamp: **2026-12-17 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,455**
+Records: **4,460**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#182: fix(sdk-ts): close dataset iterators when a push fails](https://github.com/Gradiated/grad/pull/182) | +71 / -0 across 3 files | 7 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#177: fix(sdk-python): stream large dataset pushes into staging](https://github.com/Gradiated/grad/pull/177) | +89 / -23 across 3 files | 7 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#178: fix(sdk-go): keep the latest cursor across duplicate SSE events](https://github.com/Gradiated/grad/pull/178) | +26 / -3 across 3 files | 7 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#183: fix(sdk-ts): defer page requests until iteration starts](https://github.com/Gradiated/grad/pull/183) | +15 / -5 across 3 files | 4 reviews · 1 comments |
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#169: fix(sdk-python): keep token segments aligned after rejected appends](https://github.com/Gradiated/grad/pull/169) | +38 / -11 across 3 files | 4 reviews · 1 comments |
 | 2026-12-17 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#949: fix(sign-in): open the sign-in window for the Microsoft passkey step](https://github.com/danieldaeschle/rusty-teams/pull/949) | +33 / -1 across 2 files | 0 reviews · 0 comments |
 | 2026-12-17 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [#952: fix(calendar): keep one-time meetings at the selected time](https://github.com/danieldaeschle/rusty-teams/pull/952) | +48 / -5 across 1 files | 0 reviews · 0 comments |
 | 2026-12-17 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | [#2145: serve: retain readable inter-agent Responses history](https://github.com/jesdga95/basalt/pull/2145) | +98 / -2 across 3 files | 1 reviews · 1 comments |

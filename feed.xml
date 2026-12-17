@@ -4,8 +4,43 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-17T09:07:30Z</updated>
+  <updated>2026-12-17T13:27:09Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>Gradiated/grad #182: fix(sdk-ts): close dataset iterators when a push fails</title>
+    <id>https://github.com/Gradiated/grad/pull/182</id>
+    <link href="https://github.com/Gradiated/grad/pull/182"/>
+    <updated>2026-12-17T13:27:09Z</updated>
+    <summary>Merged public contribution. +71 / -0 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #177: fix(sdk-python): stream large dataset pushes into staging</title>
+    <id>https://github.com/Gradiated/grad/pull/177</id>
+    <link href="https://github.com/Gradiated/grad/pull/177"/>
+    <updated>2026-12-17T13:26:35Z</updated>
+    <summary>Merged public contribution. +89 / -23 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #178: fix(sdk-go): keep the latest cursor across duplicate SSE events</title>
+    <id>https://github.com/Gradiated/grad/pull/178</id>
+    <link href="https://github.com/Gradiated/grad/pull/178"/>
+    <updated>2026-12-17T13:25:45Z</updated>
+    <summary>Merged public contribution. +26 / -3 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #183: fix(sdk-ts): defer page requests until iteration starts</title>
+    <id>https://github.com/Gradiated/grad/pull/183</id>
+    <link href="https://github.com/Gradiated/grad/pull/183"/>
+    <updated>2026-12-17T13:05:22Z</updated>
+    <summary>Merged public contribution. +15 / -5 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated/grad #169: fix(sdk-python): keep token segments aligned after rejected appends</title>
+    <id>https://github.com/Gradiated/grad/pull/169</id>
+    <link href="https://github.com/Gradiated/grad/pull/169"/>
+    <updated>2026-12-17T13:05:15Z</updated>
+    <summary>Merged public contribution. +38 / -11 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>danieldaeschle/rusty-teams #949: fix(sign-in): open the sign-in window for the Microsoft passkey step</title>
     <id>https://github.com/danieldaeschle/rusty-teams/pull/949</id>
@@ -320,40 +355,5 @@
     <link href="https://github.com/trailhq/Trail-Code/pull/879"/>
     <updated>2026-12-15T13:42:26Z</updated>
     <summary>Merged public contribution. +53 / -0 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #880: fix(init): preserve Unicode in Claude subprocess output</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/880</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/880"/>
-    <updated>2026-12-15T13:40:30Z</updated>
-    <summary>Merged public contribution. +45 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #888: Preserve literal Git paths in learning touches</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/888</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/888"/>
-    <updated>2026-12-15T13:39:53Z</updated>
-    <summary>Merged public contribution. +59 / -11 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #875: fix(opencode): refresh only existing MCP registrations</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/875</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/875"/>
-    <updated>2026-12-15T13:39:36Z</updated>
-    <summary>Merged public contribution. +63 / -7 across 5 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #874: fix(codex): replace quoted MCP server table headers</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/874</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/874"/>
-    <updated>2026-12-15T13:39:27Z</updated>
-    <summary>Merged public contribution. +56 / -14 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #886: fix(graph): keep one markdown card per source file</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/886</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/886"/>
-    <updated>2026-12-15T13:37:13Z</updated>
-    <summary>Merged public contribution. +57 / -4 across 2 changed files.</summary>
   </entry>
 </feed>
