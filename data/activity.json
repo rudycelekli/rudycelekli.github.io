@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 48,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 0,
+      "commits": 2,
+      "created_at": "2026-12-16T20:12:50Z",
+      "deletions": 5,
+      "merged_at": "2026-12-17T08:29:10Z",
+      "number": 952,
+      "repository": "danieldaeschle/rusty-teams",
+      "repository_url": "https://github.com/danieldaeschle/rusty-teams",
+      "reviews": 0,
+      "title": "fix(calendar): keep one-time meetings at the selected time",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/952"
+    },
+    {
       "additions": 98,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 3,
@@ -71280,7 +71296,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4453,
+  "record_count": 4454,
   "schema_version": 1,
   "updated_at_utc": "2026-12-17"
 }
