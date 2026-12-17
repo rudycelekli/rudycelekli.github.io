@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-17T08:29:10Z</updated>
+  <updated>2026-12-17T09:07:30Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>danieldaeschle/rusty-teams #949: fix(sign-in): open the sign-in window for the Microsoft passkey step</title>
+    <id>https://github.com/danieldaeschle/rusty-teams/pull/949</id>
+    <link href="https://github.com/danieldaeschle/rusty-teams/pull/949"/>
+    <updated>2026-12-17T09:07:30Z</updated>
+    <summary>Merged public contribution. +33 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>danieldaeschle/rusty-teams #952: fix(calendar): keep one-time meetings at the selected time</title>
     <id>https://github.com/danieldaeschle/rusty-teams/pull/952</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/trailhq/Trail-Code/pull/886"/>
     <updated>2026-12-15T13:37:13Z</updated>
     <summary>Merged public contribution. +57 / -4 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>trailhq/Trail-Code #883: fix(ask): preserve single CJK words and whole-character bigrams</title>
-    <id>https://github.com/trailhq/Trail-Code/pull/883</id>
-    <link href="https://github.com/trailhq/Trail-Code/pull/883"/>
-    <updated>2026-12-15T13:37:05Z</updated>
-    <summary>Merged public contribution. +51 / -16 across 2 changed files.</summary>
   </entry>
 </feed>
