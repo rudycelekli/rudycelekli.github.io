@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-17 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,464**
+Records: **4,465**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#171: fix(trainer): preserve ShareGPT text across mixed field names](https://github.com/Gradiated/grad/pull/171) | +100 / -7 across 3 files | 50 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#181: fix(sdk-ts): pack Unicode artifact paths and clean failed staging](https://github.com/Gradiated/grad/pull/181) | +88 / -7 across 3 files | 13 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#170: fix(sdk-go): isolate concurrent dataset export staging](https://github.com/Gradiated/grad/pull/170) | +188 / -34 across 3 files | 16 reviews · 1 comments |
 | 2026-12-17 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#175: fix(trainer): honor a minimum source score of zero](https://github.com/Gradiated/grad/pull/175) | +51 / -3 across 5 files | 17 reviews · 1 comments |

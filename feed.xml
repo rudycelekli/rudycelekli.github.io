@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-17T14:06:02Z</updated>
+  <updated>2026-12-17T14:49:14Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>Gradiated/grad #171: fix(trainer): preserve ShareGPT text across mixed field names</title>
+    <id>https://github.com/Gradiated/grad/pull/171</id>
+    <link href="https://github.com/Gradiated/grad/pull/171"/>
+    <updated>2026-12-17T14:49:14Z</updated>
+    <summary>Merged public contribution. +100 / -7 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>Gradiated/grad #181: fix(sdk-ts): pack Unicode artifact paths and clean failed staging</title>
     <id>https://github.com/Gradiated/grad/pull/181</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/konic-labs/kubic/pull/57"/>
     <updated>2026-12-15T17:57:50Z</updated>
     <summary>Merged public contribution. +33 / -6 across 7 changed files.</summary>
-  </entry>
-  <entry>
-    <title>konic-labs/kubic #56: fix(journal): clip JSON diffs on UTF-8 character boundaries</title>
-    <id>https://github.com/konic-labs/kubic/pull/56</id>
-    <link href="https://github.com/konic-labs/kubic/pull/56"/>
-    <updated>2026-12-15T17:36:33Z</updated>
-    <summary>Merged public contribution. +26 / -13 across 3 changed files.</summary>
   </entry>
 </feed>
