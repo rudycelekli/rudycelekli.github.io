@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-17T21:48:11Z</updated>
+  <updated>2026-12-18T00:51:47Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>EL4CTEO/fast-anything #240: Preserve literal commands and diagnostics in Markdown proof reports</title>
+    <id>https://github.com/EL4CTEO/fast-anything/pull/240</id>
+    <link href="https://github.com/EL4CTEO/fast-anything/pull/240"/>
+    <updated>2026-12-18T00:51:47Z</updated>
+    <summary>Merged public contribution. +39 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI #7590: fix(ts): explain how to recover a missing SQLite native binding</title>
+    <id>https://github.com/MervinPraison/PraisonAI/pull/7590</id>
+    <link href="https://github.com/MervinPraison/PraisonAI/pull/7590"/>
+    <updated>2026-12-18T00:40:48Z</updated>
+    <summary>Merged public contribution. +40 / -0 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>Gradiated/grad #179: fix(sdk-ts): use distinct replay keys for browser dataset batches</title>
     <id>https://github.com/Gradiated/grad/pull/179</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/BaaRai/ARTEX/pull/1508"/>
     <updated>2026-12-15T20:06:55Z</updated>
     <summary>Merged public contribution. +33 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1507: fix(web): deduplicate persisted logs after live replay</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1507</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1507"/>
-    <updated>2026-12-15T20:06:49Z</updated>
-    <summary>Merged public contribution. +38 / -13 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>konic-labs/kubic #58: fix(cost): exclude copied requests from fork usage</title>
-    <id>https://github.com/konic-labs/kubic/pull/58</id>
-    <link href="https://github.com/konic-labs/kubic/pull/58"/>
-    <updated>2026-12-15T18:29:34Z</updated>
-    <summary>Merged public contribution. +169 / -7 across 6 changed files.</summary>
   </entry>
 </feed>
