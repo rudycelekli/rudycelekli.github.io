@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T00:51:47Z</updated>
+  <updated>2026-12-18T02:14:29Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #5: Include Python generator setup in the live source quickstart</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/5</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/5"/>
+    <updated>2026-12-18T02:14:29Z</updated>
+    <summary>Merged public contribution. +7 / -2 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>EL4CTEO/fast-anything #240: Preserve literal commands and diagnostics in Markdown proof reports</title>
     <id>https://github.com/EL4CTEO/fast-anything/pull/240</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/BaaRai/ARTEX/pull/1510"/>
     <updated>2026-12-15T20:07:04Z</updated>
     <summary>Merged public contribution. +34 / -5 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1508: fix(archivestore): preserve configured S3 prefixes in archive locations</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1508</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1508"/>
-    <updated>2026-12-15T20:06:55Z</updated>
-    <summary>Merged public contribution. +33 / -1 across 2 changed files.</summary>
   </entry>
 </feed>
