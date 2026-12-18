@@ -4,10 +4,12 @@ Evidence timestamp: **2026-12-18 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,475**
+Records: **4,477**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#13: Verify exported replay ZIPs without unpacking them](https://github.com/crateosai/warehouse-twin/pull/13) | +52 / -7 across 3 files | 2 reviews · 1 comments |
+| 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#12: Reject contradictory SKU and quantity values during CSV import](https://github.com/crateosai/warehouse-twin/pull/12) | +22 / -3 across 3 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#11: Reject invalid generator demand while preserving empty days](https://github.com/crateosai/warehouse-twin/pull/11) | +33 / -0 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#10: Validate disruption kinds and times before generation](https://github.com/crateosai/warehouse-twin/pull/10) | +46 / -0 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#9: Reject ambiguous boolean settings in scenario overlays](https://github.com/crateosai/warehouse-twin/pull/9) | +27 / -0 across 2 files | 1 reviews · 1 comments |

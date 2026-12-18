@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T04:23:46Z</updated>
+  <updated>2026-12-18T05:16:36Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #13: Verify exported replay ZIPs without unpacking them</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/13</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/13"/>
+    <updated>2026-12-18T05:16:36Z</updated>
+    <summary>Merged public contribution. +52 / -7 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>crateosai/warehouse-twin #12: Reject contradictory SKU and quantity values during CSV import</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/12</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/12"/>
+    <updated>2026-12-18T04:59:42Z</updated>
+    <summary>Merged public contribution. +22 / -3 across 3 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #11: Reject invalid generator demand while preserving empty days</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/11</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2483"/>
     <updated>2026-12-16T13:02:50Z</updated>
     <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>konic-labs/kubic #62: fix(tui): keep drafts on the new side of session switches</title>
-    <id>https://github.com/konic-labs/kubic/pull/62</id>
-    <link href="https://github.com/konic-labs/kubic/pull/62"/>
-    <updated>2026-12-15T23:41:53Z</updated>
-    <summary>Merged public contribution. +244 / -7 across 7 changed files.</summary>
-  </entry>
-  <entry>
-    <title>konic-labs/kubic #60: fix(journal): count physical lines in text diffs</title>
-    <id>https://github.com/konic-labs/kubic/pull/60</id>
-    <link href="https://github.com/konic-labs/kubic/pull/60"/>
-    <updated>2026-12-15T23:30:44Z</updated>
-    <summary>Merged public contribution. +82 / -32 across 6 changed files.</summary>
   </entry>
 </feed>

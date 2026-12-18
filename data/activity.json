@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 52,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 1,
+      "commits": 4,
+      "created_at": "2026-12-16T20:44:49Z",
+      "deletions": 7,
+      "merged_at": "2026-12-18T05:16:36Z",
+      "number": 13,
+      "repository": "crateosai/warehouse-twin",
+      "repository_url": "https://github.com/crateosai/warehouse-twin",
+      "reviews": 2,
+      "title": "Verify exported replay ZIPs without unpacking them",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/13"
+    },
+    {
+      "additions": 22,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 1,
+      "commits": 3,
+      "created_at": "2026-12-16T20:44:45Z",
+      "deletions": 3,
+      "merged_at": "2026-12-18T04:59:42Z",
+      "number": 12,
+      "repository": "crateosai/warehouse-twin",
+      "repository_url": "https://github.com/crateosai/warehouse-twin",
+      "reviews": 2,
+      "title": "Reject contradictory SKU and quantity values during CSV import",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/12"
+    },
+    {
       "additions": 33,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -71632,7 +71664,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4475,
+  "record_count": 4477,
   "schema_version": 1,
   "updated_at_utc": "2026-12-18"
 }
