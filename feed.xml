@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T06:25:41Z</updated>
+  <updated>2026-12-18T06:50:14Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #17: Keep late replay loads from replacing the active dataset</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/17</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/17"/>
+    <updated>2026-12-18T06:50:14Z</updated>
+    <summary>Merged public contribution. +41 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #16: Keep replay metrics behind the playhead and inside the shift</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/16</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2461"/>
     <updated>2026-12-16T13:02:51Z</updated>
     <summary>Merged public contribution. +76 / -11 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2460: fix(java): recognize Gradle compile-only dependency scopes</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2460</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2460"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +14 / -1 across 1 changed files.</summary>
   </entry>
 </feed>

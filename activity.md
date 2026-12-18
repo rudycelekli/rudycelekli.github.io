@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-18 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,480**
+Records: **4,481**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#17: Keep late replay loads from replacing the active dataset](https://github.com/crateosai/warehouse-twin/pull/17) | +41 / -1 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#16: Keep replay metrics behind the playhead and inside the shift](https://github.com/crateosai/warehouse-twin/pull/16) | +29 / -4 across 3 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#15: Preserve missing numeric values in quoted blank CSV cells](https://github.com/crateosai/warehouse-twin/pull/15) | +13 / -1 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#14: Report incomplete handoff mappings before building a replay](https://github.com/crateosai/warehouse-twin/pull/14) | +49 / -3 across 2 files | 2 reviews · 1 comments |
