@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 21,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 3,
+      "comments": 1,
+      "commits": 3,
+      "created_at": "2026-12-15T01:54:12Z",
+      "deletions": 1,
+      "merged_at": "2026-12-18T10:49:30Z",
+      "number": 180,
+      "repository": "Gradiated/grad",
+      "repository_url": "https://github.com/Gradiated/grad",
+      "reviews": 3,
+      "title": "fix(sdk-ts): measure dataset batch size in UTF-8 bytes",
+      "url": "https://github.com/Gradiated/grad/pull/180"
+    },
+    {
       "additions": 14,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -71760,7 +71776,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4483,
+  "record_count": 4484,
   "schema_version": 1,
   "updated_at_utc": "2026-12-18"
 }
