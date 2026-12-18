@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-18 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,472**
+Records: **4,473**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#9: Reject ambiguous boolean settings in scenario overlays](https://github.com/crateosai/warehouse-twin/pull/9) | +27 / -0 across 2 files | 1 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#8: Reject pick ledger entries without matching event quantities](https://github.com/crateosai/warehouse-twin/pull/8) | +11 / -1 across 2 files | 1 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#7: Show how to consume a stock balance without treating errors as zero](https://github.com/crateosai/warehouse-twin/pull/7) | +13 / -0 across 1 files | 1 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#6: Explain where packaged Help links resolve offline](https://github.com/crateosai/warehouse-twin/pull/6) | +11 / -0 across 1 files | 1 reviews · 1 comments |
