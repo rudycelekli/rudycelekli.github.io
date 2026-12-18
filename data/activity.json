@@ -8,6 +8,38 @@
   },
   "items": [
     {
+      "additions": 13,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 1,
+      "commits": 4,
+      "created_at": "2026-12-16T20:43:28Z",
+      "deletions": 0,
+      "merged_at": "2026-12-18T02:55:28Z",
+      "number": 7,
+      "repository": "crateosai/warehouse-twin",
+      "repository_url": "https://github.com/crateosai/warehouse-twin",
+      "reviews": 1,
+      "title": "Show how to consume a stock balance without treating errors as zero",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/7"
+    },
+    {
+      "additions": 11,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 1,
+      "comments": 1,
+      "commits": 3,
+      "created_at": "2026-12-16T20:43:23Z",
+      "deletions": 0,
+      "merged_at": "2026-12-18T02:31:28Z",
+      "number": 6,
+      "repository": "crateosai/warehouse-twin",
+      "repository_url": "https://github.com/crateosai/warehouse-twin",
+      "reviews": 1,
+      "title": "Explain where packaged Help links resolve offline",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/6"
+    },
+    {
       "additions": 7,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 1,
@@ -71536,7 +71568,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4469,
+  "record_count": 4471,
   "schema_version": 1,
   "updated_at_utc": "2026-12-18"
 }

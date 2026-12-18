@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T02:14:29Z</updated>
+  <updated>2026-12-18T02:55:28Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #7: Show how to consume a stock balance without treating errors as zero</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/7</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/7"/>
+    <updated>2026-12-18T02:55:28Z</updated>
+    <summary>Merged public contribution. +13 / -0 across 1 changed files.</summary>
+  </entry>
+  <entry>
+    <title>crateosai/warehouse-twin #6: Explain where packaged Help links resolve offline</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/6</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/6"/>
+    <updated>2026-12-18T02:31:28Z</updated>
+    <summary>Merged public contribution. +11 / -0 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #5: Include Python generator setup in the live source quickstart</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/5</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/konic-labs/kubic/pull/59"/>
     <updated>2026-12-15T20:29:41Z</updated>
     <summary>Merged public contribution. +66 / -2 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1509: fix(web): name the rows-per-page selector for assistive technology</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1509</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1509"/>
-    <updated>2026-12-15T20:07:29Z</updated>
-    <summary>Merged public contribution. +30 / -2 across 9 changed files.</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX #1510: fix(verify): check Go files before staging</title>
-    <id>https://github.com/BaaRai/ARTEX/pull/1510</id>
-    <link href="https://github.com/BaaRai/ARTEX/pull/1510"/>
-    <updated>2026-12-15T20:07:04Z</updated>
-    <summary>Merged public contribution. +34 / -5 across 2 changed files.</summary>
   </entry>
 </feed>
