@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T05:16:36Z</updated>
+  <updated>2026-12-18T05:36:43Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #14: Report incomplete handoff mappings before building a replay</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/14</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/14"/>
+    <updated>2026-12-18T05:36:43Z</updated>
+    <summary>Merged public contribution. +49 / -3 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #13: Verify exported replay ZIPs without unpacking them</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/13</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2458"/>
     <updated>2026-12-16T13:02:51Z</updated>
     <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2483: fix(coverage): avoid argument advice for nullary exports</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2483</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2483"/>
-    <updated>2026-12-16T13:02:50Z</updated>
-    <summary>Merged public contribution. +18 / -1 across 2 changed files.</summary>
   </entry>
 </feed>

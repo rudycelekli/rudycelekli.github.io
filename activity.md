@@ -4,10 +4,11 @@ Evidence timestamp: **2026-12-18 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,477**
+Records: **4,478**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#14: Report incomplete handoff mappings before building a replay](https://github.com/crateosai/warehouse-twin/pull/14) | +49 / -3 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#13: Verify exported replay ZIPs without unpacking them](https://github.com/crateosai/warehouse-twin/pull/13) | +52 / -7 across 3 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#12: Reject contradictory SKU and quantity values during CSV import](https://github.com/crateosai/warehouse-twin/pull/12) | +22 / -3 across 3 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#11: Reject invalid generator demand while preserving empty days](https://github.com/crateosai/warehouse-twin/pull/11) | +33 / -0 across 2 files | 2 reviews · 1 comments |
