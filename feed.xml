@@ -4,8 +4,22 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T05:36:43Z</updated>
+  <updated>2026-12-18T06:25:41Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #16: Keep replay metrics behind the playhead and inside the shift</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/16</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/16"/>
+    <updated>2026-12-18T06:25:41Z</updated>
+    <summary>Merged public contribution. +29 / -4 across 3 changed files.</summary>
+  </entry>
+  <entry>
+    <title>crateosai/warehouse-twin #15: Preserve missing numeric values in quoted blank CSV cells</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/15</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/15"/>
+    <updated>2026-12-18T06:01:07Z</updated>
+    <summary>Merged public contribution. +13 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #14: Report incomplete handoff mappings before building a replay</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/14</id>
@@ -341,19 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2460"/>
     <updated>2026-12-16T13:02:51Z</updated>
     <summary>Merged public contribution. +14 / -1 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2459: fix(analyze): reject Node versions with extra components</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2459</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2459"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +13 / -4 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2458: fix(gate): accept a UTF-8 BOM in saved JUnit input</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2458</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2458"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
   </entry>
 </feed>
