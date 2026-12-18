@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T02:55:28Z</updated>
+  <updated>2026-12-18T03:15:56Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #8: Reject pick ledger entries without matching event quantities</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/8</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/8"/>
+    <updated>2026-12-18T03:15:56Z</updated>
+    <summary>Merged public contribution. +11 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #7: Show how to consume a stock balance without treating errors as zero</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/7</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/konic-labs/kubic/pull/61"/>
     <updated>2026-12-15T21:56:36Z</updated>
     <summary>Merged public contribution. +45 / -5 across 3 changed files.</summary>
-  </entry>
-  <entry>
-    <title>konic-labs/kubic #59: fix(cost): include requests before context changes</title>
-    <id>https://github.com/konic-labs/kubic/pull/59</id>
-    <link href="https://github.com/konic-labs/kubic/pull/59"/>
-    <updated>2026-12-15T20:29:41Z</updated>
-    <summary>Merged public contribution. +66 / -2 across 3 changed files.</summary>
   </entry>
 </feed>
