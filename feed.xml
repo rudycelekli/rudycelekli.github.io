@@ -4,8 +4,15 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T07:10:07Z</updated>
+  <updated>2026-12-18T07:32:13Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>crateosai/warehouse-twin #19: Keep requested checkpoints within the replay memory budget</title>
+    <id>https://github.com/crateosai/warehouse-twin/pull/19</id>
+    <link href="https://github.com/crateosai/warehouse-twin/pull/19"/>
+    <updated>2026-12-18T07:32:13Z</updated>
+    <summary>Merged public contribution. +14 / -1 across 2 changed files.</summary>
+  </entry>
   <entry>
     <title>crateosai/warehouse-twin #18: Preserve synthetic source identity in estimated routes</title>
     <id>https://github.com/crateosai/warehouse-twin/pull/18</id>
@@ -348,12 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2463"/>
     <updated>2026-12-16T13:02:51Z</updated>
     <summary>Merged public contribution. +112 / -19 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2462: fix(java): keep standalone sources out of nested build modules</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2462</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2462"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +94 / -6 across 1 changed files.</summary>
   </entry>
 </feed>

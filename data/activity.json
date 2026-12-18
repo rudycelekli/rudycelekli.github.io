@@ -8,6 +8,22 @@
   },
   "items": [
     {
+      "additions": 14,
+      "attribution": "GitHub-authored and merged pull request",
+      "changed_files": 2,
+      "comments": 1,
+      "commits": 3,
+      "created_at": "2026-12-16T20:45:17Z",
+      "deletions": 1,
+      "merged_at": "2026-12-18T07:32:13Z",
+      "number": 19,
+      "repository": "crateosai/warehouse-twin",
+      "repository_url": "https://github.com/crateosai/warehouse-twin",
+      "reviews": 2,
+      "title": "Keep requested checkpoints within the replay memory budget",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/19"
+    },
+    {
       "additions": 26,
       "attribution": "GitHub-authored and merged pull request",
       "changed_files": 2,
@@ -71744,7 +71760,7 @@
     "source_method": "GitHub GraphQL and REST APIs",
     "source_schema_version": 9
   },
-  "record_count": 4482,
+  "record_count": 4483,
   "schema_version": 1,
   "updated_at_utc": "2026-12-18"
 }
