@@ -10,151 +10,151 @@ This is an automatically synchronized rendering of the public GitHub evidence le
 - Attributed commits: 5,569
 - Merged pull requests: 4,484
 - Accepted line changes: 905,608 (+725,422 / -180,186)
-- Combined repository stars: 6,352,806
+- Combined repository stars: 6,352,685
 - Owned public repositories discovered: 38
 
 ## Verified upstream contributions
 
 | Project | Evidence | Rank | Commits | Merged PRs | Accepted lines (+ / -) | Reach |
 |:--|:--|--:|--:|--:|--:|--:|
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | GitHub-listed contributor | #3 | 260 | 259 | +29,226 / -2,470 | 123,354 stars |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | GitHub-listed contributor | #3 | 260 | 259 | +29,226 / -2,470 | 123,355 stars |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | GitHub-listed contributor | #2 | 219 | 219 | +16,732 / -1,342 | 9,123 stars |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | GitHub-listed contributor | #2 | 209 | 209 | +15,802 / -1,137 | 149,708 stars |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | GitHub-listed contributor | #5 | 241 | 207 | +17,577 / -1,343 | 48,407 stars |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | GitHub-listed contributor | #2 | 233 | 189 | +12,908 / -1,583 | 67,085 stars |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | GitHub-listed contributor | #2 | 190 | 177 | +2,879 / -1,038 | 176,834 stars |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | GitHub-listed contributor | #2 | 209 | 209 | +15,802 / -1,137 | 149,709 stars |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | GitHub-listed contributor | #5 | 241 | 207 | +17,577 / -1,343 | 48,405 stars |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | GitHub-listed contributor | #2 | 233 | 189 | +12,908 / -1,583 | 67,088 stars |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | GitHub-listed contributor | #2 | 190 | 177 | +2,879 / -1,038 | 176,835 stars |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | GitHub-listed contributor | #2 | 320 | 168 | +15,527 / -2,076 | 84,689 stars |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | GitHub-listed contributor | #3 | 208 | 167 | +11,697 / -603 | 57,125 stars |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | GitHub-listed contributor | #3 | 208 | 167 | +11,697 / -603 | 57,128 stars |
 | [proffesor-for-testing/agentic-qe](https://github.com/proffesor-for-testing/agentic-qe) | GitHub-listed contributor | #2 | 257 | 163 | +42,403 / -7,506 | 549 stars |
 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | GitHub-listed contributor | #5 | 209 | 136 | +10,077 / -631 | 17,134 stars |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | GitHub-listed contributor | #5 | 152 | 130 | +8,222 / -698 | 40,256 stars |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | GitHub-listed contributor | #5 | 152 | 130 | +8,222 / -698 | 40,257 stars |
 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | GitHub-listed contributor | #6 | 127 | 127 | +11,081 / -2,777 | 4,519 stars |
-| [morluto/rea](https://github.com/morluto/rea) | GitHub-listed contributor | #10 | 104 | 95 | +178,103 / -30,886 | 503,987 stars |
+| [morluto/rea](https://github.com/morluto/rea) | GitHub-listed contributor | #10 | 104 | 95 | +178,103 / -30,886 | 503,999 stars |
 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | GitHub-listed contributor | #4 | 99 | 83 | +130,121 / -102,928 | 41,396 stars |
-| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | GitHub-listed contributor | #1 | 235 | 81 | +17,267 / -579 | 47,479 stars |
+| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | GitHub-listed contributor | #1 | 235 | 81 | +17,267 / -579 | 47,478 stars |
 | [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) | GitHub-listed contributor | #3 | 72 | 72 | +7,122 / -922 | 5,643 stars |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | GitHub-listed contributor | #10 | 61 | 61 | +2,541 / -227 | 18,525 stars |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | GitHub-listed contributor | #10 | 61 | 61 | +2,541 / -227 | 18,524 stars |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | GitHub-listed contributor | #6 | 79 | 58 | +2,599 / -338 | 17,449 stars |
 | [liliang-cn/cortexdb](https://github.com/liliang-cn/cortexdb) | GitHub-listed contributor | #3 | 58 | 58 | +3,775 / -253 | 551 stars |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | GitHub-listed contributor | #4 | 55 | 55 | +2,184 / -385 | 39,487 stars |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | GitHub-listed contributor | #4 | 55 | 55 | +2,184 / -385 | 39,490 stars |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | GitHub-listed contributor | #8 | 55 | 55 | +2,800 / -361 | 10,550 stars |
 | [openai/codex-security](https://github.com/openai/codex-security) | GitHub-listed contributor | #6 | 54 | 54 | +2,195 / -2,344 | 14,789 stars |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | GitHub-listed contributor | #3 | 54 | 53 | +4,101 / -243 | 76,546 stars |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | GitHub-listed contributor | #11 | 55 | 52 | +2,689 / -182 | 68,161 stars |
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | GitHub-listed contributor | #11 | 97 | 51 | +5,670 / -471 | 69,669 stars |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | GitHub-listed contributor | #11 | 55 | 52 | +2,689 / -182 | 68,162 stars |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | GitHub-listed contributor | #11 | 97 | 51 | +5,670 / -471 | 69,674 stars |
 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | GitHub-listed contributor | #6 | 45 | 45 | +2,731 / -221 | 1,051 stars |
-| [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | GitHub-listed contributor | #11 | 44 | 44 | +3,644 / -462 | 15,213 stars |
+| [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | GitHub-listed contributor | #11 | 44 | 44 | +3,644 / -462 | 15,214 stars |
 | [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) | GitHub-listed contributor | #5 | 44 | 44 | +2,886 / -240 | 462 stars |
-| [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | GitHub-listed contributor | #3 | 56 | 41 | +2,565 / -135 | 8,834 stars |
+| [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | GitHub-listed contributor | #3 | 56 | 41 | +2,565 / -135 | 8,761 stars |
 | [raphaelmansuy/edgequake](https://github.com/raphaelmansuy/edgequake) | GitHub-listed contributor | #2 | 54 | 41 | +2,834 / -303 | 2,341 stars |
-| [deeplethe/utopia](https://github.com/deeplethe/utopia) | GitHub-listed contributor | #4 | 40 | 40 | +1,354 / -96 | 8,122 stars |
+| [deeplethe/utopia](https://github.com/deeplethe/utopia) | GitHub-listed contributor | #4 | 40 | 40 | +1,354 / -96 | 8,063 stars |
 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | GitHub-listed contributor | #7 | 17 | 40 | +19,828 / -68 | 6,269 stars |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | GitHub-listed contributor | #5 | 42 | 39 | +308 / -78 | 125,644 stars |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | GitHub-listed contributor | #2 | 41 | 37 | +2,220 / -227 | 31,814 stars |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | GitHub-listed contributor | #3 | 35 | 34 | +1,791 / -299 | 17,575 stars |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | GitHub-listed contributor | #5 | 42 | 39 | +308 / -78 | 125,645 stars |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | GitHub-listed contributor | #2 | 41 | 37 | +2,220 / -227 | 31,815 stars |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | GitHub-listed contributor | #3 | 35 | 34 | +1,791 / -299 | 17,577 stars |
 | [open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | GitHub-listed contributor | #5 | 34 | 34 | +2,664 / -151 | 4,521 stars |
 | [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) | GitHub-listed contributor | #2 | 55 | 33 | +4,608 / -215 | 3,259 stars |
-| [tigerless-labs/cost-xray](https://github.com/tigerless-labs/cost-xray) | GitHub-listed contributor | #3 | 33 | 33 | +1,093 / -134 | 4,309 stars |
+| [tigerless-labs/cost-xray](https://github.com/tigerless-labs/cost-xray) | GitHub-listed contributor | #3 | 33 | 33 | +1,093 / -134 | 4,250 stars |
 | [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | GitHub-listed contributor | #3 | 32 | 32 | +1,989 / -106 | 4,707 stars |
 | [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | GitHub-listed contributor | #3 | 32 | 32 | +6,690 / -277 | 2,719 stars |
-| [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) | GitHub-listed contributor | #3 | 34 | 31 | +35,756 / -5,674 | 3,071 stars |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | GitHub-listed contributor | #4 | 30 | 30 | +1,396 / -170 | 18,189 stars |
+| [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) | GitHub-listed contributor | #3 | 34 | 31 | +35,756 / -5,674 | 3,016 stars |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | GitHub-listed contributor | #4 | 30 | 30 | +1,396 / -170 | 18,194 stars |
 | [Sumanth077/Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering) | GitHub-listed contributor | #4 | 30 | 30 | +3 / -1,014 | 4,247 stars |
 | [dosco/deeporg](https://github.com/dosco/deeporg) | GitHub-listed contributor | #4 | 30 | 30 | +2,562 / -166 | 3,265 stars |
-| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | GitHub-listed contributor | #20 | 34 | 29 | +626 / -125 | 103,400 stars |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | GitHub-listed contributor | #8 | 27 | 27 | +1,545 / -248 | 85,666 stars |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | GitHub-listed contributor | #4 | 27 | 27 | +3,393 / -233 | 82,869 stars |
+| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | GitHub-listed contributor | #20 | 34 | 29 | +626 / -125 | 103,402 stars |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | GitHub-listed contributor | #8 | 27 | 27 | +1,545 / -248 | 85,670 stars |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | GitHub-listed contributor | #4 | 27 | 27 | +3,393 / -233 | 82,871 stars |
 | [rociiu/talorys](https://github.com/rociiu/talorys) | GitHub-listed contributor | #3 | 27 | 27 | +1,027 / -97 | 1,505 stars |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | GitHub-listed contributor | #3 | 27 | 26 | +13,227 / -909 | 89,516 stars |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | GitHub-listed contributor | #3 | 27 | 26 | +13,227 / -909 | 89,523 stars |
 | [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) | GitHub-listed contributor | #4 | 27 | 25 | +2,505 / -115 | 7,363 stars |
 | [c2g-dev/city2graph](https://github.com/c2g-dev/city2graph) | GitHub-listed contributor | #3 | 33 | 24 | +1,426 / -213 | 2,090 stars |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | GitHub-listed contributor | #13 | 24 | 24 | +1,546 / -116 | 74,834 stars |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | GitHub-listed contributor | #19 | 20 | 20 | +2,127 / -107 | 82,284 stars |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | GitHub-listed contributor | #19 | 20 | 20 | +2,127 / -107 | 82,287 stars |
 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | GitHub-listed contributor | #5 | 20 | 20 | +1,281 / -332 | 9,293 stars |
 | [JayLZhou/nano-ontology](https://github.com/JayLZhou/nano-ontology) | GitHub-listed contributor | #2 | 20 | 20 | +1,054 / -112 | 233 stars |
 | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | GitHub-listed contributor | #18 | 20 | 19 | +1,103 / -77 | 9,471 stars |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | GitHub-listed contributor | #7 | 19 | 19 | +556 / -48 | 4,146 stars |
-| [morluto/jacobian](https://github.com/morluto/jacobian) | GitHub-listed contributor | #7 | 18 | 18 | +3,318 / -131 | 382 stars |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | GitHub-listed contributor | #7 | 19 | 19 | +556 / -48 | 4,147 stars |
+| [morluto/jacobian](https://github.com/morluto/jacobian) | GitHub-listed contributor | #7 | 18 | 18 | +3,318 / -131 | 381 stars |
 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | GitHub-listed contributor | #2 | 29 | 17 | +661 / -39 | 16,052 stars |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | GitHub-listed contributor | #2 | 17 | 17 | +1,100 / -101 | 12,041 stars |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | GitHub-listed contributor | #2 | 17 | 17 | +1,100 / -101 | 12,040 stars |
 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | GitHub-listed contributor | #29 | 16 | 16 | +653 / -37 | 17,144 stars |
 | [liseami/CCBaga](https://github.com/liseami/CCBaga) | GitHub-listed contributor | #2 | 24 | 15 | +1,913 / -78 | 3,873 stars |
 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | GitHub-listed contributor | #2 | 16 | 15 | +394 / -29 | 133 stars |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | GitHub-listed contributor | #5 | 15 | 15 | +695 / -36 | 36,237 stars |
 | [apekshik/anymachine](https://github.com/apekshik/anymachine) | GitHub-listed contributor | #1 | 15 | 15 | +433 / -107 | 1,662 stars |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | GitHub-listed contributor | #17 | 14 | 14 | +1,760 / -268 | 16,352 stars |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | GitHub-listed contributor | #17 | 14 | 14 | +1,760 / -268 | 16,358 stars |
 | [ruvnet/RuVector](https://github.com/ruvnet/RuVector) | GitHub-listed contributor | #4 | 70 | 13 | +4,811 / -1,018 | 4,754 stars |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | GitHub-listed contributor | #20 | 12 | 12 | +757 / -57 | 46,185 stars |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | GitHub-listed contributor | #20 | 12 | 12 | +757 / -57 | 46,199 stars |
 | [anmolkapil/plexo](https://github.com/anmolkapil/plexo) | GitHub-listed contributor | #5 | 12 | 12 | +293 / -32 | 6,297 stars |
 | [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | GitHub-listed contributor | #8 | 12 | 12 | +40 / -19 | 5,210 stars |
-| [Gradiated/grad](https://github.com/Gradiated/grad) | GitHub-listed contributor | #3 | 12 | 12 | +930 / -109 | 1,492 stars |
+| [Gradiated/grad](https://github.com/Gradiated/grad) | GitHub-listed contributor | #3 | 12 | 12 | +930 / -109 | 1,493 stars |
 | [ktwu01/benchmark-radar](https://github.com/ktwu01/benchmark-radar) | GitHub-listed contributor | #8 | 25 | 11 | +2,030 / -69 | 454 stars |
-| [latent-spaces/brag](https://github.com/latent-spaces/brag) | GitHub-listed contributor | #2 | 11 | 11 | +90 / -46 | 24,492 stars |
+| [latent-spaces/brag](https://github.com/latent-spaces/brag) | GitHub-listed contributor | #2 | 11 | 11 | +90 / -46 | 24,493 stars |
 | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | GitHub-listed contributor | #6 | 11 | 11 | +725 / -110 | 11,836 stars |
 | [konic-labs/kubic](https://github.com/konic-labs/kubic) | GitHub-listed contributor | #2 | 11 | 10 | +764 / -110 | 34 stars |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | GitHub-listed contributor | #3 | 10 | 10 | +360 / -31 | 71,310 stars |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | GitHub-listed contributor | #49 | 10 | 10 | +1,389 / -103 | 39,687 stars |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | GitHub-listed contributor | #49 | 10 | 10 | +1,389 / -103 | 39,686 stars |
 | [retentioneering/retentioneering-tools](https://github.com/retentioneering/retentioneering-tools) | GitHub-listed contributor | #4 | 10 | 10 | +1,196 / -120 | 955 stars |
 | [facebookresearch/swe-sweep](https://github.com/facebookresearch/swe-sweep) | GitHub-listed contributor | #1 | 10 | 10 | +578 / -117 | 286 stars |
 | [Graphicle-AI/graphicle](https://github.com/Graphicle-AI/graphicle) | GitHub-listed contributor | #4 | 9 | 9 | +382 / -31 | 666 stars |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | GitHub-listed contributor | #18 | 11 | 8 | +480 / -125 | 112,162 stars |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | GitHub-listed contributor | #30 | 8 | 8 | +466 / -12 | 110,160 stars |
-| [google-research/harness2](https://github.com/google-research/harness2) | GitHub-listed contributor | #1 | 8 | 8 | +3,201 / -12 | 29,931 stars |
-| [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | GitHub-listed contributor | #5 | 8 | 8 | +228 / -34 | 1,187 stars |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | GitHub-listed contributor | #18 | 11 | 8 | +480 / -125 | 112,169 stars |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | GitHub-listed contributor | #30 | 8 | 8 | +466 / -12 | 110,164 stars |
+| [google-research/harness2](https://github.com/google-research/harness2) | GitHub-listed contributor | #1 | 8 | 8 | +3,201 / -12 | 29,940 stars |
+| [wici-ai/inferssd](https://github.com/wici-ai/inferssd) | GitHub-listed contributor | #5 | 8 | 8 | +228 / -34 | 1,182 stars |
 | [Kentucky-ai/opentakeoff](https://github.com/Kentucky-ai/opentakeoff) | GitHub-listed contributor | #7 | 7 | 7 | +218 / -55 | 1,185 stars |
 | [aindeev/agent-chrome-relay](https://github.com/aindeev/agent-chrome-relay) | GitHub-listed contributor | #2 | 7 | 7 | +715 / -33 | 176 stars |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | GitHub-listed contributor | #41 | 6 | 6 | +499 / -74 | 53,923 stars |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | GitHub-listed contributor | #41 | 6 | 6 | +499 / -74 | 53,924 stars |
 | [antchfx/xpath](https://github.com/antchfx/xpath) | GitHub-listed contributor | #5 | 6 | 6 | +420 / -61 | 742 stars |
 | [esconsulting-io/knowwise](https://github.com/esconsulting-io/knowwise) | GitHub-listed contributor | #4 | 6 | 6 | +366 / -134 | 1 stars |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | GitHub-listed contributor | #60 | 8 | 5 | +263 / -35 | 324,727 stars |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | GitHub-listed contributor | #48 | 7 | 5 | +486 / -3 | 23,073 stars |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | GitHub-listed contributor | #60 | 8 | 5 | +263 / -35 | 324,729 stars |
+| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | GitHub-listed contributor | #48 | 7 | 5 | +486 / -3 | 23,070 stars |
 | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | GitHub-listed contributor | #3 | 7 | 5 | +148 / -11 | 6,096 stars |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | GitHub-listed contributor | #161 | 5 | 5 | +238 / -4 | 95,678 stars |
-| [google-research/timesfm](https://github.com/google-research/timesfm) | GitHub-listed contributor | #12 | 5 | 5 | +362 / -13 | 36,503 stars |
-| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | GitHub-listed contributor | #6 | 5 | 5 | +142 / -22 | 4,986 stars |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | GitHub-listed contributor | #26 | 5 | 5 | +149 / -15 | 3,255 stars |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | GitHub-listed contributor | #161 | 5 | 5 | +238 / -4 | 95,679 stars |
+| [google-research/timesfm](https://github.com/google-research/timesfm) | GitHub-listed contributor | #12 | 5 | 5 | +362 / -13 | 36,502 stars |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | GitHub-listed contributor | #6 | 5 | 5 | +142 / -22 | 4,987 stars |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | GitHub-listed contributor | #26 | 5 | 5 | +149 / -15 | 3,256 stars |
 | [facebookresearch/meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) | GitHub-listed contributor | #4 | 5 | 5 | +606 / -15 | 598 stars |
-| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | GitHub-listed contributor | #9 | 7 | 4 | +308 / -25 | 9,145 stars |
-| [jesdga95/basalt](https://github.com/jesdga95/basalt) | GitHub-listed contributor | #66 | 5 | 4 | +272 / -17 | 8,319 stars |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Default-branch commit verified | - | 4 | 4 | +681 / -17 | 396,416 stars |
-| [bee-san/Ciphey](https://github.com/bee-san/Ciphey) | GitHub-listed contributor | #25 | 4 | 4 | +166 / -17 | 21,848 stars |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | GitHub-listed contributor | #9 | 7 | 4 | +308 / -25 | 9,146 stars |
+| [jesdga95/basalt](https://github.com/jesdga95/basalt) | GitHub-listed contributor | #70 | 5 | 4 | +272 / -17 | 8,323 stars |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | Default-branch commit verified | - | 4 | 4 | +681 / -17 | 396,415 stars |
+| [bee-san/Ciphey](https://github.com/bee-san/Ciphey) | GitHub-listed contributor | #25 | 4 | 4 | +166 / -17 | 21,846 stars |
 | [bee-san/pyWhat](https://github.com/bee-san/pyWhat) | GitHub-listed contributor | #16 | 4 | 4 | +222 / -5 | 7,369 stars |
 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | GitHub-listed contributor | #18 | 4 | 4 | +229 / -17 | 2,219 stars |
 | [antchfx/xmlquery](https://github.com/antchfx/xmlquery) | GitHub-listed contributor | #4 | 4 | 4 | +259 / -5 | 489 stars |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | GitHub-listed contributor | #3 | 9 | 3 | +240 / -26 | 18,430 stars |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | GitHub-listed contributor | #3 | 9 | 3 | +240 / -26 | 18,432 stars |
 | [google-deepmind/concordia](https://github.com/google-deepmind/concordia) | GitHub-listed contributor | #16 | 5 | 3 | +363 / -4 | 1,990 stars |
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | GitHub-listed contributor | #9 | 3 | 3 | +3 / -1 | 569,944 stars |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | GitHub-listed contributor | #8 | 3 | 3 | +140 / -19 | 121,961 stars |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | GitHub-listed contributor | #3 | 3 | 3 | +134 / -8 | 88,801 stars |
-| [we-promise/sure](https://github.com/we-promise/sure) | GitHub-listed contributor | #131 | 3 | 3 | +23 / -6 | 19,584 stars |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | GitHub-listed contributor | #9 | 3 | 3 | +3 / -1 | 569,938 stars |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | GitHub-listed contributor | #8 | 3 | 3 | +140 / -19 | 121,964 stars |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | GitHub-listed contributor | #3 | 3 | 3 | +134 / -8 | 88,804 stars |
+| [we-promise/sure](https://github.com/we-promise/sure) | GitHub-listed contributor | #131 | 3 | 3 | +23 / -6 | 19,587 stars |
 | [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | GitHub-listed contributor | #7 | 3 | 3 | +141 / -8 | 8,486 stars |
 | [truefoundry/trueforge](https://github.com/truefoundry/trueforge) | GitHub-listed contributor | #29 | 3 | 3 | +36 / -17 | 7,336 stars |
 | [Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | GitHub-listed contributor | #15 | 3 | 3 | +336 / -52 | 1,228 stars |
 | [morluto/leantoken](https://github.com/morluto/leantoken) | GitHub-listed contributor | #4 | 3 | 3 | +430 / -22 | 206 stars |
 | [debpalash/OpenGTM](https://github.com/debpalash/OpenGTM) | GitHub-listed contributor | #3 | 60 | 2 | +409 / -38 | 246 stars |
 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | GitHub-listed contributor | #113 | 3 | 2 | +163 / -52 | 50,859 stars |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | GitHub-listed contributor | #182 | 2 | 2 | +234 / -33 | 84,625 stars |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | GitHub-listed contributor | #181 | 2 | 2 | +234 / -33 | 84,628 stars |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | GitHub-listed contributor | #121 | 2 | 2 | +402 / -8 | 43,549 stars |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | GitHub-listed contributor | #59 | 2 | 2 | +102 / -6 | 43,494 stars |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | GitHub-listed contributor | #221 | 2 | 2 | +17 / -1 | 32,776 stars |
-| [huggingface/lerobot](https://github.com/huggingface/lerobot) | GitHub-listed contributor | #59 | 2 | 2 | +94 / -14 | 29,558 stars |
-| [bee-san/RustScan](https://github.com/bee-san/RustScan) | GitHub-listed contributor | #27 | 2 | 2 | +68 / -2 | 20,967 stars |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | GitHub-listed contributor | #221 | 2 | 2 | +17 / -1 | 32,778 stars |
+| [huggingface/lerobot](https://github.com/huggingface/lerobot) | GitHub-listed contributor | #59 | 2 | 2 | +94 / -14 | 29,559 stars |
+| [bee-san/RustScan](https://github.com/bee-san/RustScan) | GitHub-listed contributor | #27 | 2 | 2 | +68 / -2 | 20,968 stars |
 | [lz4/lz4](https://github.com/lz4/lz4) | GitHub-listed contributor | #72 | 2 | 2 | +39 / -3 | 12,974 stars |
-| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | GitHub-listed contributor | #36 | 2 | 2 | +498 / -78 | 8,625 stars |
+| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | GitHub-listed contributor | #36 | 2 | 2 | +498 / -78 | 8,624 stars |
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | GitHub-listed contributor | #22 | 2 | 2 | +88 / -12 | 3,985 stars |
-| [doop-design/doop](https://github.com/doop-design/doop) | GitHub-listed contributor | #17 | 2 | 2 | +68 / -1 | 2,836 stars |
+| [doop-design/doop](https://github.com/doop-design/doop) | GitHub-listed contributor | #17 | 2 | 2 | +68 / -1 | 2,837 stars |
 | [fabiocaccamo/python-benedict](https://github.com/fabiocaccamo/python-benedict) | GitHub-listed contributor | #14 | 2 | 2 | +31 / -0 | 1,606 stars |
 | [Luo-Yihang/Mundo](https://github.com/Luo-Yihang/Mundo) | GitHub-listed contributor | #2 | 2 | 2 | +11 / -0 | 445 stars |
 | [antchfx/jsonquery](https://github.com/antchfx/jsonquery) | GitHub-listed contributor | #4 | 2 | 2 | +83 / -2 | 276 stars |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | GitHub-listed contributor | #13 | 2 | 1 | +39 / -1 | 7,891 stars |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | GitHub-listed contributor | #13 | 2 | 1 | +39 / -1 | 7,893 stars |
 | [github-community-projects/safe-settings](https://github.com/github-community-projects/safe-settings) | GitHub-listed contributor | #43 | 2 | 1 | +97 / -19 | 948 stars |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | GitHub-listed contributor | #357 | 1 | 1 | +1 / -1 | 48,568 stars |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | Default-branch commit verified | - | 1 | 1 | +15 / -1 | 40,003 stars |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | GitHub-listed contributor | #255 | 1 | 1 | +2 / -1 | 27,767 stars |
-| [benbjohnson/litestream](https://github.com/benbjohnson/litestream) | GitHub-listed contributor | #52 | 1 | 1 | +83 / -2 | 14,823 stars |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | GitHub-listed contributor | #245 | 1 | 1 | +2 / -1 | 27,702 stars |
+| [benbjohnson/litestream](https://github.com/benbjohnson/litestream) | GitHub-listed contributor | #52 | 1 | 1 | +83 / -2 | 14,822 stars |
 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | GitHub-listed contributor | #31 | 1 | 1 | +39 / -2 | 13,077 stars |
 | [go-resty/resty](https://github.com/go-resty/resty) | GitHub-listed contributor | #58 | 1 | 1 | +38 / -0 | 11,835 stars |
-| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | GitHub-listed contributor | #235 | 1 | 1 | +8 / -0 | 8,201 stars |
+| [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | GitHub-listed contributor | #235 | 1 | 1 | +8 / -0 | 8,202 stars |
 | [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | GitHub-listed contributor | #90 | 1 | 1 | +294 / -24 | 6,741 stars |
 | [areal-project/AReaL](https://github.com/areal-project/AReaL) | GitHub-listed contributor | #127 | 1 | 1 | +47 / -10 | 5,978 stars |
 | [orestbida/cookieconsent](https://github.com/orestbida/cookieconsent) | GitHub-listed contributor | #25 | 1 | 1 | +76 / -2 | 5,817 stars |
@@ -167,19 +167,19 @@ This is an automatically synchronized rendering of the public GitHub evidence le
 | [antchfx/htmlquery](https://github.com/antchfx/htmlquery) | GitHub-listed contributor | #13 | 1 | 1 | +27 / -0 | 785 stars |
 | [mohit67890/imajev](https://github.com/mohit67890/imajev) | GitHub-listed contributor | #2 | 1 | 1 | +164 / -2 | 446 stars |
 | [reacher-z/HarnessBench](https://github.com/reacher-z/HarnessBench) | GitHub-listed contributor | #2 | 1 | 1 | +5 / -6 | 68 stars |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | GitHub-listed contributor | #5 | 62 | 0 | +0 / -0 | 129,839 stars |
-| [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | GitHub-listed contributor | #2 | 25 | 0 | +0 / -0 | 13,361 stars |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | GitHub-listed contributor | #34 | 13 | 0 | +0 / -0 | 162,477 stars |
-| [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | GitHub graph verified | - | 5 | 0 | +0 / -0 | 29,036 stars |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Default-branch commit verified | - | 4 | 0 | +0 / -0 | 274,273 stars |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | GitHub-listed contributor | #5 | 62 | 0 | +0 / -0 | 129,852 stars |
+| [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | GitHub-listed contributor | #2 | 25 | 0 | +0 / -0 | 13,362 stars |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | GitHub-listed contributor | #34 | 13 | 0 | +0 / -0 | 162,480 stars |
+| [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | GitHub graph verified | - | 5 | 0 | +0 / -0 | 29,035 stars |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Default-branch commit verified | - | 4 | 0 | +0 / -0 | 274,280 stars |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | GitHub graph verified | - | 4 | 0 | +0 / -0 | 29,255 stars |
-| [cursor/plugins](https://github.com/cursor/plugins) | GitHub graph verified | - | 3 | 0 | +0 / -0 | 26,215 stars |
+| [cursor/plugins](https://github.com/cursor/plugins) | GitHub graph verified | - | 3 | 0 | +0 / -0 | 26,217 stars |
 | [openclaw/goplaces](https://github.com/openclaw/goplaces) | GitHub graph verified | - | 3 | 0 | +0 / -0 | 268 stars |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | GitHub graph verified | - | 2 | 0 | +0 / -0 | 30,671 stars |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | GitHub graph verified | - | 2 | 0 | +0 / -0 | 30,724 stars |
 | [openclaw/mcporter](https://github.com/openclaw/mcporter) | GitHub graph verified | - | 2 | 0 | +0 / -0 | 5,176 stars |
 | [steipete/poltergeist](https://github.com/steipete/poltergeist) | GitHub graph verified | - | 2 | 0 | +0 / -0 | 451 stars |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | GitHub graph verified | - | 1 | 0 | +0 / -0 | 122,941 stars |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | GitHub-listed contributor | #355 | 1 | 0 | +0 / -0 | 65,940 stars |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | GitHub graph verified | - | 1 | 0 | +0 / -0 | 122,942 stars |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | GitHub-listed contributor | #355 | 1 | 0 | +0 / -0 | 65,943 stars |
 | [facelessuser/wcmatch](https://github.com/facelessuser/wcmatch) | GitHub-listed contributor | #20 | 1 | 0 | +0 / -0 | 173 stars |
 
 ## Owned public projects
