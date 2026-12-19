@@ -4,10 +4,13 @@ Evidence timestamp: **2026-12-19 UTC**
 
 Every row is a public pull request authored by Rudy Celekli and reported as merged by GitHub. This is accepted-work evidence, not a claim that every line or repository outcome belongs to one contributor.
 
-Records: **4,484**
+Records: **4,487**
 
 | Merged | Repository | Pull request | Changes | Review evidence |
 |:--|:--|:--|--:|--:|
+| 2026-12-19 | [esconsulting-io/sugarbun](https://github.com/esconsulting-io/sugarbun) | [#63: fix(docs): split URL fragments before decoding link paths](https://github.com/esconsulting-io/sugarbun/pull/63) | +12 / -1 across 2 files | 1 reviews · 0 comments |
+| 2026-12-19 | [esconsulting-io/sugarbun](https://github.com/esconsulting-io/sugarbun) | [#58: fix(docs): ignore example-only anchors when validating links](https://github.com/esconsulting-io/sugarbun/pull/58) | +7 / -1 across 2 files | 1 reviews · 0 comments |
+| 2026-12-19 | [esconsulting-io/sugarbun](https://github.com/esconsulting-io/sugarbun) | [#54: docs: align README status with the checked-out revision](https://github.com/esconsulting-io/sugarbun/pull/54) | +6 / -7 across 1 files | 1 reviews · 0 comments |
 | 2026-12-18 | [Gradiated/grad](https://github.com/Gradiated/grad) | [#180: fix(sdk-ts): measure dataset batch size in UTF-8 bytes](https://github.com/Gradiated/grad/pull/180) | +21 / -1 across 3 files | 3 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#19: Keep requested checkpoints within the replay memory budget](https://github.com/crateosai/warehouse-twin/pull/19) | +14 / -1 across 2 files | 2 reviews · 1 comments |
 | 2026-12-18 | [crateosai/warehouse-twin](https://github.com/crateosai/warehouse-twin) | [#18: Preserve synthetic source identity in estimated routes](https://github.com/crateosai/warehouse-twin/pull/18) | +26 / -6 across 2 files | 2 reviews · 1 comments |

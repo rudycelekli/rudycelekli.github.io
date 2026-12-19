@@ -4,8 +4,29 @@
   <id>https://rudycelekli.github.io/feed.xml</id>
   <link href="https://rudycelekli.github.io/feed.xml" rel="self"/>
   <link href="https://rudycelekli.github.io/activity.md"/>
-  <updated>2026-12-18T10:49:30Z</updated>
+  <updated>2026-12-19T15:48:49Z</updated>
   <author><name>Rudy Mizrahi Celekli</name></author>
+  <entry>
+    <title>esconsulting-io/sugarbun #63: fix(docs): split URL fragments before decoding link paths</title>
+    <id>https://github.com/esconsulting-io/sugarbun/pull/63</id>
+    <link href="https://github.com/esconsulting-io/sugarbun/pull/63"/>
+    <updated>2026-12-19T15:48:49Z</updated>
+    <summary>Merged public contribution. +12 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/sugarbun #58: fix(docs): ignore example-only anchors when validating links</title>
+    <id>https://github.com/esconsulting-io/sugarbun/pull/58</id>
+    <link href="https://github.com/esconsulting-io/sugarbun/pull/58"/>
+    <updated>2026-12-19T15:40:40Z</updated>
+    <summary>Merged public contribution. +7 / -1 across 2 changed files.</summary>
+  </entry>
+  <entry>
+    <title>esconsulting-io/sugarbun #54: docs: align README status with the checked-out revision</title>
+    <id>https://github.com/esconsulting-io/sugarbun/pull/54</id>
+    <link href="https://github.com/esconsulting-io/sugarbun/pull/54"/>
+    <updated>2026-12-19T15:31:46Z</updated>
+    <summary>Merged public contribution. +6 / -7 across 1 changed files.</summary>
+  </entry>
   <entry>
     <title>Gradiated/grad #180: fix(sdk-ts): measure dataset batch size in UTF-8 bytes</title>
     <id>https://github.com/Gradiated/grad/pull/180</id>
@@ -334,26 +355,5 @@
     <link href="https://github.com/erkamyaman/rust-anything/pull/2467"/>
     <updated>2026-12-16T13:02:51Z</updated>
     <summary>Merged public contribution. +74 / -4 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2466: fix(ruby): read gemspec dependencies from actual calls</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2466</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2466"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +66 / -11 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2465: fix(python): omit bare archive files from registry dependencies</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2465</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2465"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +62 / -0 across 1 changed files.</summary>
-  </entry>
-  <entry>
-    <title>erkamyaman/rust-anything #2464: fix(python): read indented setup.cfg dependency options</title>
-    <id>https://github.com/erkamyaman/rust-anything/pull/2464</id>
-    <link href="https://github.com/erkamyaman/rust-anything/pull/2464"/>
-    <updated>2026-12-16T13:02:51Z</updated>
-    <summary>Merged public contribution. +34 / -19 across 1 changed files.</summary>
   </entry>
 </feed>
